@@ -1,0 +1,89 @@
+{
+  "recipe": "NorMuon (arXiv:2510.05491) + AdamW + WSD (10% warmup / 70% stable / 20% cosine decay) + Prelude-Recurrent-Coda + Input Injection",
+  "lm": {
+    "Spinor_Pure": {
+      "params": 141560,
+      "bpc": 3.088,
+      "acc": 42.4,
+      "train_s": 33.2,
+      "kv_4k_r4_kb": 0.4
+    },
+    "Looped_Transformer": {
+      "params": 140001,
+      "bpc": 3.256,
+      "acc": 40.1,
+      "train_s": 16.0,
+      "kv_4k_r4_kb": 5120.0
+    },
+    "Hybrid_GatedGQA": {
+      "params": 142649,
+      "bpc": 2.987,
+      "acc": 45.4,
+      "train_s": 30.9,
+      "kv_4k_r4_kb": 640.3
+    },
+    "Hybrid_GatedTALA": {
+      "params": 142009,
+      "bpc": 3.029,
+      "acc": 44.8,
+      "train_s": 36.8,
+      "kv_4k_r4_kb": 384.3
+    }
+  },
+  "mqar": {
+    "Spinor_Pure": {
+      "params": 130440,
+      "mqar_acc": 5.8,
+      "train_s": 39.4
+    },
+    "Looped_Transformer": {
+      "params": 128881,
+      "mqar_acc": 17.2,
+      "train_s": 17.4
+    },
+    "Hybrid_GatedGQA": {
+      "params": 131529,
+      "mqar_acc": 24.8,
+      "train_s": 30.6
+    },
+    "Hybrid_GatedTALA": {
+      "params": 130889,
+      "mqar_acc": 24.8,
+      "train_s": 31.3
+    }
+  },
+  "maze": {
+    "Spinor_Pure": {
+      "params": 133551,
+      "id_solve": 51.8,
+      "id_f1": 52.74,
+      "ood_solve": 25.5,
+      "ood_f1": 41.75,
+      "train_s": 35.9
+    },
+    "Looped_Transformer": {
+      "params": 135361,
+      "id_solve": 41.9,
+      "id_f1": 31.32,
+      "ood_solve": 23.7,
+      "ood_f1": 17.02,
+      "train_s": 25.2
+    },
+    "Hybrid_GatedGQA": {
+      "params": 136281,
+      "id_solve": 56.2,
+      "id_f1": 60.15,
+      "ood_solve": 31.3,
+      "ood_f1": 47.24,
+      "train_s": 40.9
+    },
+    "Hybrid_GatedTALA": {
+      "params": 135641,
+      "id_solve": 56.8,
+      "id_f1": 59.73,
+      "ood_solve": 31.2,
+      "ood_f1": 46.88,
+      "train_s": 42.3
+    }
+  }
+}
