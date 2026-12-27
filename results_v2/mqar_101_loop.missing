@@ -1,0 +1,26 @@
+[
+  {
+    "questions_each": 2048,
+    "threshold_log_odds": 7.00527380401912,
+    "valid_accuracy": 100.0,
+    "missing_confident_90": 64.111328125,
+    "valid_confident_90": 100.0,
+    "valid_coverage": 91.845703125,
+    "valid_correct_accepted": 91.845703125,
+    "missing_accepted": 0.439453125,
+    "missing_refused": 99.560546875,
+    "paired_confidence_higher": 99.90234375
+  },
+  {
+    "questions_each": 2048,
+    "threshold_log_odds": 3.250299219178056,
+    "valid_accuracy": 95.654296875,
+    "missing_confident_90": 51.806640625,
+    "valid_confident_90": 92.7734375,
+    "valid_coverage": 88.916015625,
+    "valid_correct_accepted": 87.79296875,
+    "missing_accepted": 39.0625,
+    "missing_refused": 60.9375,
+    "paired_confidence_higher": 88.330078125
+  }
+]

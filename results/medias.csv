@@ -1,0 +1,127 @@
+﻿modelo;tarefa;medida;média;mínimo;máximo;desvio amostral
+Transformer em ciclos;Inglês;acc;41,195139;41,060418;41,418749;0,195003
+Híbrido TALA;Inglês;acc;41,132638;40,933332;41,331249;0,198960
+4 sem canal direto;Inglês;acc;41,388194;40,931249;41,781250;0,428587
+4 com troca fixa;Inglês;acc;41,381250;41,100001;41,541666;0,244371
+4 com troca dinâmica;Inglês;acc;41,313889;41,150001;41,549999;0,209551
+9 com troca dinâmica;Inglês;acc;41,653472;41,493750;41,768751;0,142786
+9 com grupos;Inglês;acc;41,486111;41,420832;41,606250;0,104174
+Transformer em ciclos;Inglês;bpc;2,894204;2,883849;2,908459;0,012761
+Híbrido TALA;Inglês;bpc;2,890067;2,885068;2,899927;0,008539
+4 sem canal direto;Inglês;bpc;2,890612;2,883804;2,899984;0,008389
+4 com troca fixa;Inglês;bpc;2,893502;2,892459;2,894354;0,000962
+4 com troca dinâmica;Inglês;bpc;2,890639;2,888647;2,893504;0,002543
+9 com troca dinâmica;Inglês;bpc;2,880393;2,863302;2,892101;0,015135
+9 com grupos;Inglês;bpc;2,878695;2,874615;2,885972;0,006318
+Transformer em ciclos;Inglês;params;249761,000000;249761,000000;249761,000000;0,000000
+Híbrido TALA;Inglês;params;250169,000000;250169,000000;250169,000000;0,000000
+4 sem canal direto;Inglês;params;250361,000000;250361,000000;250361,000000;0,000000
+4 com troca fixa;Inglês;params;250386,000000;250386,000000;250386,000000;0,000000
+4 com troca dinâmica;Inglês;params;250395,000000;250395,000000;250395,000000;0,000000
+9 com troca dinâmica;Inglês;params;249740,000000;249740,000000;249740,000000;0,000000
+9 com grupos;Inglês;params;249749,000000;249749,000000;249749,000000;0,000000
+Transformer em ciclos;Inglês;peak_mb;68,466634;57,633301;73,883301;9,381942
+Híbrido TALA;Inglês;peak_mb;81,181315;69,358398;87,092773;10,238946
+4 sem canal direto;Inglês;peak_mb;104,809733;92,986816;110,721191;10,238946
+4 com troca fixa;Inglês;peak_mb;113,673014;101,850098;119,584473;10,238946
+4 com troca dinâmica;Inglês;peak_mb;125,951009;115,117676;131,367676;9,381942
+9 com troca dinâmica;Inglês;peak_mb;214,395020;202,895020;220,145020;9,959292
+9 com grupos;Inglês;peak_mb;235,912598;224,412598;241,662598;9,959292
+Transformer em ciclos;Inglês;examples_s;7807,589043;7353,346692;8242,550795;444,915487
+Híbrido TALA;Inglês;examples_s;5331,482647;5187,192821;5568,710345;207,043452
+4 sem canal direto;Inglês;examples_s;4804,437162;4640,622462;5006,169060;185,699662
+4 com troca fixa;Inglês;examples_s;3540,649183;3358,484652;3718,096985;179,852560
+4 com troca dinâmica;Inglês;examples_s;1534,604125;1498,710640;1561,742006;32,415023
+9 com troca dinâmica;Inglês;examples_s;967,658841;946,494657;979,694805;18,386293
+9 com grupos;Inglês;examples_s;686,807281;681,483152;690,817652;4,803925
+Transformer em ciclos;Inglês;gflops;0,042647;0,042647;0,042647;0,000000
+Híbrido TALA;Inglês;gflops;0,043876;0,043876;0,043876;0,000000
+4 sem canal direto;Inglês;gflops;0,043876;0,043876;0,043876;0,000000
+4 com troca fixa;Inglês;gflops;0,044650;0,044650;0,044650;0,000000
+4 com troca dinâmica;Inglês;gflops;0,045425;0,045425;0,045425;0,000000
+9 com troca dinâmica;Inglês;gflops;0,049664;0,049664;0,049664;0,000000
+9 com grupos;Inglês;gflops;0,050659;0,050659;0,050659;0,000000
+Transformer em ciclos;Memória;recall;21,991667;21,650000;22,175001;0,296156
+Híbrido TALA;Memória;recall;23,341667;23,175000;23,475000;0,152753
+4 sem canal direto;Memória;recall;23,408333;23,225001;23,725000;0,275378
+4 com troca fixa;Memória;recall;23,491667;23,000000;24,025001;0,513769
+4 com troca dinâmica;Memória;recall;23,150000;22,825000;23,450001;0,313250
+9 com troca dinâmica;Memória;recall;37,366666;23,199999;56,575000;17,249246
+9 com grupos;Memória;recall;23,558333;23,250000;23,899999;0,326279
+Transformer em ciclos;Memória;long;20,650000;19,499999;22,175001;1,376364
+Híbrido TALA;Memória;long;21,066667;19,450000;22,425000;1,504230
+4 sem canal direto;Memória;long;21,941667;21,050000;22,650000;0,815603
+4 com troca fixa;Memória;long;21,591666;20,524999;22,475000;0,987843
+4 com troca dinâmica;Memória;long;21,800000;21,400000;22,149999;0,377491
+9 com troca dinâmica;Memória;long;33,383334;21,900000;50,050002;14,773485
+9 com grupos;Memória;long;21,525000;20,500000;22,250000;0,912757
+Transformer em ciclos;Memória;params;249361,000000;249361,000000;249361,000000;0,000000
+Híbrido TALA;Memória;params;249769,000000;249769,000000;249769,000000;0,000000
+4 sem canal direto;Memória;params;249961,000000;249961,000000;249961,000000;0,000000
+4 com troca fixa;Memória;params;249986,000000;249986,000000;249986,000000;0,000000
+4 com troca dinâmica;Memória;params;249995,000000;249995,000000;249995,000000;0,000000
+9 com troca dinâmica;Memória;params;250300,000000;250300,000000;250300,000000;0,000000
+9 com grupos;Memória;params;250309,000000;250309,000000;250309,000000;0,000000
+Transformer em ciclos;Memória;peak_mb;74,495931;63,662598;79,912598;9,381942
+Híbrido TALA;Memória;peak_mb;89,191895;77,691895;94,941895;9,959292
+4 sem canal direto;Memória;peak_mb;115,445312;103,945312;121,195312;9,959292
+4 com troca fixa;Memória;peak_mb;119,876302;113,792969;131,042969;9,683534
+4 com troca dinâmica;Memória;peak_mb;139,378255;128,544922;144,794922;9,381942
+9 com troca dinâmica;Memória;peak_mb;230,514648;224,764648;242,014648;9,959292
+9 com grupos;Memória;peak_mb;254,422852;248,672852;265,922852;9,959292
+Transformer em ciclos;Memória;examples_s;9541,193855;9185,003186;9790,783201;316,646867
+Híbrido TALA;Memória;examples_s;6788,564037;6576,979954;6954,843505;192,962683
+4 sem canal direto;Memória;examples_s;6139,413520;6051,860663;6223,761739;85,995332
+4 com troca fixa;Memória;examples_s;4529,459564;4428,468131;4609,191015;92,218113
+4 com troca dinâmica;Memória;examples_s;1857,113996;1805,901687;1888,773661;44,762378
+9 com troca dinâmica;Memória;examples_s;1139,952303;1074,828015;1176,083821;56,512124
+9 com grupos;Memória;examples_s;822,633112;814,058071;828,100129;7,519290
+Transformer em ciclos;Memória;gflops;0,036147;0,036147;0,036147;0,000000
+Híbrido TALA;Memória;gflops;0,036988;0,036988;0,036988;0,000000
+4 sem canal direto;Memória;gflops;0,036988;0,036988;0,036988;0,000000
+4 com troca fixa;Memória;gflops;0,037633;0,037633;0,037633;0,000000
+4 com troca dinâmica;Memória;gflops;0,038278;0,038278;0,038278;0,000000
+9 com troca dinâmica;Memória;gflops;0,041964;0,041964;0,041964;0,000000
+9 com grupos;Memória;gflops;0,042794;0,042794;0,042794;0,000000
+Transformer em ciclos;Labirintos;id;41,466667;41,300000;41,600000;0,152753
+Híbrido TALA;Labirintos;id;50,600000;44,400000;59,100000;7,615117
+4 sem canal direto;Labirintos;id;52,366667;51,900000;53,300000;0,808290
+4 com troca fixa;Labirintos;id;54,066667;49,600000;60,000000;5,352881
+4 com troca dinâmica;Labirintos;id;50,400000;45,500000;53,800000;4,348563
+9 com troca dinâmica;Labirintos;id;50,133333;43,700000;55,800000;6,086323
+9 com grupos;Labirintos;id;53,933333;50,600000;58,300000;3,952636
+Transformer em ciclos;Labirintos;ood;23,966667;22,700000;25,300000;1,301281
+Híbrido TALA;Labirintos;ood;29,200000;26,200000;32,400000;3,104835
+4 sem canal direto;Labirintos;ood;30,400000;29,200000;31,200000;1,058301
+4 com troca fixa;Labirintos;ood;30,600000;28,000000;32,000000;2,253886
+4 com troca dinâmica;Labirintos;ood;31,733333;29,300000;33,100000;2,112660
+9 com troca dinâmica;Labirintos;ood;27,900000;25,600000;29,900000;2,165641
+9 com grupos;Labirintos;ood;30,900000;30,200000;31,500000;0,655744
+Transformer em ciclos;Labirintos;params;250081,000000;250081,000000;250081,000000;0,000000
+Híbrido TALA;Labirintos;params;249721,000000;249721,000000;249721,000000;0,000000
+4 sem canal direto;Labirintos;params;249913,000000;249913,000000;249913,000000;0,000000
+4 com troca fixa;Labirintos;params;249938,000000;249938,000000;249938,000000;0,000000
+4 com troca dinâmica;Labirintos;params;249947,000000;249947,000000;249947,000000;0,000000
+9 com troca dinâmica;Labirintos;params;250252,000000;250252,000000;250252,000000;0,000000
+9 com grupos;Labirintos;params;250261,000000;250261,000000;250261,000000;0,000000
+Transformer em ciclos;Labirintos;peak_mb;240,733887;240,733887;240,733887;0,000000
+Híbrido TALA;Labirintos;peak_mb;285,115234;285,115234;285,115234;0,000000
+4 sem canal direto;Labirintos;peak_mb;391,431152;391,431152;391,431152;0,000000
+4 com troca fixa;Labirintos;peak_mb;432,567871;432,567871;432,567871;0,000000
+4 com troca dinâmica;Labirintos;peak_mb;491,848633;491,848633;491,848633;0,000000
+9 com troca dinâmica;Labirintos;peak_mb;876,545410;876,545410;876,545410;0,000000
+9 com grupos;Labirintos;peak_mb;972,913574;972,913574;972,913574;0,000000
+Transformer em ciclos;Labirintos;examples_s;3688,151070;3663,139941;3702,992249;21,785833
+Híbrido TALA;Labirintos;examples_s;3002,016419;2986,354692;3019,139932;16,441429
+4 sem canal direto;Labirintos;examples_s;2569,531639;2542,581284;2587,340949;23,738701
+4 com troca fixa;Labirintos;examples_s;1598,281657;1591,256444;1607,930312;8,640967
+4 com troca dinâmica;Labirintos;examples_s;518,351875;507,343118;526,949949;10,023248
+9 com troca dinâmica;Labirintos;examples_s;329,752852;327,541060;333,202673;3,027045
+9 com grupos;Labirintos;examples_s;223,066843;220,372091;226,006553;2,825207
+Transformer em ciclos;Labirintos;gflops;0,138581;0,138581;0,138581;0,000000
+Híbrido TALA;Labirintos;gflops;0,137565;0,137565;0,137565;0,000000
+4 sem canal direto;Labirintos;gflops;0,137565;0,137565;0,137565;0,000000
+4 com troca fixa;Labirintos;gflops;0,140178;0,140178;0,140178;0,000000
+4 com troca dinâmica;Labirintos;gflops;0,142791;0,142791;0,142791;0,000000
+9 com troca dinâmica;Labirintos;gflops;0,157721;0,157721;0,157721;0,000000
+9 com grupos;Labirintos;gflops;0,161080;0,161080;0,161080;0,000000

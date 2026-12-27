@@ -1,0 +1,79 @@
+{
+  "variant": "base",
+  "task": "maze",
+  "seed": 103,
+  "params": 249721,
+  "gflops": 0.137565216,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 0.8381311893463135,
+      "accuracy": 35.546875
+    },
+    {
+      "step": 150,
+      "loss": 0.48379841446876526,
+      "accuracy": 46.2890625
+    },
+    {
+      "step": 300,
+      "loss": 0.33526143431663513,
+      "accuracy": 60.7421875
+    },
+    {
+      "step": 450,
+      "loss": 0.2889868915081024,
+      "accuracy": 77.9296875
+    },
+    {
+      "step": 600,
+      "loss": 0.20695243775844574,
+      "accuracy": 83.203125
+    },
+    {
+      "step": 750,
+      "loss": 0.27903640270233154,
+      "accuracy": 84.765625
+    },
+    {
+      "step": 900,
+      "loss": 0.19444531202316284,
+      "accuracy": 93.75
+    },
+    {
+      "step": 1050,
+      "loss": 0.1037898138165474,
+      "accuracy": 93.359375
+    },
+    {
+      "step": 1200,
+      "loss": 0.07577388733625412,
+      "accuracy": 96.6796875
+    }
+  ],
+  "peak_mb": 284.15380859375,
+  "steps": 1200,
+  "batch": 32,
+  "vocab": 4,
+  "parallel": [
+    "base",
+    "isolated4",
+    "isolated9",
+    "macro9"
+  ],
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "best_step": 1200,
+  "test": [
+    {
+      "loss": 0.06902281939983368,
+      "accuracy": 97.55
+    },
+    {
+      "loss": 2.188932180404663,
+      "accuracy": 39.0
+    }
+  ],
+  "train_group_seconds": 217.37677009999788,
+  "examples": 38400,
+  "examples_s": 2989.578516184607
+}

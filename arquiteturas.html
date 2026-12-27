@@ -1,0 +1,46 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+body{margin:0;font:14px/1.45 var(--font-sans,system-ui);color:var(--foreground,#193049)}
+main{max-width:870px;margin:auto}h2{font-size:21px;margin:6px 0}nav,.flow{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:10px 0}
+button,.box{font:inherit;padding:6px 9px;border:1px solid var(--border,#c5ced5);border-radius:8px;color:inherit;background:transparent}
+button{cursor:pointer}button[aria-pressed=true],.mid{background:var(--primary,#225292);color:var(--primary-foreground,white)}
+.flow{justify-content:center}.loop{border:1px dashed var(--chart-1,#225292);border-radius:10px;padding:12px 6px;margin:8px 0;text-align:center}
+p{margin:8px 0}small{font-size:13px;display:block;opacity:.88}
+#cells{display:grid;grid-template-columns:180px auto;gap:10px;align-items:center}
+svg{width:100%;height:125px}#caption{font-size:15px}#caption b{display:block}
+em{font-style:normal;font-weight:650;color:var(--chart-2,#007365)}
+@media(max-width:500px){#cells{grid-template-columns:108px auto}body{font-size:13px}.box,button{padding:4px 6px}nav{gap:4px}#caption{font-size:13px}}</style>
+<main><h2>Por dentro dos oito modelos</h2><small>Escolha uma arquitetura. Os números 4 e 9 indicam células por posição.</small><nav></nav>
+<div class="flow"><span class="box">Entrada</span>→<span class="box">80 números por posição</span>→<span class="box">Atenção inicial</span></div>
+<div class="loop"><strong>↻ Mesmo miolo repetido 2 vezes em texto e memória ou 4 nos mapas</strong><div class="flow" id="core"></div><small>Da segunda volta em diante, o modelo soma de novo parte da entrada inicial.</small></div>
+<div class="flow"><span class="box">Atenção final</span>→<span class="box">Previsão por posição</span></div>
+<div id="cells"><svg viewBox="0 0 180 130" aria-label="Esquema das conexões"></svg><div id="caption"></div></div>
+<small id="note"></small><p id="numbers"></p>
+<small>Em todos os modelos, cada mistura de especialistas combina as duas saídas mais bem pontuadas entre quatro. O desenho mostra a estrutura das conexões. A espessura é ilustrativa.</small>
+</main><script>
+const rows=[
+['Transformer',0,'Atenção em dois blocos','Cada bloco usa atenção com quatro cabeças e duas duplas que compartilham chaves e valores. Depois vem a mistura de especialistas.',250881,249361,250081],
+['Híbrido TALA',1,'Um fluxo compartilhado','Cada camada calcula 16 vetores de três dimensões por posição. Eles são recalculados a partir do fluxo principal. Não há células com estado próprio entre camadas.',250329,249769,249721],
+['4 sem troca',4,'Quatro estados próprios','Cada célula mantém seu vetor entre camadas e voltas. Todas contribuem para a média comum. Não há mensagens diretas entre elas.',249561,249961,249913],
+['4 fixa',4,'Troca aprendida e fixa','Uma matriz de 4 × 4 define quanto cada célula recebe das demais. Os pesos aprendidos valem para qualquer entrada.',249586,249986,249938],
+['4 dinâmica',4,'Troca conforme o conteúdo','A cada atualização, cada célula compara seu vetor com os quatro vetores atuais e decide quanto aproveitar de cada um.',249595,249995,249947],
+['9 sem troca',9,'Nove estados próprios','É o controle para testar se vale a pena trocar mensagens. As nove células compartilham a média, sem mensagens diretas.',249801,250201,250153],
+['9 dinâmica',9,'Nove células interligadas','Cada célula calcula a importância das nove, inclusive dela mesma. O peso de cada ligação muda conforme o conteúdo.',249900,250300,250252],
+['9 com grupos',9,'Troca em duas escalas','Além da comunicação entre as nove células, formam-se três grupos de três. Os resumos dos grupos trocam mensagens e voltam às células.',249909,250309,250261]];
+const e=id=>document.getElementById(id);
+function select(i){
+ const [label,n,title,desc,...nums]=rows[i];
+ document.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ const stages=i?['Spinor 1','Spinor 2','Spinor 3','Atenção TALA','Especialistas']:['Atenção 1','Especialistas 1','Atenção 2','Especialistas 2'];
+ e('core').innerHTML=stages.map(t=>'<span class="box mid">'+t+'</span>').join('→');
+ e('caption').innerHTML='<b>'+title+'</b>'+desc;
+ e('note').textContent=i?'A atenção TALA combina 16 números da entrada inicial com 8 da volta atual. '+(i>1?'O desenho mostra um dos 16 canais de cada posição. A média das células volta ao fluxo principal.':''):'Este Transformer foi treinado do zero. A inspiração em Dory e Inkling é repetir o miolo com pesos compartilhados.';
+ e('numbers').innerHTML='<b>Parâmetros</b>　'+nums.map((num,j)=>['Inglês','Memória','Mapa'][j]+' '+num.toLocaleString('pt-BR')).join('　');
+ const col='var(--chart-2,#00776d)',alt='var(--chart-1,#225292)';
+ let svg='',points=Array.from({length:n||4},(_,j)=>n===9?[39+51*(j%3),20+45*Math.floor(j/3)]:n===1?[90,65]:[53+74*(j%2),32+64*Math.floor(j/2)]);
+ if(i===7)for(let j=0;j<3;j++)svg+='<rect x="14" y="'+(2+45*j)+'" width="152" height="36" rx="14" fill="'+alt+'" opacity=".18"/>';
+ if([3,4,6,7].includes(i))points.forEach(([x,y],j)=>points.slice(j+1).forEach(([a,b],k)=>svg+='<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+alt+'" opacity=".65" stroke-width="'+(i===3?2:1+(j+k)%3)+'"/>'));
+ points.forEach(([x,y],j)=>svg+='<circle cx="'+x+'" cy="'+y+'" r="14" fill="'+col+'"/><text x="'+x+'" y="'+(y+5)+'" font-size="14" text-anchor="middle" fill="var(--background,white)">'+(n===1?'S²':i?j+1:'A'+(j+1))+'</text>');
+ document.querySelector('svg').innerHTML=svg;
+}
+rows.forEach(([l],i)=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>select(i);document.querySelector('nav').append(b)});select(4);
+</script></html>

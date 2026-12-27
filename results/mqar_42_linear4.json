@@ -1,0 +1,45 @@
+{
+  "variant": "linear4",
+  "task": "mqar",
+  "seed": 42,
+  "params": 249986,
+  "gflops": 0.037632896,
+  "curve": [
+    {
+      "step": 0,
+      "recall": 6.300000101327896,
+      "long": 6.724999845027924
+    },
+    {
+      "step": 75,
+      "recall": 18.50000023841858,
+      "long": 18.674999475479126
+    },
+    {
+      "step": 150,
+      "recall": 22.14999943971634,
+      "long": 20.774999260902405
+    },
+    {
+      "step": 300,
+      "recall": 23.000000417232513,
+      "long": 21.774999797344208
+    }
+  ],
+  "peak_mb": 131.04296875,
+  "step": 300,
+  "recall": 23.000000417232513,
+  "long": 21.774999797344208,
+  "seconds": 28.320534000000407,
+  "examples_s": 4550.719546937496,
+  "parallel": [
+    "loop",
+    "base",
+    "isolated4",
+    "linear4",
+    "mars4",
+    "mars9",
+    "macro9"
+  ],
+  "device": "NVIDIA GeForce RTX 5060 Ti"
+}

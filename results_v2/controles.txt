@@ -1,0 +1,10 @@
+{
+  "english_bigram_acc": 28.62701416015625,
+  "english_bigram_bpc": 3.554875135421753,
+  "short_toward_goal": 66.35,
+  "short_random": 36.614999999999995,
+  "long_toward_goal": 35.9,
+  "long_random": 22.979999999999997,
+  "memory_random_observed": 12.5,
+  "memory_random_vocab": 6.25
+}

@@ -1,0 +1,90 @@
+{
+  "loop": {
+    "accuracy": 22.175,
+    "previous": 22.175000607967377,
+    "tensors_updated": 35,
+    "disagree_transformer": 0.0,
+    "unique": 12.7,
+    "changed_when_remapped": 44.1,
+    "old_target_after_remap": 12.375,
+    "repeats_one_answer": 48.5
+  },
+  "base": {
+    "accuracy": 23.375,
+    "previous": 23.375000059604645,
+    "tensors_updated": 57,
+    "disagree_transformer": 49.1,
+    "unique": 12.775,
+    "changed_when_remapped": 34.2,
+    "old_target_after_remap": 12.4,
+    "repeats_one_answer": 71.6
+  },
+  "isolated4": {
+    "accuracy": 23.275,
+    "previous": 23.274999856948853,
+    "tensors_updated": 58,
+    "disagree_transformer": 50.95,
+    "unique": 13.6,
+    "changed_when_remapped": 33.075,
+    "old_target_after_remap": 13.3,
+    "repeats_one_answer": 61.7,
+    "cell_params": 192,
+    "cell_max_update": 0.07471209764480591
+  },
+  "linear4": {
+    "accuracy": 23.0,
+    "previous": 23.000000417232513,
+    "tensors_updated": 60,
+    "disagree_transformer": 48.05,
+    "unique": 13.05,
+    "changed_when_remapped": 32.15,
+    "old_target_after_remap": 12.575,
+    "repeats_one_answer": 72.7,
+    "cell_params": 217,
+    "cell_max_update": 0.10481548309326172,
+    "channel_off": 23.15,
+    "changed_when_off": 0.875
+  },
+  "mars4": {
+    "accuracy": 22.825,
+    "previous": 22.824999690055847,
+    "tensors_updated": 61,
+    "disagree_transformer": 48.175,
+    "unique": 12.7,
+    "changed_when_remapped": 32.575,
+    "old_target_after_remap": 12.475,
+    "repeats_one_answer": 67.2,
+    "cell_params": 226,
+    "cell_max_update": 0.07228174805641174,
+    "channel_off": 23.1,
+    "changed_when_off": 6.45
+  },
+  "mars9": {
+    "accuracy": 56.575,
+    "previous": 56.575000286102295,
+    "tensors_updated": 61,
+    "disagree_transformer": 67.0,
+    "unique": 55.975,
+    "changed_when_remapped": 87.2,
+    "old_target_after_remap": 6.65,
+    "repeats_one_answer": 4.9,
+    "cell_params": 531,
+    "cell_max_update": 0.08436015248298645,
+    "channel_off": 56.95,
+    "changed_when_off": 3.675
+  },
+  "macro9": {
+    "accuracy": 23.525,
+    "previous": 23.524999618530273,
+    "tensors_updated": 62,
+    "disagree_transformer": 48.325,
+    "unique": 12.7,
+    "changed_when_remapped": 31.0,
+    "old_target_after_remap": 13.025,
+    "repeats_one_answer": 65.9,
+    "cell_params": 540,
+    "cell_max_update": 0.12654834985733032,
+    "channel_off": 23.25,
+    "changed_when_off": 10.675
+  }
+}

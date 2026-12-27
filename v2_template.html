@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oito modelos pequenos · Treinos ampliados</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,#162b41);font:15px/1.44 var(--font-sans,system-ui)}
+main{max-width:980px;margin:auto}
+h2{font-size:21px;margin:4px 0}
+p{margin:5px 0}
+small{display:block;font-size:13px;opacity:.86}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+button,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--border,#b2c5d0);border-radius:8px;padding:7px 10px;cursor:pointer}
+button[aria-pressed=true]{background:var(--primary,#1f4aa2);color:var(--primary-foreground,#fff);border-color:transparent}
+option{background:var(--background,#fff)}
+header{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between}
+.row{display:grid;grid-template-columns:177px minmax(25px,1fr) 73px;gap:9px;align-items:center;padding:6px 0}
+.track{background:var(--secondary,#eaf0f5);border-radius:4px;height:16px;position:relative}
+.fill{background:var(--chart-2,#007569);height:100%;border-radius:4px}
+.base{background:var(--chart-1,#2355a5)}
+b{text-align:right;font-variant-numeric:tabular-nums}
+#plot{margin:11px 0}
+#note{margin:10px 0 14px}
+details{margin-top:12px}
+summary{font-weight:600;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:6px;text-align:right;border-bottom:1px solid var(--border,#dce2e9)}
+th:first-child,td:first-child{text-align:left}
+@media(max-width:540px){body{font-size:13px}.row{grid-template-columns:132px 1fr 54px;gap:6px}h2{font-size:18px}button,select{padding:6px}th,td{padding:3px}}
+</style>
+<main>
+<h2>Oito modelos de 250 mil parâmetros</h2>
+<small>Três treinos independentes por tarefa. Os pesos foram escolhidos pela validação antes do teste.</small>
+<nav id="tabs"></nav>
+<header><strong id="title"></strong><select id="round" aria-label="Rodada"><option>Média dos treinos</option><option>Treino 1</option><option>Treino 2</option><option>Treino 3</option></select></header>
+<small id="unit"></small><section id="plot"></section>
+<small>O Transformer é a referência. Os números 4 e 9 indicam quantas células o modelo usa por posição.</small>
+<p id="note"></p>
+<details><summary>Comparar as três rodadas</summary><div style="overflow:auto"><table id="table"></table></div></details>
+</main>
+<script>
+const [names,metrics]=/*DATA*/;
+const buttons={hard:'Desafio',hard_full:'Desafio · 4 de 4',missing_confident_9016:'Alucinação',missing_confident_9064:'Alucinação longa',missing_accepted64:'Com filtro',valid_correct_accepted64:'Acertos preservados',ood:'Caminhos longos',id:'Curtos',short:'Memória',long:'Mais distrações',full:'4 de 4',stress8:'8 pares',stress12:'12 pares',stress16:'16 pares',acc:'Inglês',bpc:'Bits por caractere',lm_speed:'Velocidade',maze_mem:'VRAM'};
+buttons.medium='Mapa calibrado';
+const el=id=>document.getElementById(id);
+let current='hard';
+function draw(key){
+ current=key;
+ for(const id in buttons)el('btn'+id).setAttribute('aria-pressed',key===id);
+ const m=metrics[key], r=el('round').selectedIndex;
+ const digits=m.unit==='%'?2:m.unit==='bits'?3:0;
+ const fmt=x=>x.toLocaleString('pt-BR',{minimumFractionDigits:digits,maximumFractionDigits:digits})+(m.unit==='%'?'%':'');
+ const values=m.values.map(a=>r?a[r-1]:a.reduce((p,c)=>p+c,0)/a.length);
+ const scale=m.unit==='%'?100:Math.max(...values)*1.04;
+ el('title').textContent=m.title;
+ el('unit').textContent=(['bits','MiB'].includes(m.unit)||key.startsWith('missing')?'Menor':'Maior')+' é melhor. As barras começam em zero.';
+ el('plot').innerHTML=names.map((name,i)=>'<div class="row"><span>'+name+'</span><div class="track"><div class="fill '+(i?'':'base')+'" style="width:'+values[i]*100/scale+'%"></div></div><b>'+fmt(values[i])+'</b></div>').join('');
+ el('note').textContent=m.description;
+ el('table').innerHTML='<tr><th>Modelo</th><th>Treino 1</th><th>Treino 2</th><th>Treino 3</th></tr>'+names.map((name,i)=>'<tr><td>'+name+'</td>'+m.values[i].map(x=>'<td>'+fmt(x)+'</td>').join('')+'</tr>').join('');
+}
+for(const id in buttons){
+ const b=document.createElement('button');b.id='btn'+id;b.textContent=buttons[id];b.onclick=()=>draw(id);el('tabs').append(b);
+}
+el('round').onchange=()=>draw(current);
+draw(current);
+</script>
+</html>

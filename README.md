@@ -1,5 +1,7 @@
 # Hybrid Spinor S² + Gated Attention: Iso-Parameter Benchmark
 
+> **Novo (benchmark consolidado ~250k, 14 modelos, 4 famílias):** veja [RESULTADOS_FINAIS.md](RESULTADOS_FINAIS.md) com avaliações calibradas em ~70% (MQAR e Labirintos 9×9), blocos NNT independentes, extensão de WikiText-2 até 8.192 passos, gráficos finais em `results_final/` e ressalvas da revisão técnica cega.
+
 Controlled iso-parameter (~135k–142k ±1% params) evaluation comparing pure recurrent **Spinor S²**, a **Looped MoE Transformer**, and **3:1 Hybrid Spinor + Gated Attention** architectures (**Gated GQA** and **Gated TALA**) under a single standardized training recipe.
 
 ![Hybrid Spinor S² + Gated Attention Benchmark](hybrid_spinor_attention_benchmark_x_fhd.png)

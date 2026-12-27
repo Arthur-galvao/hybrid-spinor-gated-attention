@@ -1,0 +1,45 @@
+{
+  "variant": "isolated4",
+  "task": "maze",
+  "seed": 42,
+  "params": 249913,
+  "gflops": 0.137565216,
+  "curve": [
+    {
+      "step": 0,
+      "id": 38.9,
+      "ood": 23.7
+    },
+    {
+      "step": 37,
+      "id": 42.8,
+      "ood": 26.0
+    },
+    {
+      "step": 75,
+      "id": 47.099999999999994,
+      "ood": 27.800000000000004
+    },
+    {
+      "step": 150,
+      "id": 53.300000000000004,
+      "ood": 30.8
+    }
+  ],
+  "peak_mb": 391.43115234375,
+  "step": 150,
+  "id": 53.300000000000004,
+  "ood": 30.8,
+  "seconds": 54.42964540000139,
+  "examples_s": 2542.5812841468173,
+  "parallel": [
+    "loop",
+    "base",
+    "isolated4",
+    "linear4",
+    "mars4",
+    "mars9",
+    "macro9"
+  ],
+  "device": "NVIDIA GeForce RTX 5060 Ti"
+}

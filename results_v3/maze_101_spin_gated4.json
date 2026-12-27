@@ -1,0 +1,77 @@
+{
+  "variant": "spin_gated4",
+  "task": "maze",
+  "seed": 101,
+  "params": 250357,
+  "gflops": 0.145403424,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 0.952356219291687,
+      "accuracy": 39.84375
+    },
+    {
+      "step": 150,
+      "loss": 0.4948921799659729,
+      "accuracy": 49.21875
+    },
+    {
+      "step": 300,
+      "loss": 0.397126704454422,
+      "accuracy": 59.9609375
+    },
+    {
+      "step": 450,
+      "loss": 0.31071358919143677,
+      "accuracy": 72.65625
+    },
+    {
+      "step": 600,
+      "loss": 0.2658800184726715,
+      "accuracy": 82.03125
+    },
+    {
+      "step": 750,
+      "loss": 0.16988420486450195,
+      "accuracy": 87.109375
+    },
+    {
+      "step": 900,
+      "loss": 0.15040656924247742,
+      "accuracy": 93.1640625
+    },
+    {
+      "step": 1050,
+      "loss": 0.10377761721611023,
+      "accuracy": 93.359375
+    },
+    {
+      "step": 1200,
+      "loss": 0.07212364673614502,
+      "accuracy": 96.09375
+    }
+  ],
+  "best_step": 1200,
+  "test": [
+    {
+      "loss": 0.06948992609977722,
+      "accuracy": 97.05
+    },
+    {
+      "loss": 2.167790174484253,
+      "accuracy": 38.25
+    }
+  ],
+  "train_group_seconds": 284.95261059999757,
+  "examples": 38400,
+  "steps": 1200,
+  "batch": 32,
+  "vocab": 4,
+  "parallel": [
+    "loop_gated",
+    "base_v2",
+    "spin_gated4",
+    "macro9_v2"
+  ],
+  "examples_s": 492.8861890374159
+}

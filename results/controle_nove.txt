@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 42,
+    "canal": "com",
+    "params": 250300,
+    "original": 56.575,
+    "distintos": 55.975,
+    "distintos_sem_canal_no_teste": 56.05
+  },
+  {
+    "seed": 42,
+    "canal": "sem",
+    "params": 250201,
+    "original": 26.35,
+    "distintos": 16.4,
+    "distintos_sem_canal_no_teste": 16.4
+  },
+  {
+    "seed": 43,
+    "canal": "com",
+    "params": 250300,
+    "original": 32.325,
+    "distintos": 25.725,
+    "distintos_sem_canal_no_teste": 25.275
+  },
+  {
+    "seed": 43,
+    "canal": "sem",
+    "params": 250201,
+    "original": 61.825,
+    "distintos": 62.125,
+    "distintos_sem_canal_no_teste": 62.125
+  },
+  {
+    "seed": 44,
+    "canal": "com",
+    "params": 250300,
+    "original": 23.2,
+    "distintos": 12.175,
+    "distintos_sem_canal_no_teste": 12.3
+  },
+  {
+    "seed": 44,
+    "canal": "sem",
+    "params": 250201,
+    "original": 23.7,
+    "distintos": 12.625,
+    "distintos_sem_canal_no_teste": 12.625
+  }
+]

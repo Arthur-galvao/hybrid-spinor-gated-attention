@@ -1,0 +1,62 @@
+{
+  "loop": {
+    "accuracy": 41.4187,
+    "previous": 41.4187490940094,
+    "tensors_updated": 35,
+    "disagree_transformer": 0.0
+  },
+  "base": {
+    "accuracy": 41.3313,
+    "previous": 41.331249475479126,
+    "tensors_updated": 57,
+    "disagree_transformer": 21.8729
+  },
+  "isolated4": {
+    "accuracy": 41.7812,
+    "previous": 41.78124964237213,
+    "tensors_updated": 58,
+    "disagree_transformer": 22.2625,
+    "cell_params": 192,
+    "cell_max_update": 0.20066913962364197
+  },
+  "linear4": {
+    "accuracy": 41.5417,
+    "previous": 41.54166579246521,
+    "tensors_updated": 60,
+    "disagree_transformer": 22.2167,
+    "cell_params": 217,
+    "cell_max_update": 0.17594385147094727,
+    "channel_off": 41.5771,
+    "changed_when_off": 0.4688
+  },
+  "mars4": {
+    "accuracy": 41.2417,
+    "previous": 41.24166667461395,
+    "tensors_updated": 61,
+    "disagree_transformer": 21.3958,
+    "cell_params": 226,
+    "cell_max_update": 0.2038739025592804,
+    "channel_off": 39.8729,
+    "changed_when_off": 14.8042
+  },
+  "mars9": {
+    "accuracy": 41.6979,
+    "previous": 41.69791638851166,
+    "tensors_updated": 61,
+    "disagree_transformer": 22.3792,
+    "cell_params": 531,
+    "cell_max_update": 0.2577669620513916,
+    "channel_off": 41.175,
+    "changed_when_off": 8.1
+  },
+  "macro9": {
+    "accuracy": 41.6063,
+    "previous": 41.606250405311584,
+    "tensors_updated": 62,
+    "disagree_transformer": 22.7729,
+    "cell_params": 540,
+    "cell_max_update": 0.21477264165878296,
+    "channel_off": 39.9625,
+    "changed_when_off": 16.8187
+  }
+}

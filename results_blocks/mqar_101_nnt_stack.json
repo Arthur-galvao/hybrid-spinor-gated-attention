@@ -1,0 +1,97 @@
+{
+  "variant": "nnt_stack",
+  "task": "mqar",
+  "seed": 101,
+  "params": 250036,
+  "block_params": [
+    51769,
+    51769,
+    51769,
+    51769
+  ],
+  "gflops": 0.019992192,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 2.8945672512054443,
+      "accuracy": 6.201171875,
+      "all_four": 0.0
+    },
+    {
+      "step": 150,
+      "loss": 2.1699166297912598,
+      "accuracy": 32.03125,
+      "all_four": 1.171875
+    },
+    {
+      "step": 300,
+      "loss": 0.005727378651499748,
+      "accuracy": 100.0,
+      "all_four": 100.0
+    },
+    {
+      "step": 450,
+      "loss": 0.002215032000094652,
+      "accuracy": 100.0,
+      "all_four": 100.0
+    },
+    {
+      "step": 600,
+      "loss": 0.0013230302138254046,
+      "accuracy": 100.0,
+      "all_four": 100.0
+    },
+    {
+      "step": 750,
+      "loss": 0.0009034007671289146,
+      "accuracy": 100.0,
+      "all_four": 100.0
+    },
+    {
+      "step": 900,
+      "loss": 0.0006726221181452274,
+      "accuracy": 100.0,
+      "all_four": 100.0
+    },
+    {
+      "step": 1050,
+      "loss": 0.0005710636032745242,
+      "accuracy": 100.0,
+      "all_four": 100.0
+    },
+    {
+      "step": 1200,
+      "loss": 0.0005419840454123914,
+      "accuracy": 100.0,
+      "all_four": 100.0
+    }
+  ],
+  "best_step": 1200,
+  "test": [
+    {
+      "loss": 0.0005408050492405891,
+      "accuracy": 100.0,
+      "all_four": 100.0
+    },
+    {
+      "loss": 0.40024533867836,
+      "accuracy": 88.83056640625,
+      "all_four": 62.841796875
+    }
+  ],
+  "train_group_seconds": 6.838543700010632,
+  "examples": 38400,
+  "steps": 1200,
+  "batch": 32,
+  "vocab": 37,
+  "parallel": [
+    "nnt_grid4",
+    "nnt_stack"
+  ],
+  "challenge_split": {
+    "all": 58.984375,
+    "no_gap": 72.51772880554199,
+    "gap": 42.391303181648254
+  },
+  "examples_s": 11836.683361430889
+}

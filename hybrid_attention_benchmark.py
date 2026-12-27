@@ -142,6 +142,22 @@ def _gen_single_maze(rng: np.random.Generator, H: int = 9, W: int = 9):
     return grid, open_cells
 
 
+def _bfs_from(grid, start):
+    dist = np.full(grid.shape, -1, dtype=np.int32)
+    dist[start] = 0
+    parent = {}
+    queue = collections.deque([start])
+    while queue:
+        r, c = queue.popleft()
+        for i, j in ((r-1,c), (r+1,c), (r,c-1), (r,c+1)):
+            if (0 <= i < grid.shape[0] and 0 <= j < grid.shape[1]
+                    and grid[i,j] and dist[i,j] < 0):
+                dist[i,j] = dist[r,c] + 1
+                parent[i,j] = (r,c)
+                queue.append((i,j))
+    return dist, parent
+
+
 def generate_maze_dataset(n_samples: int, min_len: int, max_len: int, seed: int, H: int = 9, W: int = 9):
     """
     Generates n_samples 9x9 mazes with guaranteed shortest path length in [min_len, max_len].
@@ -615,6 +631,8 @@ class GatedTALA(nn.Module):
 # ==============================================================================
 
 class UnifiedLoopedModel(nn.Module):
+    expert_layer = CompactMoEFFN
+
     def __init__(
         self,
         arch: str,
@@ -662,28 +680,28 @@ class UnifiedLoopedModel(nn.Module):
             self.spin3 = CausalSpinorS2Layer(d, n_spinors=n_spinors, mode=spin_mode)
             self.attn = None
             self.ffn_norm = RMSNorm(d)
-            self.ffn = CompactMoEFFN(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
+            self.ffn = self.expert_layer(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
         elif arch == "looped_transformer":
             self.attn1 = StandardGQA(d, n_heads=n_heads, n_kv_heads=max(1, n_heads // 2), causal=causal)
             self.ffn1_norm = RMSNorm(d)
-            self.ffn1 = CompactMoEFFN(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
+            self.ffn1 = self.expert_layer(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
             self.attn2 = StandardGQA(d, n_heads=n_heads, n_kv_heads=max(1, n_heads // 2), causal=causal)
             self.ffn2_norm = RMSNorm(d)
-            self.ffn2 = CompactMoEFFN(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
+            self.ffn2 = self.expert_layer(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
         elif arch == "hybrid_gated_gqa":
             self.spin1 = CausalSpinorS2Layer(d, n_spinors=n_spinors, mode=spin_mode)
             self.spin2 = CausalSpinorS2Layer(d, n_spinors=n_spinors, mode=spin_mode)
             self.spin3 = CausalSpinorS2Layer(d, n_spinors=n_spinors, mode=spin_mode)
             self.attn = GatedGQA(d, n_heads=n_heads, n_kv_heads=max(1, n_heads // 2), causal=causal)
             self.ffn_norm = RMSNorm(d)
-            self.ffn = CompactMoEFFN(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
+            self.ffn = self.expert_layer(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
         elif arch == "hybrid_gated_tala":
             self.spin1 = CausalSpinorS2Layer(d, n_spinors=n_spinors, mode=spin_mode)
             self.spin2 = CausalSpinorS2Layer(d, n_spinors=n_spinors, mode=spin_mode)
             self.spin3 = CausalSpinorS2Layer(d, n_spinors=n_spinors, mode=spin_mode)
             self.attn = GatedTALA(d, d_base=d_base, d_stage=d_stage, n_heads=n_heads, causal=causal)
             self.ffn_norm = RMSNorm(d)
-            self.ffn = CompactMoEFFN(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
+            self.ffn = self.expert_layer(d, n_experts=n_experts, d_exp=d_exp, top_k=2)
         else:
             raise ValueError(f"Unknown arch: {arch}")
 

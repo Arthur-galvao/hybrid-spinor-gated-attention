@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.gpu/
+.ruff_cache/
+smoke/
+smoke.log
+results/*.tmp
+*.pt
