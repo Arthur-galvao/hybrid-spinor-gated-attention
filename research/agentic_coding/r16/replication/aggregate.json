@@ -1,0 +1,2089 @@
+{
+  "schema": "r16_tinystories_replication_aggregate_v1",
+  "complete_seeds": [
+    912,
+    913,
+    914,
+    915,
+    916
+  ],
+  "historical_seed": 912,
+  "confirmatory_seeds": [
+    913,
+    914,
+    915,
+    916
+  ],
+  "historical_discovery_only": true,
+  "pooled_descriptive_only": true,
+  "primary": "terminal_bpc_on_fixed_ascii_dev",
+  "each_train_ascii_labels": 614400,
+  "each_dev_ascii_labels": 15360,
+  "each_dev_word_n": 128,
+  "all_new_train_ascii_labels": 9830400,
+  "validation_digest": "da8e82493fbe911b5414117d9593c603d00c0973cfe1a217587406ccf5d98ebd",
+  "dataset_revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "source_protocol_sha256": "79d75670b03319964b712d786d8c8b00b90bdc92eddc7ccd8a340c060cecb6b1",
+  "source_replicator_sha256": "15ec9a41b23348a7a87c0569397e6505a10c68fc0f2b1d1f2d66d8d1a2b3ea82",
+  "gpu_vram_measured": false,
+  "cpu_time_descriptive": true,
+  "report_rows": [
+    {
+      "seed": 912,
+      "arm": "transformer",
+      "report_sha256": "4521cbb37413b14308b4092998802214467fbfcfba43cb157513849a9934360f",
+      "draw": "2872148618d026b11776ab9928adebbf79328beadad7837acc7ad9da8deee823",
+      "unique_windows": 9565,
+      "init": "041c46acd0010afa888a94f7ba70a9999710612b65b443b484aaf73ad0568fed",
+      "review": "bc75a9b2fa258bf265b53cc8ab35effa64639d61da404aa3b0459a8c9309e9a1",
+      "params": 249681,
+      "bpc": 1.967449840933487,
+      "nll": 1.3637323101361594,
+      "byte": 8997,
+      "word": 12,
+      "word_first_byte": 31,
+      "word_terminated": 128,
+      "seconds": 148.9932745090009,
+      "rss": 343.38671875,
+      "fp32_bytes": {
+        "parameters": 998724,
+        "gradients": 998724,
+        "adam_m_v": 1997448,
+        "subtotal": 3994896
+      },
+      "sixNP_proxy": 920424038400,
+      "trace": [
+        [
+          0,
+          8.47842282773813,
+          74,
+          0
+        ],
+        [
+          100,
+          3.073737730318076,
+          5528,
+          8
+        ],
+        [
+          200,
+          2.774799722362803,
+          6538,
+          8
+        ],
+        [
+          300,
+          2.525790846227257,
+          7296,
+          11
+        ],
+        [
+          600,
+          2.2148665188856107,
+          8209,
+          17
+        ],
+        [
+          900,
+          2.041912194709202,
+          8817,
+          13
+        ],
+        [
+          1200,
+          1.967449840933487,
+          8997,
+          12
+        ]
+      ],
+      "report_path": "../../r9/observations/tinystories/anchors001/transformer.json",
+      "paired_delta_bpc_vs_transformer": 0
+    },
+    {
+      "seed": 912,
+      "arm": "lfm3_mini_trihybrid",
+      "report_sha256": "766d7d3ea5973c87d71f07814f0471ad9dcfb1b57cd4f66f9c6d849f4de1013b",
+      "draw": "2872148618d026b11776ab9928adebbf79328beadad7837acc7ad9da8deee823",
+      "unique_windows": 9565,
+      "init": "95f85601de29d6c1ac92f0eec450f91d89a0860624dcbfc61c461de02d07f303",
+      "review": "10b64050b9ba832c52966f775be4d3573ca63fe8a2c737003f98c52b231b08d9",
+      "params": 249856,
+      "bpc": 1.8944561845996095,
+      "nll": 1.3131369630495706,
+      "byte": 9256,
+      "word": 15,
+      "word_first_byte": 30,
+      "word_terminated": 128,
+      "seconds": 89.84262365999894,
+      "rss": 340.33984375,
+      "fp32_bytes": {
+        "parameters": 999424,
+        "gradients": 999424,
+        "adam_m_v": 1998848,
+        "subtotal": 3997696
+      },
+      "sixNP_proxy": 921069158400,
+      "trace": [
+        [
+          0,
+          8.014008788550143,
+          51,
+          0
+        ],
+        [
+          100,
+          3.000204552942932,
+          6144,
+          9
+        ],
+        [
+          200,
+          2.625366049354409,
+          7153,
+          9
+        ],
+        [
+          300,
+          2.463074276902418,
+          7537,
+          10
+        ],
+        [
+          600,
+          2.1683612635413017,
+          8404,
+          13
+        ],
+        [
+          900,
+          1.9889724951206125,
+          8959,
+          13
+        ],
+        [
+          1200,
+          1.8944561845996095,
+          9256,
+          15
+        ]
+      ],
+      "report_path": "../../r9/observations/tinystories/anchors001/lfm3_mini_trihybrid.json",
+      "paired_delta_bpc_vs_transformer": -0.07299365633387755
+    },
+    {
+      "seed": 912,
+      "arm": "hexode_local_global_separate",
+      "report_sha256": "b53301ecc9846ec5217ed073eaed8edb6b57260bd31fd49a17eff623fd6c8749",
+      "draw": "2872148618d026b11776ab9928adebbf79328beadad7837acc7ad9da8deee823",
+      "unique_windows": 9565,
+      "init": "30fd90aa44c7ce3afe008ed3bb8a166dee108e5901cc53f00770574726c33f8f",
+      "review": "2e16e0828878088242a6670e5f0c8d82c1647e1407d50b090e7e04cf7c27437b",
+      "params": 250096,
+      "bpc": 1.8663591954799916,
+      "nll": 1.293661614259084,
+      "byte": 9378,
+      "word": 18,
+      "word_first_byte": 32,
+      "word_terminated": 128,
+      "seconds": 189.50748146599835,
+      "rss": 371.38671875,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.027277295926249,
+          45,
+          0
+        ],
+        [
+          100,
+          2.972631371383047,
+          6240,
+          6
+        ],
+        [
+          200,
+          2.5792523583768294,
+          7334,
+          7
+        ],
+        [
+          300,
+          2.411068127806487,
+          7755,
+          10
+        ],
+        [
+          600,
+          2.121001678646076,
+          8609,
+          11
+        ],
+        [
+          900,
+          1.9531619121271466,
+          9088,
+          18
+        ],
+        [
+          1200,
+          1.8663591954799916,
+          9378,
+          18
+        ]
+      ],
+      "report_path": "../../r9/observations/tinystories/hexode_core003/hexode_local_global_separate.json",
+      "paired_delta_bpc_vs_transformer": -0.10109064545349544
+    },
+    {
+      "seed": 912,
+      "arm": "hexode_local_global_overwrite",
+      "report_sha256": "d9c83faec8b62a22bc2a0268fb302ebf6bf86ae2ff831f25d4e1b72af560f558",
+      "draw": "2872148618d026b11776ab9928adebbf79328beadad7837acc7ad9da8deee823",
+      "unique_windows": 9565,
+      "init": "30fd90aa44c7ce3afe008ed3bb8a166dee108e5901cc53f00770574726c33f8f",
+      "review": "c775836fc944b5551b1a5d05701ce5306ed5d3a946fb8d525abb1f0924b496ba",
+      "params": 250096,
+      "bpc": 1.8614487812290872,
+      "nll": 1.2902579744656881,
+      "byte": 9369,
+      "word": 15,
+      "word_first_byte": 26,
+      "word_terminated": 128,
+      "seconds": 190.4787823100014,
+      "rss": 370.9765625,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.049117097587075,
+          32,
+          0
+        ],
+        [
+          100,
+          2.989665467563569,
+          6218,
+          8
+        ],
+        [
+          200,
+          2.607721850452706,
+          7318,
+          12
+        ],
+        [
+          300,
+          2.436805457628717,
+          7698,
+          10
+        ],
+        [
+          600,
+          2.1348385600195083,
+          8548,
+          11
+        ],
+        [
+          900,
+          1.9500743935875322,
+          9057,
+          17
+        ],
+        [
+          1200,
+          1.8614487812290872,
+          9369,
+          15
+        ]
+      ],
+      "report_path": "../../r9/observations/tinystories/hexode_core003/hexode_local_global_overwrite.json",
+      "paired_delta_bpc_vs_transformer": -0.10600105970439988
+    },
+    {
+      "seed": 913,
+      "arm": "transformer",
+      "report_sha256": "e96f97c32f739c20b66f8dc860fe7a3de09ea4fe9581ba4c45be7b8125407bfd",
+      "draw": "f6cfcab508c849b90e374edc095dedd67c7ab803486894bb6845d92d6dfaacca",
+      "unique_windows": 9570,
+      "init": "c622eac76ebbc8ea0ecef4e58ea0c3699f2c1650a378c2e8b30a5286e32e6dc0",
+      "review": "b35b8d6af35c107c3835ff04f6266f6697a3ee5f2cd80993461b2acf551917fc",
+      "params": 249681,
+      "bpc": 1.9378860977759853,
+      "nll": 1.3432402849197387,
+      "byte": 9113,
+      "word": 16,
+      "word_first_byte": 28,
+      "word_terminated": 128,
+      "seconds": 129.89616892200002,
+      "rss": 348.59375,
+      "fp32_bytes": {
+        "parameters": 998724,
+        "gradients": 998724,
+        "adam_m_v": 1997448,
+        "subtotal": 3994896
+      },
+      "sixNP_proxy": 920424038400,
+      "trace": [
+        [
+          0,
+          8.112577365756286,
+          14,
+          0
+        ],
+        [
+          100,
+          3.0738678065296785,
+          5674,
+          12
+        ],
+        [
+          200,
+          2.7447535564041217,
+          6682,
+          10
+        ],
+        [
+          300,
+          2.499234523556108,
+          7497,
+          12
+        ],
+        [
+          600,
+          2.176744500530059,
+          8426,
+          18
+        ],
+        [
+          900,
+          2.016445032433213,
+          8887,
+          12
+        ],
+        [
+          1200,
+          1.9378860977759853,
+          9113,
+          16
+        ]
+      ],
+      "report_path": "results/s913/transformer.json",
+      "paired_delta_bpc_vs_transformer": 0
+    },
+    {
+      "seed": 913,
+      "arm": "lfm3_mini_trihybrid",
+      "report_sha256": "8d473c3975e1d8facd1934fa37143c28480573d9516cae13e2e6d7d27d40a168",
+      "draw": "f6cfcab508c849b90e374edc095dedd67c7ab803486894bb6845d92d6dfaacca",
+      "unique_windows": 9570,
+      "init": "dd526800b7d91287006a8e3766a6bcbd2570d4d3fc8e15ea378e938fbe4af64d",
+      "review": "7035f4349f9e26323646868790252efde37032f53c508737c826f61d01da23c0",
+      "params": 249856,
+      "bpc": 1.8842517315967857,
+      "nll": 1.3060637752215067,
+      "byte": 9256,
+      "word": 15,
+      "word_first_byte": 27,
+      "word_terminated": 128,
+      "seconds": 69.02375120600004,
+      "rss": 341.7578125,
+      "fp32_bytes": {
+        "parameters": 999424,
+        "gradients": 999424,
+        "adam_m_v": 1998848,
+        "subtotal": 3997696
+      },
+      "sixNP_proxy": 921069158400,
+      "trace": [
+        [
+          0,
+          8.043647154979853,
+          41,
+          0
+        ],
+        [
+          100,
+          2.959003781430205,
+          6213,
+          10
+        ],
+        [
+          200,
+          2.6126501337010355,
+          7181,
+          8
+        ],
+        [
+          300,
+          2.419531910003398,
+          7743,
+          13
+        ],
+        [
+          600,
+          2.1538700168451115,
+          8517,
+          15
+        ],
+        [
+          900,
+          1.9782749907887849,
+          8993,
+          12
+        ],
+        [
+          1200,
+          1.8842517315967857,
+          9256,
+          15
+        ]
+      ],
+      "report_path": "results/s913/lfm3_mini_trihybrid.json",
+      "paired_delta_bpc_vs_transformer": -0.05363436617919959
+    },
+    {
+      "seed": 913,
+      "arm": "hexode_local_global_separate",
+      "report_sha256": "19ab6276f7fb875720e9bbc2b56cc01ffa5791928315d4bcb8423e549572672c",
+      "draw": "f6cfcab508c849b90e374edc095dedd67c7ab803486894bb6845d92d6dfaacca",
+      "unique_windows": 9570,
+      "init": "fa69a003eac208c02f8916b8e51b373531e4a9456ba3f806c3f7231231650016",
+      "review": "7a2e06d318d4cb4fcbcd79ba2feca8bfe3f0a59e23ee4157d287cc8c186622e3",
+      "params": 250096,
+      "bpc": 1.8502712962497214,
+      "nll": 1.2825103322664897,
+      "byte": 9402,
+      "word": 15,
+      "word_first_byte": 29,
+      "word_terminated": 128,
+      "seconds": 181.1698413260001,
+      "rss": 366.48046875,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.054782274899557,
+          30,
+          0
+        ],
+        [
+          100,
+          2.950702213269587,
+          6185,
+          13
+        ],
+        [
+          200,
+          2.5750270484811466,
+          7334,
+          10
+        ],
+        [
+          300,
+          2.392259491703342,
+          7811,
+          16
+        ],
+        [
+          600,
+          2.120459830106268,
+          8585,
+          16
+        ],
+        [
+          900,
+          1.935498388108242,
+          9121,
+          15
+        ],
+        [
+          1200,
+          1.8502712962497214,
+          9402,
+          15
+        ]
+      ],
+      "report_path": "results/s913/hexode_local_global_separate.json",
+      "paired_delta_bpc_vs_transformer": -0.08761480152626389
+    },
+    {
+      "seed": 913,
+      "arm": "hexode_local_global_overwrite",
+      "report_sha256": "aaa322822762b0fe007930e39a50a7a5c6947768100d73350465ad082e325835",
+      "draw": "f6cfcab508c849b90e374edc095dedd67c7ab803486894bb6845d92d6dfaacca",
+      "unique_windows": 9570,
+      "init": "fa69a003eac208c02f8916b8e51b373531e4a9456ba3f806c3f7231231650016",
+      "review": "4b156a9c5786c869df0d20ff1961b8ca422c7610d22b71bb1ba6ee7f24d297c5",
+      "params": 250096,
+      "bpc": 1.8726513412789483,
+      "nll": 1.298022997379303,
+      "byte": 9322,
+      "word": 17,
+      "word_first_byte": 32,
+      "word_terminated": 128,
+      "seconds": 177.97013435399992,
+      "rss": 365.62890625,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.04372234579481,
+          47,
+          0
+        ],
+        [
+          100,
+          2.9856069407099386,
+          6157,
+          10
+        ],
+        [
+          200,
+          2.5761753651754473,
+          7274,
+          11
+        ],
+        [
+          300,
+          2.388090414401736,
+          7834,
+          14
+        ],
+        [
+          600,
+          2.135270173412869,
+          8516,
+          17
+        ],
+        [
+          900,
+          1.9610493575299968,
+          9090,
+          15
+        ],
+        [
+          1200,
+          1.8726513412789483,
+          9322,
+          17
+        ]
+      ],
+      "report_path": "results/s913/hexode_local_global_overwrite.json",
+      "paired_delta_bpc_vs_transformer": -0.06523475649703703
+    },
+    {
+      "seed": 914,
+      "arm": "transformer",
+      "report_sha256": "a3d9de074ae3b7cbf89e9f94d2bcd36b11cd5b77a8b85818504818ab2ec50c1b",
+      "draw": "59d54f1300b47d5651bf93265df9a149927861caded36878ada134ba4a87fad6",
+      "unique_windows": 9574,
+      "init": "5fe594a6ea8dcc69f74c89062538871c6071de54ccf08c578c18dddb73c7bc13",
+      "review": "ce9df7fb1ed2dd59d4112ef4d9cd8e07af065e3e97ee9db751e8e6f961066088",
+      "params": 249681,
+      "bpc": 1.9228547452975158,
+      "nll": 1.3328213453292848,
+      "byte": 9138,
+      "word": 19,
+      "word_first_byte": 34,
+      "word_terminated": 128,
+      "seconds": 124.88329610100004,
+      "rss": 348.7265625,
+      "fp32_bytes": {
+        "parameters": 998724,
+        "gradients": 998724,
+        "adam_m_v": 1997448,
+        "subtotal": 3994896
+      },
+      "sixNP_proxy": 920424038400,
+      "trace": [
+        [
+          0,
+          8.058766562575565,
+          31,
+          0
+        ],
+        [
+          100,
+          3.094650889456054,
+          5654,
+          8
+        ],
+        [
+          200,
+          2.7446521038383778,
+          6606,
+          14
+        ],
+        [
+          300,
+          2.4914594630828417,
+          7398,
+          13
+        ],
+        [
+          600,
+          2.1274307455661394,
+          8498,
+          17
+        ],
+        [
+          900,
+          1.9933907580850534,
+          8902,
+          21
+        ],
+        [
+          1200,
+          1.9228547452975158,
+          9138,
+          19
+        ]
+      ],
+      "report_path": "results/s914/transformer.json",
+      "paired_delta_bpc_vs_transformer": 0
+    },
+    {
+      "seed": 914,
+      "arm": "lfm3_mini_trihybrid",
+      "report_sha256": "0b217c18fa3ad8602fc280d1080dea165fb6fa407a9f33583f18257e07e411fe",
+      "draw": "59d54f1300b47d5651bf93265df9a149927861caded36878ada134ba4a87fad6",
+      "unique_windows": 9574,
+      "init": "ce444c3a61bea18caf04c0c310b2c408b66da3d4968168f0d111ae6d7d22a164",
+      "review": "e16047add11303271f01177a68509579320979623e4cb4672a60a07905796f14",
+      "params": 249856,
+      "bpc": 1.8916515259258693,
+      "nll": 1.3111929217974345,
+      "byte": 9286,
+      "word": 18,
+      "word_first_byte": 32,
+      "word_terminated": 128,
+      "seconds": 72.11796886600018,
+      "rss": 340.90234375,
+      "fp32_bytes": {
+        "parameters": 999424,
+        "gradients": 999424,
+        "adam_m_v": 1998848,
+        "subtotal": 3997696
+      },
+      "sixNP_proxy": 921069158400,
+      "trace": [
+        [
+          0,
+          8.065108640670822,
+          24,
+          0
+        ],
+        [
+          100,
+          2.9151973466362953,
+          6485,
+          6
+        ],
+        [
+          200,
+          2.634558126482929,
+          7067,
+          12
+        ],
+        [
+          300,
+          2.432018658774497,
+          7597,
+          13
+        ],
+        [
+          600,
+          2.1417380912137625,
+          8504,
+          15
+        ],
+        [
+          900,
+          1.9768724206762032,
+          9010,
+          15
+        ],
+        [
+          1200,
+          1.8916515259258693,
+          9286,
+          18
+        ]
+      ],
+      "report_path": "results/s914/lfm3_mini_trihybrid.json",
+      "paired_delta_bpc_vs_transformer": -0.031203219371646496
+    },
+    {
+      "seed": 914,
+      "arm": "hexode_local_global_separate",
+      "report_sha256": "93f5a66900bc6c039b30e73bad39a1682c9752bbb1f1b93ed33eb76bfb459d4a",
+      "draw": "59d54f1300b47d5651bf93265df9a149927861caded36878ada134ba4a87fad6",
+      "unique_windows": 9574,
+      "init": "522fae8bbee079189419db6a4d669fc8be5b216e9aaa48c72fdd19a86f3dc52f",
+      "review": "9fa8b48780a6bc339901b050c72c4cdf8f2ebc81633e84468275faf9b408c01b",
+      "params": 250096,
+      "bpc": 1.8740141547354052,
+      "nll": 1.2989676276842752,
+      "byte": 9255,
+      "word": 15,
+      "word_first_byte": 31,
+      "word_terminated": 128,
+      "seconds": 180.69835943900011,
+      "rss": 371.5,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.064133155075128,
+          46,
+          0
+        ],
+        [
+          100,
+          2.9786999110721073,
+          6162,
+          8
+        ],
+        [
+          200,
+          2.6034829768586256,
+          7210,
+          10
+        ],
+        [
+          300,
+          2.4157104898977564,
+          7733,
+          13
+        ],
+        [
+          600,
+          2.123866193015072,
+          8570,
+          15
+        ],
+        [
+          900,
+          1.9454372826998685,
+          9085,
+          13
+        ],
+        [
+          1200,
+          1.8740141547354052,
+          9255,
+          15
+        ]
+      ],
+      "report_path": "results/s914/hexode_local_global_separate.json",
+      "paired_delta_bpc_vs_transformer": -0.04884059056211054
+    },
+    {
+      "seed": 914,
+      "arm": "hexode_local_global_overwrite",
+      "report_sha256": "a12274f69a233302f1a2fb8b2020ec3ce5f5714e3c3275f07994e03c437e8615",
+      "draw": "59d54f1300b47d5651bf93265df9a149927861caded36878ada134ba4a87fad6",
+      "unique_windows": 9574,
+      "init": "522fae8bbee079189419db6a4d669fc8be5b216e9aaa48c72fdd19a86f3dc52f",
+      "review": "6c3dcbd667d6c01c04109ffa26500ba3de7477d438db9fb14c7a0cd5139670fc",
+      "params": 250096,
+      "bpc": 1.8659120119239734,
+      "nll": 1.293351650238037,
+      "byte": 9341,
+      "word": 19,
+      "word_first_byte": 32,
+      "word_terminated": 128,
+      "seconds": 182.98490278500003,
+      "rss": 371.50390625,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.064752177963134,
+          67,
+          0
+        ],
+        [
+          100,
+          2.960909544115436,
+          6197,
+          9
+        ],
+        [
+          200,
+          2.6093139741103135,
+          7128,
+          9
+        ],
+        [
+          300,
+          2.4178940790899466,
+          7700,
+          11
+        ],
+        [
+          600,
+          2.115518476176473,
+          8542,
+          16
+        ],
+        [
+          900,
+          1.9601530699450251,
+          9076,
+          17
+        ],
+        [
+          1200,
+          1.8659120119239734,
+          9341,
+          19
+        ]
+      ],
+      "report_path": "results/s914/hexode_local_global_overwrite.json",
+      "paired_delta_bpc_vs_transformer": -0.05694273337354239
+    },
+    {
+      "seed": 915,
+      "arm": "transformer",
+      "report_sha256": "7c95ff8d065cc8e30c86eea42da4c01d533fd69175c504f4725eb7c6ca4e7092",
+      "draw": "f9c85ac2a9d52856f4e7ddc88a30f3fb18586e622acb75d51db00f03ad8c7633",
+      "unique_windows": 9572,
+      "init": "ee5156a11d8eff85c85e987f06a44caa965d68dc33fc8c76441c6b23809e107a",
+      "review": "1d1d0e808bb7f7047122583b272ae014c5bd473c010c3a64f4aa64ae01b0ff42",
+      "params": 249681,
+      "bpc": 1.9516022358630019,
+      "nll": 1.352747587362925,
+      "byte": 9092,
+      "word": 16,
+      "word_first_byte": 29,
+      "word_terminated": 128,
+      "seconds": 118.37462073500001,
+      "rss": 347.7421875,
+      "fp32_bytes": {
+        "parameters": 998724,
+        "gradients": 998724,
+        "adam_m_v": 1997448,
+        "subtotal": 3994896
+      },
+      "sixNP_proxy": 920424038400,
+      "trace": [
+        [
+          0,
+          8.348624471306294,
+          2,
+          0
+        ],
+        [
+          100,
+          3.0753409755204393,
+          5487,
+          2
+        ],
+        [
+          200,
+          2.7595212537460636,
+          6615,
+          10
+        ],
+        [
+          300,
+          2.51388162093051,
+          7392,
+          5
+        ],
+        [
+          600,
+          2.1712478146206275,
+          8415,
+          12
+        ],
+        [
+          900,
+          2.027257902727239,
+          8776,
+          12
+        ],
+        [
+          1200,
+          1.9516022358630019,
+          9092,
+          16
+        ]
+      ],
+      "report_path": "results/s915/transformer.json",
+      "paired_delta_bpc_vs_transformer": 0
+    },
+    {
+      "seed": 915,
+      "arm": "lfm3_mini_trihybrid",
+      "report_sha256": "e22efd4650bb831f756e7ea58dc5e104e4d2f4c4d2e419b9654490904ea12b3d",
+      "draw": "f9c85ac2a9d52856f4e7ddc88a30f3fb18586e622acb75d51db00f03ad8c7633",
+      "unique_windows": 9572,
+      "init": "32b290a62bdebefc11369ac84051ac70b57df41b34018e47d891a60f601353cc",
+      "review": "0b4fea7c46bbc23fb5eb5d8fc700dc855cc5e72062db8bcd11ce5d05fa4011eb",
+      "params": 249856,
+      "bpc": 1.8795940401185687,
+      "nll": 1.3028353095054626,
+      "byte": 9303,
+      "word": 16,
+      "word_first_byte": 32,
+      "word_terminated": 128,
+      "seconds": 68.19977525500008,
+      "rss": 341.203125,
+      "fp32_bytes": {
+        "parameters": 999424,
+        "gradients": 999424,
+        "adam_m_v": 1998848,
+        "subtotal": 3997696
+      },
+      "sixNP_proxy": 921069158400,
+      "trace": [
+        [
+          0,
+          8.058473664655637,
+          25,
+          0
+        ],
+        [
+          100,
+          2.949693735668703,
+          6140,
+          4
+        ],
+        [
+          200,
+          2.6256864874294967,
+          7093,
+          10
+        ],
+        [
+          300,
+          2.435230956460068,
+          7610,
+          9
+        ],
+        [
+          600,
+          2.140381520727532,
+          8474,
+          18
+        ],
+        [
+          900,
+          1.962218701969743,
+          9039,
+          12
+        ],
+        [
+          1200,
+          1.8795940401185687,
+          9303,
+          16
+        ]
+      ],
+      "report_path": "results/s915/lfm3_mini_trihybrid.json",
+      "paired_delta_bpc_vs_transformer": -0.07200819574443318
+    },
+    {
+      "seed": 915,
+      "arm": "hexode_local_global_separate",
+      "report_sha256": "0bd099bfcc3e85ecb397405faeed5be66cd24b96eee2a6933de4cdee341049ad",
+      "draw": "f9c85ac2a9d52856f4e7ddc88a30f3fb18586e622acb75d51db00f03ad8c7633",
+      "unique_windows": 9572,
+      "init": "f0a3bbd8e3d863ea1173e8e723341fb520860010a81508c71d49847dc2a094c8",
+      "review": "5174b7177e60adad53a75711c7a3c7abc90139b6f8cad4b33b7c6e845ffe26ad",
+      "params": 250096,
+      "bpc": 1.868790668999625,
+      "nll": 1.295346983273824,
+      "byte": 9287,
+      "word": 15,
+      "word_first_byte": 31,
+      "word_terminated": 128,
+      "seconds": 170.697678387,
+      "rss": 372.45703125,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.069761757410525,
+          36,
+          0
+        ],
+        [
+          100,
+          2.9740193745651005,
+          6163,
+          6
+        ],
+        [
+          200,
+          2.610519199863785,
+          7061,
+          8
+        ],
+        [
+          300,
+          2.4027356944927947,
+          7803,
+          9
+        ],
+        [
+          600,
+          2.122540751388647,
+          8514,
+          12
+        ],
+        [
+          900,
+          1.9598322936373906,
+          9002,
+          13
+        ],
+        [
+          1200,
+          1.868790668999625,
+          9287,
+          15
+        ]
+      ],
+      "report_path": "results/s915/hexode_local_global_separate.json",
+      "paired_delta_bpc_vs_transformer": -0.08281156686337687
+    },
+    {
+      "seed": 915,
+      "arm": "hexode_local_global_overwrite",
+      "report_sha256": "732c0d88f0fb6982eb4a3f7fe807b4b1f41b239615cba404d81b0bd3506e54f9",
+      "draw": "f9c85ac2a9d52856f4e7ddc88a30f3fb18586e622acb75d51db00f03ad8c7633",
+      "unique_windows": 9572,
+      "init": "f0a3bbd8e3d863ea1173e8e723341fb520860010a81508c71d49847dc2a094c8",
+      "review": "22e22f02200b0adbd0da15fba3389545004a74f996f71d10da113b169d0d55dc",
+      "params": 250096,
+      "bpc": 1.863029083945825,
+      "nll": 1.2913533568382263,
+      "byte": 9308,
+      "word": 19,
+      "word_first_byte": 28,
+      "word_terminated": 128,
+      "seconds": 172.18391143200006,
+      "rss": 371.515625,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.057858792282271,
+          55,
+          0
+        ],
+        [
+          100,
+          2.995564747660405,
+          6065,
+          5
+        ],
+        [
+          200,
+          2.6048109982248127,
+          7192,
+          13
+        ],
+        [
+          300,
+          2.424651437959487,
+          7711,
+          13
+        ],
+        [
+          600,
+          2.1117615094356195,
+          8624,
+          13
+        ],
+        [
+          900,
+          1.9542995544315842,
+          9065,
+          16
+        ],
+        [
+          1200,
+          1.863029083945825,
+          9308,
+          19
+        ]
+      ],
+      "report_path": "results/s915/hexode_local_global_overwrite.json",
+      "paired_delta_bpc_vs_transformer": -0.08857315191717685
+    },
+    {
+      "seed": 916,
+      "arm": "transformer",
+      "report_sha256": "48d50116ade2089a2fea035bea131beb2b6f0be305cf709d156ded80458fde22",
+      "draw": "e874ed00f70f8140b8c600c02bba79ceba0365d7d7bc8e90c7cdeb7eaff0617a",
+      "unique_windows": 9570,
+      "init": "b87190795a1b149cfa75c505afbd89379b9ebbd10240cb26a500676d15140313",
+      "review": "25e49bdafb3cecdb753efc184ab7f6ff254c531604f6a098a5ff449f1125fabe",
+      "params": 249681,
+      "bpc": 1.9422449464673082,
+      "nll": 1.3462616086006165,
+      "byte": 9050,
+      "word": 19,
+      "word_first_byte": 35,
+      "word_terminated": 128,
+      "seconds": 120.64913296600002,
+      "rss": 347.140625,
+      "fp32_bytes": {
+        "parameters": 998724,
+        "gradients": 998724,
+        "adam_m_v": 1997448,
+        "subtotal": 3994896
+      },
+      "sixNP_proxy": 920424038400,
+      "trace": [
+        [
+          0,
+          8.286896871016978,
+          121,
+          0
+        ],
+        [
+          100,
+          3.0765188846961986,
+          5569,
+          5
+        ],
+        [
+          200,
+          2.741512549081367,
+          6619,
+          7
+        ],
+        [
+          300,
+          2.4936446861102146,
+          7347,
+          10
+        ],
+        [
+          600,
+          2.17344085712586,
+          8358,
+          16
+        ],
+        [
+          900,
+          2.0120981709326555,
+          8819,
+          15
+        ],
+        [
+          1200,
+          1.9422449464673082,
+          9050,
+          19
+        ]
+      ],
+      "report_path": "results/s916/transformer.json",
+      "paired_delta_bpc_vs_transformer": 0
+    },
+    {
+      "seed": 916,
+      "arm": "lfm3_mini_trihybrid",
+      "report_sha256": "525953959b4779b28992bda22672ecc31fda5d97437817174dac71041aa44432",
+      "draw": "e874ed00f70f8140b8c600c02bba79ceba0365d7d7bc8e90c7cdeb7eaff0617a",
+      "unique_windows": 9570,
+      "init": "cf4fb1bf98c38e77d25402e86b10ff90e7caa51af17c641e0f3f86ac15e4027d",
+      "review": "58e4615b2c7f87d9359215d3f2dd5fdcb125bdd500eaa9a3511d2f93edafb9cf",
+      "params": 249856,
+      "bpc": 1.8766670673835346,
+      "nll": 1.3008064866065978,
+      "byte": 9261,
+      "word": 18,
+      "word_first_byte": 32,
+      "word_terminated": 128,
+      "seconds": 68.24656074800009,
+      "rss": 340.28125,
+      "fp32_bytes": {
+        "parameters": 999424,
+        "gradients": 999424,
+        "adam_m_v": 1998848,
+        "subtotal": 3997696
+      },
+      "sixNP_proxy": 921069158400,
+      "trace": [
+        [
+          0,
+          8.031079671819684,
+          54,
+          0
+        ],
+        [
+          100,
+          2.9672886615409335,
+          6325,
+          6
+        ],
+        [
+          200,
+          2.623596405204581,
+          7268,
+          11
+        ],
+        [
+          300,
+          2.4391129431225878,
+          7684,
+          16
+        ],
+        [
+          600,
+          2.1348451469550365,
+          8549,
+          12
+        ],
+        [
+          900,
+          1.9602533472959882,
+          9039,
+          17
+        ],
+        [
+          1200,
+          1.8766670673835346,
+          9261,
+          18
+        ]
+      ],
+      "report_path": "results/s916/lfm3_mini_trihybrid.json",
+      "paired_delta_bpc_vs_transformer": -0.06557787908377355
+    },
+    {
+      "seed": 916,
+      "arm": "hexode_local_global_separate",
+      "report_sha256": "9417396a2926a156adc3675afaa3b20a12c0f28b7a1b1b26672e5c01ba742bad",
+      "draw": "e874ed00f70f8140b8c600c02bba79ceba0365d7d7bc8e90c7cdeb7eaff0617a",
+      "unique_windows": 9570,
+      "init": "5f180335284e5af648b1c7f0aaf2c39edd783c0617a95ab00271841f3aff6b4c",
+      "review": "38930c1255fdec63023a210a2614c8d1e5234257097ae1a38708caa7ff17fc49",
+      "params": 250096,
+      "bpc": 1.8767003918885168,
+      "nll": 1.3008295853932699,
+      "byte": 9306,
+      "word": 13,
+      "word_first_byte": 30,
+      "word_terminated": 128,
+      "seconds": 173.58697854799993,
+      "rss": 371.10546875,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.011908903314128,
+          49,
+          0
+        ],
+        [
+          100,
+          2.9388211587310518,
+          6309,
+          10
+        ],
+        [
+          200,
+          2.61244471189009,
+          7207,
+          10
+        ],
+        [
+          300,
+          2.3912730794765635,
+          7867,
+          9
+        ],
+        [
+          600,
+          2.117142880977647,
+          8613,
+          14
+        ],
+        [
+          900,
+          1.9479950430800304,
+          9031,
+          15
+        ],
+        [
+          1200,
+          1.8767003918885168,
+          9306,
+          13
+        ]
+      ],
+      "report_path": "results/s916/hexode_local_global_separate.json",
+      "paired_delta_bpc_vs_transformer": -0.06554455457879138
+    },
+    {
+      "seed": 916,
+      "arm": "hexode_local_global_overwrite",
+      "report_sha256": "f68d1990c92ce98099905ed96c45429dd3eb714b0a3e3247e2787000fb8a7231",
+      "draw": "e874ed00f70f8140b8c600c02bba79ceba0365d7d7bc8e90c7cdeb7eaff0617a",
+      "unique_windows": 9570,
+      "init": "5f180335284e5af648b1c7f0aaf2c39edd783c0617a95ab00271841f3aff6b4c",
+      "review": "b643c56badd7d64e7ffd312803ed9f3dac4389f101ed139010610c12a88f23c8",
+      "params": 250096,
+      "bpc": 1.8605062131127685,
+      "nll": 1.2896046360333762,
+      "byte": 9359,
+      "word": 14,
+      "word_first_byte": 27,
+      "word_terminated": 128,
+      "seconds": 172.0304885989999,
+      "rss": 371.921875,
+      "fp32_bytes": {
+        "parameters": 1000384,
+        "gradients": 1000384,
+        "adam_m_v": 2000768,
+        "subtotal": 4001536
+      },
+      "sixNP_proxy": 921953894400,
+      "trace": [
+        [
+          0,
+          8.0286188981891,
+          60,
+          0
+        ],
+        [
+          100,
+          2.966319602363627,
+          6165,
+          7
+        ],
+        [
+          200,
+          2.59534530816428,
+          7269,
+          9
+        ],
+        [
+          300,
+          2.41526267000593,
+          7777,
+          11
+        ],
+        [
+          600,
+          2.109983524127225,
+          8605,
+          15
+        ],
+        [
+          900,
+          1.934677973536076,
+          9146,
+          12
+        ],
+        [
+          1200,
+          1.8605062131127685,
+          9359,
+          14
+        ]
+      ],
+      "report_path": "results/s916/hexode_local_global_overwrite.json",
+      "paired_delta_bpc_vs_transformer": -0.08173873335453963
+    }
+  ],
+  "summary_confirmatory": {
+    "transformer": {
+      "bpc": {
+        "mean": 1.9386470063509527,
+        "sd": 0.01198273251850497,
+        "median": 1.9400655221216467,
+        "min": 1.9228547452975158,
+        "max": 1.9516022358630019,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      },
+      "byte": {
+        "mean": 9098.25,
+        "sd": 37.259227045122664,
+        "median": 9102.5,
+        "min": 9050,
+        "max": 9138,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      },
+      "word": {
+        "mean": 17.5,
+        "sd": 1.7320508075688772,
+        "median": 17.5,
+        "min": 16,
+        "max": 19,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      },
+      "seconds": {
+        "mean": 123.45080468100002,
+        "sd": 5.073189651484701,
+        "median": 122.76621453350003,
+        "min": 118.37462073500001,
+        "max": 129.89616892200002,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      },
+      "rss": {
+        "mean": 348.05078125,
+        "sd": 0.7472415636372775,
+        "median": 348.16796875,
+        "min": 347.140625,
+        "max": 348.7265625,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      }
+    },
+    "lfm3_mini_trihybrid": {
+      "bpc": {
+        "mean": 1.8830410912561897,
+        "sd": 0.006534920991862352,
+        "median": 1.8819228858576773,
+        "min": 1.8766670673835346,
+        "max": 1.8916515259258693,
+        "paired_deltas": [
+          -0.05363436617919959,
+          -0.031203219371646496,
+          -0.07200819574443318,
+          -0.06557787908377355
+        ],
+        "paired_mean_delta": -0.0556059150947632
+      },
+      "byte": {
+        "mean": 9276.5,
+        "sd": 22.00757445365875,
+        "median": 9273.5,
+        "min": 9256,
+        "max": 9303,
+        "paired_deltas": [
+          143,
+          148,
+          211,
+          211
+        ],
+        "paired_mean_delta": 178.25
+      },
+      "word": {
+        "mean": 16.75,
+        "sd": 1.5,
+        "median": 17,
+        "min": 15,
+        "max": 18,
+        "paired_deltas": [
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "paired_mean_delta": -0.75
+      },
+      "seconds": {
+        "mean": 69.3970140187501,
+        "sd": 1.8529115641570593,
+        "median": 68.63515597700007,
+        "min": 68.19977525500008,
+        "max": 72.11796886600018,
+        "paired_deltas": [
+          -60.87241771599997,
+          -52.76532723499986,
+          -50.17484547999993,
+          -52.40257221799993
+        ],
+        "paired_mean_delta": -54.053790662249924
+      },
+      "rss": {
+        "mean": 341.0361328125,
+        "sd": 0.6154823409025564,
+        "median": 341.052734375,
+        "min": 340.28125,
+        "max": 341.7578125,
+        "paired_deltas": [
+          -6.8359375,
+          -7.82421875,
+          -6.5390625,
+          -6.859375
+        ],
+        "paired_mean_delta": -7.0146484375
+      }
+    },
+    "hexode_local_global_separate": {
+      "bpc": {
+        "mean": 1.8674441279683172,
+        "sd": 0.011910261618521042,
+        "median": 1.871402411867515,
+        "min": 1.8502712962497214,
+        "max": 1.8767003918885168,
+        "paired_deltas": [
+          -0.08761480152626389,
+          -0.04884059056211054,
+          -0.08281156686337687,
+          -0.06554455457879138
+        ],
+        "paired_mean_delta": -0.07120287838263567
+      },
+      "byte": {
+        "mean": 9312.5,
+        "sd": 63.26926584053272,
+        "median": 9296.5,
+        "min": 9255,
+        "max": 9402,
+        "paired_deltas": [
+          289,
+          117,
+          195,
+          256
+        ],
+        "paired_mean_delta": 214.25
+      },
+      "word": {
+        "mean": 14.5,
+        "sd": 1,
+        "median": 15,
+        "min": 13,
+        "max": 15,
+        "paired_deltas": [
+          -1,
+          -4,
+          -1,
+          -6
+        ],
+        "paired_mean_delta": -3
+      },
+      "seconds": {
+        "mean": 176.53821442500004,
+        "sd": 5.214736449091392,
+        "median": 177.14266899350002,
+        "min": 170.697678387,
+        "max": 181.1698413260001,
+        "paired_deltas": [
+          51.27367240400008,
+          55.81506333800007,
+          52.32305765199999,
+          52.93784558199991
+        ],
+        "paired_mean_delta": 53.08740974400001
+      },
+      "rss": {
+        "mean": 370.3857421875,
+        "sd": 2.6646435533707287,
+        "median": 371.302734375,
+        "min": 366.48046875,
+        "max": 372.45703125,
+        "paired_deltas": [
+          17.88671875,
+          22.7734375,
+          24.71484375,
+          23.96484375
+        ],
+        "paired_mean_delta": 22.3349609375
+      }
+    },
+    "hexode_local_global_overwrite": {
+      "bpc": {
+        "mean": 1.8655246625653787,
+        "sd": 0.005239349087015365,
+        "median": 1.864470547934899,
+        "min": 1.8605062131127685,
+        "max": 1.8726513412789483,
+        "paired_deltas": [
+          -0.06523475649703703,
+          -0.05694273337354239,
+          -0.08857315191717685,
+          -0.08173873335453963
+        ],
+        "paired_mean_delta": -0.07312234378557397
+      },
+      "byte": {
+        "mean": 9332.5,
+        "sd": 22.24859546128699,
+        "median": 9331.5,
+        "min": 9308,
+        "max": 9359,
+        "paired_deltas": [
+          209,
+          203,
+          216,
+          309
+        ],
+        "paired_mean_delta": 234.25
+      },
+      "word": {
+        "mean": 17.25,
+        "sd": 2.3629078131263044,
+        "median": 18,
+        "min": 14,
+        "max": 19,
+        "paired_deltas": [
+          1,
+          0,
+          3,
+          -5
+        ],
+        "paired_mean_delta": -0.25
+      },
+      "seconds": {
+        "mean": 176.29235929249998,
+        "sd": 5.248744395458057,
+        "median": 175.077022893,
+        "min": 172.0304885989999,
+        "max": 182.98490278500003,
+        "paired_deltas": [
+          48.07396543199991,
+          58.10160668399999,
+          53.80929069700005,
+          51.381355632999885
+        ],
+        "paired_mean_delta": 52.84155461149996
+      },
+      "rss": {
+        "mean": 370.142578125,
+        "sd": 3.0153829579570854,
+        "median": 371.509765625,
+        "min": 365.62890625,
+        "max": 371.921875,
+        "paired_deltas": [
+          17.03515625,
+          22.77734375,
+          23.7734375,
+          24.78125
+        ],
+        "paired_mean_delta": 22.091796875
+      }
+    }
+  },
+  "summary_all5_descriptive": {
+    "transformer": {
+      "bpc": {
+        "mean": 1.9444075732674597,
+        "sd": 0.01654116274496125,
+        "median": 1.9422449464673082,
+        "min": 1.9228547452975158,
+        "max": 1.967449840933487,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      },
+      "byte": {
+        "mean": 9078,
+        "sd": 55.60125897855192,
+        "median": 9092,
+        "min": 8997,
+        "max": 9138,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      },
+      "word": {
+        "mean": 16.4,
+        "sd": 2.8809720581775866,
+        "median": 16,
+        "min": 12,
+        "max": 19,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      },
+      "seconds": {
+        "mean": 128.5592986466002,
+        "sd": 12.238729219686812,
+        "median": 124.88329610100004,
+        "min": 118.37462073500001,
+        "max": 148.9932745090009,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      },
+      "rss": {
+        "mean": 347.11796875,
+        "sd": 2.183912376127202,
+        "median": 347.7421875,
+        "min": 343.38671875,
+        "max": 348.7265625,
+        "paired_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_mean_delta": 0
+      }
+    },
+    "lfm3_mini_trihybrid": {
+      "bpc": {
+        "mean": 1.8853241099248736,
+        "sd": 0.007621664220182525,
+        "median": 1.8842517315967857,
+        "min": 1.8766670673835346,
+        "max": 1.8944561845996095,
+        "paired_deltas": [
+          -0.07299365633387755,
+          -0.05363436617919959,
+          -0.031203219371646496,
+          -0.07200819574443318,
+          -0.06557787908377355
+        ],
+        "paired_mean_delta": -0.05908346334258607
+      },
+      "byte": {
+        "mean": 9272.4,
+        "sd": 21.14946807841748,
+        "median": 9261,
+        "min": 9256,
+        "max": 9303,
+        "paired_deltas": [
+          259,
+          143,
+          148,
+          211,
+          211
+        ],
+        "paired_mean_delta": 194.4
+      },
+      "word": {
+        "mean": 16.4,
+        "sd": 1.51657508881031,
+        "median": 16,
+        "min": 15,
+        "max": 18,
+        "paired_deltas": [
+          3,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "paired_mean_delta": 0
+      },
+      "seconds": {
+        "mean": 73.48613594699987,
+        "sd": 9.28329422505318,
+        "median": 69.02375120600004,
+        "min": 68.19977525500008,
+        "max": 89.84262365999894,
+        "paired_deltas": [
+          -59.15065084900198,
+          -60.87241771599997,
+          -52.76532723499986,
+          -50.17484547999993,
+          -52.40257221799993
+        ],
+        "paired_mean_delta": -55.07316269960033
+      },
+      "rss": {
+        "mean": 340.896875,
+        "sd": 0.6173148108409466,
+        "median": 340.90234375,
+        "min": 340.28125,
+        "max": 341.7578125,
+        "paired_deltas": [
+          -3.046875,
+          -6.8359375,
+          -7.82421875,
+          -6.5390625,
+          -6.859375
+        ],
+        "paired_mean_delta": -6.22109375
+      }
+    },
+    "hexode_local_global_separate": {
+      "bpc": {
+        "mean": 1.867227141470652,
+        "sd": 0.010325994604252726,
+        "median": 1.868790668999625,
+        "min": 1.8502712962497214,
+        "max": 1.8767003918885168,
+        "paired_deltas": [
+          -0.10109064545349544,
+          -0.08761480152626389,
+          -0.04884059056211054,
+          -0.08281156686337687,
+          -0.06554455457879138
+        ],
+        "paired_mean_delta": -0.07718043179680763
+      },
+      "byte": {
+        "mean": 9325.6,
+        "sd": 62.13131255655235,
+        "median": 9306,
+        "min": 9255,
+        "max": 9402,
+        "paired_deltas": [
+          381,
+          289,
+          117,
+          195,
+          256
+        ],
+        "paired_mean_delta": 247.6
+      },
+      "word": {
+        "mean": 15.2,
+        "sd": 1.7888543819998317,
+        "median": 15,
+        "min": 13,
+        "max": 18,
+        "paired_deltas": [
+          6,
+          -1,
+          -4,
+          -1,
+          -6
+        ],
+        "paired_mean_delta": -1.2
+      },
+      "seconds": {
+        "mean": 179.1320678331997,
+        "sd": 7.350883259259174,
+        "median": 180.69835943900011,
+        "min": 170.697678387,
+        "max": 189.50748146599835,
+        "paired_deltas": [
+          40.51420695699744,
+          51.27367240400008,
+          55.81506333800007,
+          52.32305765199999,
+          52.93784558199991
+        ],
+        "paired_mean_delta": 50.5727691865995
+      },
+      "rss": {
+        "mean": 370.5859375,
+        "sd": 2.3506668767873085,
+        "median": 371.38671875,
+        "min": 366.48046875,
+        "max": 372.45703125,
+        "paired_deltas": [
+          28,
+          17.88671875,
+          22.7734375,
+          24.71484375,
+          23.96484375
+        ],
+        "paired_mean_delta": 23.46796875
+      }
+    },
+    "hexode_local_global_overwrite": {
+      "bpc": {
+        "mean": 1.8647094862981204,
+        "sd": 0.004889851314223431,
+        "median": 1.863029083945825,
+        "min": 1.8605062131127685,
+        "max": 1.8726513412789483,
+        "paired_deltas": [
+          -0.10600105970439988,
+          -0.06523475649703703,
+          -0.05694273337354239,
+          -0.08857315191717685,
+          -0.08173873335453963
+        ],
+        "paired_mean_delta": -0.07969808696933915
+      },
+      "byte": {
+        "mean": 9339.8,
+        "sd": 25.252722625491295,
+        "median": 9341,
+        "min": 9308,
+        "max": 9369,
+        "paired_deltas": [
+          372,
+          209,
+          203,
+          216,
+          309
+        ],
+        "paired_mean_delta": 261.8
+      },
+      "word": {
+        "mean": 16.8,
+        "sd": 2.280350850198276,
+        "median": 17,
+        "min": 14,
+        "max": 19,
+        "paired_deltas": [
+          3,
+          1,
+          0,
+          3,
+          -5
+        ],
+        "paired_mean_delta": 0.4
+      },
+      "seconds": {
+        "mean": 179.12964389600026,
+        "sd": 7.804672184207234,
+        "median": 177.97013435399992,
+        "min": 172.0304885989999,
+        "max": 190.4787823100014,
+        "paired_deltas": [
+          41.485507801000495,
+          48.07396543199991,
+          58.10160668399999,
+          53.80929069700005,
+          51.381355632999885
+        ],
+        "paired_mean_delta": 50.57034524940006
+      },
+      "rss": {
+        "mean": 370.309375,
+        "sd": 2.637898173717542,
+        "median": 371.50390625,
+        "min": 365.62890625,
+        "max": 371.921875,
+        "paired_deltas": [
+          27.58984375,
+          17.03515625,
+          22.77734375,
+          23.7734375,
+          24.78125
+        ],
+        "paired_mean_delta": 23.19140625
+      }
+    }
+  },
+  "overwrite_minus_separate_confirmatory": {
+    "deltas": [
+      0.022380045029226858,
+      -0.008102142811431845,
+      -0.005761585053799978,
+      -0.016194178775748247
+    ],
+    "mean": -0.001919465402938303,
+    "sample_sd": 0.0168049698251025,
+    "wins_overwrite": 3,
+    "wins_separate": 1,
+    "ties": 0
+  },
+  "report_source_commit": "c16ceff450a0100621bddb20d5949526a017b801",
+  "source_prereg_commit": "adb4e61967496039c6458d91b3a401b712a7a0b8",
+  "confirmatory_sign_counts": {
+    "transformer": {
+      "lower_bpc": 0,
+      "equal_bpc": 4,
+      "higher_bpc": 0
+    },
+    "lfm3_mini_trihybrid": {
+      "lower_bpc": 4,
+      "equal_bpc": 0,
+      "higher_bpc": 0
+    },
+    "hexode_local_global_separate": {
+      "lower_bpc": 4,
+      "equal_bpc": 0,
+      "higher_bpc": 0
+    },
+    "hexode_local_global_overwrite": {
+      "lower_bpc": 4,
+      "equal_bpc": 0,
+      "higher_bpc": 0
+    }
+  }
+}

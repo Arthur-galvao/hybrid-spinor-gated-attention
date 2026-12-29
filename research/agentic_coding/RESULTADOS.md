@@ -317,3 +317,21 @@ NNT mais enxuta: D96 e quatro estados distintos, bloco nativo Spinor + SwiGLU co
 Ambas completaram 600 atualizações, 7.200 rótulos, 57.600 posições visíveis/230.400 processadas, seed1501, 937 exemplos únicos, mesmo digest; CE final 2,155197/2,084159, 0/190 pares com ambas respostas corretas e 0/61 grupos completos. Critério prévio de ≥70% fácil não atingido (30%/35%). **Não há evidência de retenção útil nem conclusão sobre topologia em regime aprendido.** Sem comparação CoT textual, não demonstra sua substituição. A recuperação após reset foi uma nova execução integral com treinador reconstruído, aprovado e publicado antes do treino; primeiros checkpoints perdidos e não combinados.
 
 Memória: 4.001.968 B (~3,817 MiB) de parâmetros, gradientes e dois momentos AdamW FP32 em ambos, fora ativações/temporários/runtime. RSS CPU processo inteiro, não VRAM. Nenhuma demonstração de qualidade equivalente a denso4B em 8GB. Não alterar a tarefa nem escalar com base nesta evidência. R15 concluída; decisão de próximos testes a cargo de Arthur (replicação dos candidatos anteriores ou revisitar objetivo/computação latente).
+
+
+#### R16 — replicação confirmatória TinyStories, NNT descontinuada
+
+[Post-mortem NNT](r15/NNT_POSTMORTEM.md). Decisão de ROI: não abrir novos treinos NNT. [Protocolo registrado](r16/replication/PROTOCOL.md), [relatório e gráficos](r16/replication/README.md), [avaliação cega](r16/replication/BLIND_RANKING.md).
+
+Quatro candidatos/controle ~250k, seed912 descoberta usada para seleção, não entra na confirmação. **16 novos treinos** 4 braços × 4 seeds913–916, todos concluídos e independentemente auditados; mesmos dados públicos TinyStories ASCII, 614.400 alvos por treino, dentro de cada seed mesma amostragem e validação fixa 15.360 bytes/128 palavras. O HexODE pareado preserva inicialização idêntica por seed; demais grafos diferem. Todas as ondas salvas e verificadas na branch.
+
+| Modelo | BPC 913 | 914 | 915 | 916 | média 4 novas | SD amostral | redução média vs T |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Transformer |1.937886|1.922855|1.951602|1.942245|1.938647|.011983|—|
+| Mini LFM tri-híbrido |1.884252|1.891652|1.879594|1.876667|1.883041|.006535|2,87%|
+| HexODE separado |1.850271|1.874014|1.868791|1.876700|1.867444|.011910|3,67%|
+| HexODE sobrescrita |1.872651|1.865912|1.863029|1.860506|1.865525|.005239|3,77%|
+
+Os três candidatos vencem Transformer em BPC nas 4 novas seeds. Sobrescrita vs separado: diferenças pareadas +.022380, −.008102, −.005762, −.016194; média−.001919 ± SD.016805. Não há base sólida para superioridade entre rotas. Acertos por byte médios T/mini/sep/overwrite 9098,25/9276,5/9312,5/9332,5 de15360; palavra 17,5/16,75/14,5/17,25 de128. Não replicou ganho lexical consistente. Mediana tempo CPU ref. 122,77/68,64/177,14/175,08s; RSS 348,17/341,05/371,30/371,51MiB. Pesos+grads+Adam FP32 analítico 3.994.896/3.997.696/4.001.536/4.001.536B (exclui ativações/runtime e temporários; não pico). Sem VRAM/GPU ou iso-FLOP, não equivale a denso4B.
+
+Revisor cego novo seleciona mini tri-híbrido como ponto prático e HexODE overwrite como opção orientada a qualidade, Transformer controle; não prioriza separado dado empate de BPC e acerto lexical menor. Interpretação: evidência direcional consistente nas quatro novas seeds e mesma validação, não significância generalizável ou ganho causal isolado de Spinor. Mini sem Spinor é referência eficiente indispensável. Próxima escala depende de Arthur; não iniciada. Literatura sugerida pelo Arthur: [Tensor Programs](https://arxiv.org/html/2612.43392v1) caracteriza variabilidade/correlação em loops na inicialização; [Polyphase](https://arxiv.org/abs/2612.39608) explora estados paralelos com média de distribuições; [Wait-CS](https://arxiv.org/abs/2612.15632) investiga estados de espera; são referências e hipóteses futuras, não testes deste projeto. Não reabrir NNT/JEPA.
