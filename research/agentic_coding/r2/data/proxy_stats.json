@@ -1,0 +1,43 @@
+{
+  "type": "synthetic binary workflow-state next-action proxy; not actual coding",
+  "final_locked": true,
+  "final_shift": "distinct task concepts and template grammar, same four underlying transition rules; train/dev share grammar, projects disjoint",
+  "splits": {
+    "train": {
+      "records": 10000,
+      "tokens": 900560,
+      "sha256": "935437ae86b36a1061029b13fa2f24a09c9234827ea22bc52b96693ad295ff5c",
+      "action_counts": {
+        "T": 2500,
+        "W": 2500,
+        "R": 2500,
+        "S": 2500
+      },
+      "max_prompt_bytes": 85
+    },
+    "dev": {
+      "records": 1000,
+      "tokens": 89944,
+      "sha256": "7603ab98b914461e98ad5923ef79c914d80cd93ef4fe7be03a54a244eb9c38cd",
+      "action_counts": {
+        "R": 250,
+        "W": 250,
+        "T": 250,
+        "S": 250
+      },
+      "max_prompt_bytes": 85
+    },
+    "final": {
+      "records": 1000,
+      "tokens": 107638,
+      "sha256": "327456129277f8e6544f82aa66147fe8cbc8e2ca2e4d478563e69da40e20df08",
+      "action_counts": {
+        "R": 250,
+        "S": 250,
+        "T": 250,
+        "W": 250
+      },
+      "max_prompt_bytes": 99
+    }
+  }
+}

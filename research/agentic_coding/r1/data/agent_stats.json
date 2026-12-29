@@ -1,0 +1,28 @@
+{
+  "type": "synthetic tool/state proxy, not real agentic coding benchmark",
+  "encoding": {
+    "bytes": "0..255",
+    "pad": 256,
+    "bos": 257,
+    "eos": 258,
+    "sep": 259
+  },
+  "train": {
+    "records": 12000,
+    "tokens": 1193292,
+    "sha256": "eaf95415ec4b430b02e7f37e04a75addf0c08d16583bbf54010b6fdb33c9581f"
+  },
+  "val": {
+    "records": 1200,
+    "tokens": 119303,
+    "sha256": "7fc0f1b8a568b9e536b3c33ff9be1cbf15e5cd178b79ed45649b5f2e68b329bf"
+  },
+  "heldout_action_counts": {
+    "R": 300,
+    "W": 300,
+    "T": 300,
+    "S": 300
+  },
+  "heldout_max_prompt_bytes": 98,
+  "limitations": "Same task concepts and template distribution, disjoint project/path IDs and prompts. Action tied to explicit state; no multi-step execution, editing correctness, or generalization claim."
+}

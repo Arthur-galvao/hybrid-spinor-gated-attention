@@ -1,0 +1,61 @@
+{
+  "results": {
+    "spinor_gated": {
+      "n_pairs": 1,
+      "pairs": [
+        {
+          "seed": 101,
+          "code_nll_delta": -0.025656561056773164,
+          "agent_nll_delta": -0.08705025911331177,
+          "throughput_ratio": 0.28336148640383574,
+          "rss_ratio": 1.3280512131574662,
+          "choice_delta_pp": 0.0,
+          "unrestricted_delta_pp": 0.0,
+          "pair_counts": {
+            "win": 0,
+            "loss": 0,
+            "both_correct": 300,
+            "both_wrong": 900
+          }
+        }
+      ],
+      "median": {
+        "code_nll_delta": -0.025656561056773164,
+        "agent_nll_delta": -0.08705025911331177,
+        "throughput_ratio": 0.28336148640383574,
+        "rss_ratio": 1.3280512131574662,
+        "choice_delta_pp": 0.0,
+        "unrestricted_delta_pp": 0.0
+      }
+    },
+    "spinor_loopfilm": {
+      "n_pairs": 1,
+      "pairs": [
+        {
+          "seed": 101,
+          "code_nll_delta": -0.029285450776418198,
+          "agent_nll_delta": -0.08108989397684718,
+          "throughput_ratio": 0.2298016300082431,
+          "rss_ratio": 1.315522716170005,
+          "choice_delta_pp": 0.0,
+          "unrestricted_delta_pp": 0.0,
+          "pair_counts": {
+            "win": 0,
+            "loss": 0,
+            "both_correct": 300,
+            "both_wrong": 900
+          }
+        }
+      ],
+      "median": {
+        "code_nll_delta": -0.029285450776418198,
+        "agent_nll_delta": -0.08108989397684718,
+        "throughput_ratio": 0.2298016300082431,
+        "rss_ratio": 1.315522716170005,
+        "choice_delta_pp": 0.0,
+        "unrestricted_delta_pp": 0.0
+      }
+    }
+  },
+  "limitations": "Three seeds are descriptive, not a population confidence interval. Synthetic cases reuse fixed templates; don't pretend 1200 IID tasks. Throughput includes shared host load; no independent GPU data."
+}

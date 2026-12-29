@@ -1,0 +1,110 @@
+{
+  "source": "SWE-at-Scale/SWE-at-Scale-Trajectories",
+  "revision": "5b07a4343abee4680f5ff28cf10ef2d38eb11059",
+  "official_validation_touched": false,
+  "rows_raw": 675,
+  "exclude": {
+    "no_verified_current_permissive_repo_license": 487
+  },
+  "splits": {
+    "train": {
+      "trajectories": 154,
+      "repos": 10,
+      "contexts": {
+        "128": {
+          "records": 3339,
+          "removed_cross_split_prompt_collision": 0,
+          "tokens": 372658,
+          "sha256": "595466b563555a78b7881e1364490b93ddfed0f95968e543f6bae09e6f939438",
+          "action_counts": {
+            "R": 1712,
+            "W": 628,
+            "O": 656,
+            "T": 189,
+            "S": 154
+          },
+          "max_len": 115
+        },
+        "256": {
+          "records": 3348,
+          "removed_cross_split_prompt_collision": 0,
+          "tokens": 786545,
+          "sha256": "de4ce8353aac51b3cb3428094c18134ea1787bee1a7de6d3eff3c95fbf35cd67",
+          "action_counts": {
+            "R": 1713,
+            "W": 628,
+            "O": 660,
+            "T": 193,
+            "S": 154
+          },
+          "max_len": 243
+        },
+        "512": {
+          "records": 3349,
+          "removed_cross_split_prompt_collision": 0,
+          "tokens": 1609284,
+          "sha256": "6ac389dc6a683113d7d1b98fad249e81ff8b8b38ad57d9e92d17b74a8d59c569",
+          "action_counts": {
+            "R": 1714,
+            "W": 628,
+            "O": 660,
+            "T": 193,
+            "S": 154
+          },
+          "max_len": 499
+        }
+      }
+    },
+    "dev": {
+      "trajectories": 34,
+      "repos": 3,
+      "contexts": {
+        "128": {
+          "records": 827,
+          "removed_cross_split_prompt_collision": 0,
+          "tokens": 92182,
+          "sha256": "b273c5360a9327aa5c47d3afe06ce9cc2ff339a4b947302f7e6a860a6cf6f20d",
+          "action_counts": {
+            "R": 457,
+            "O": 122,
+            "W": 161,
+            "T": 53,
+            "S": 34
+          },
+          "max_len": 115
+        },
+        "256": {
+          "records": 837,
+          "removed_cross_split_prompt_collision": 0,
+          "tokens": 196323,
+          "sha256": "eb120f41be0c6e8bcf87584514931643f3f0587e6b0727475068f0af553633e7",
+          "action_counts": {
+            "R": 457,
+            "O": 129,
+            "W": 161,
+            "T": 56,
+            "S": 34
+          },
+          "max_len": 243
+        },
+        "512": {
+          "records": 837,
+          "removed_cross_split_prompt_collision": 0,
+          "tokens": 401887,
+          "sha256": "203d288c502a301cb85812b010713adbdd08072225d05329cbcc1e77575c8b7b",
+          "action_counts": {
+            "R": 457,
+            "O": 129,
+            "W": 161,
+            "T": 56,
+            "S": 34
+          },
+          "max_len": 499
+        }
+      }
+    }
+  },
+  "license_gate": "Apache-2.0 dataset card, current public GitHub permissive repo SPDX allowlist, originating exact revisions absent/not fully verified. Research only, no publication/weights redistribution pending provenance.",
+  "representation": "teacher-forced next shell text, R/W/T/S/O heuristic classifications, no execution, no gold patches or reasoning_content, only prior user/observation; fixed target token budget independent of label, parallel siblings not revealed to one another, snippets clipped; source commands not fully preserved.",
+  "split": "repo-hash 70/30, official train only; exact normalized issue/trajectory-id dedup, no near duplicate guarantee"
+}

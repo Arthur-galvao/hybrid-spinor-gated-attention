@@ -1,0 +1,46 @@
+{
+  "dataset": "PiotrSty/code-search-net-mit",
+  "revision": "e7b053345de5afdd7999699ba040ebf65f77ef9f",
+  "url": "https://huggingface.co/datasets/PiotrSty/code-search-net-mit/resolve/e7b053345de5afdd7999699ba040ebf65f77ef9f/code_search_net_mit.parquet",
+  "download_range_bytes": 12111538,
+  "row_groups": [
+    0,
+    25,
+    62,
+    100,
+    124
+  ],
+  "byte_vocab": 260,
+  "raw_rows": 10077,
+  "exclusion_counts": {
+    "not_upstream_train": 844,
+    "length": 26
+  },
+  "splits": {
+    "val": {
+      "records": 600,
+      "repos": 37,
+      "tokens": 464056,
+      "languages": {
+        "java": 295,
+        "python": 137,
+        "go": 168
+      },
+      "sha256": "cc38e2ddf22e05d823b0a3c44b6236e1a911df7c6f8f03419dff2827c9bc39b3",
+      "data_sources_sha256": "3b9d3e9fa140001d03493152495eb97bf44317c16c0ebb0320965c17c2453e58"
+    },
+    "train": {
+      "records": 2400,
+      "repos": 139,
+      "tokens": 2524213,
+      "languages": {
+        "python": 1504,
+        "go": 727,
+        "java": 169
+      },
+      "sha256": "1cd06ebf2da6b7d8c9551fcac0c5f4d7d54b7341d60db13ae07bfef427ebac8e",
+      "data_sources_sha256": "513f1899fcce4906329a4bfc8b489b56e33c32da9af9bca18195ebfd4cd29f3b"
+    }
+  },
+  "limitations": "License attribution per card is repo-level, not file-level; no PII scrub or independent license verification. Exact and whitespace-normalized dedup; near-dedup Jaccard >=0.8 among candidates sharing one of eight lowest 5-token shingle hashes. No guarantee of all benchmark overlap removal; upstream validation/test excluded and marker heuristic."
+}

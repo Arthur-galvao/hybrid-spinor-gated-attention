@@ -1,0 +1,93 @@
+{
+  "alecthomas/voluptuous": {
+    "default_branch": "master",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/alecthomas/voluptuous",
+    "spdx": "BSD-3-Clause"
+  },
+  "arrow-py/arrow": {
+    "default_branch": "master",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/arrow-py/arrow",
+    "spdx": "Apache-2.0"
+  },
+  "borntyping/python-colorlog": {
+    "default_branch": "main",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/borntyping/python-colorlog",
+    "spdx": "MIT"
+  },
+  "dbader/schedule": {
+    "default_branch": "master",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/dbader/schedule",
+    "spdx": "MIT"
+  },
+  "hukkin/tomli": {
+    "default_branch": "master",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/hukkin/tomli",
+    "spdx": "MIT"
+  },
+  "jaredpalmer/formik": {
+    "default_branch": "main",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/jaredpalmer/formik",
+    "spdx": "Apache-2.0"
+  },
+  "josdejong/mathjs": {
+    "default_branch": "develop",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/josdejong/mathjs",
+    "spdx": "Apache-2.0"
+  },
+  "mochajs/mocha": {
+    "default_branch": "main",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/mochajs/mocha",
+    "spdx": "MIT"
+  },
+  "pydantic/pydantic": {
+    "default_branch": "main",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/pydantic/pydantic",
+    "spdx": "MIT"
+  },
+  "pygments/pygments": {
+    "default_branch": "master",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/pygments/pygments",
+    "spdx": "BSD-2-Clause"
+  },
+  "pyparsing/pyparsing": {
+    "default_branch": "master",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/pyparsing/pyparsing",
+    "spdx": "MIT"
+  },
+  "sqlfluff/sqlfluff": {
+    "default_branch": "main",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/sqlfluff/sqlfluff",
+    "spdx": "MIT"
+  },
+  "tobymao/sqlglot": {
+    "default_branch": "main",
+    "historical_base_commit_verified": false,
+    "observed_at": "2026-12-29",
+    "source": "https://api.github.com/repos/tobymao/sqlglot",
+    "spdx": "MIT"
+  }
+}

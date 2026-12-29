@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.npy
+*.pt
+*.jsonl
+*.log
+*.bin
+range_cache/
+venv/
+*.probe
+viewer_*.json
+*.source
+repo_license_current.json
+
+r1/bench/results/
