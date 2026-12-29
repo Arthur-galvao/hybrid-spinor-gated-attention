@@ -35,4 +35,19 @@ Repositório original e main preservados. CodeSearchNet MIT e SWE-at-Scale pinad
 
 ## R7 — Diagnóstico do histórico real
 
-Mesmos 3348 registros de treino e 837 DEV alinhados por trajetória/chamada e rótulo (um único registro T512 extra excluído do treino). TF-IDF char3–5 + word1–2 balanceado, vocabulário/fitting só no treino, configuração fixa: macro recall 30,52% (T256) → **45,72% (T512)**; acurácia global 34,65% → 42,53%, ainda inferior à maioria de 54,60%. Fração de comandos anteriores reconhecidos por heurística 2,63% → 47,19%. O contexto maior contém mais issue e histórico, portanto não isola qual informação causa o ganho, nem demonstra melhora neural ou execução real. [Relatório e gráfico](r7/diagnostic/README.md) · próximo teste: diagnóstico neural de cinco classes, alinhado e com amostragem idêntica. Nenhum conjunto final acessado.
+Mesmos 3348 registros de treino e 837 DEV alinhados por trajetória/chamada e rótulo (um único registro T512 extra excluído do treino). TF-IDF char3–5 + word1–2 balanceado, vocabulário/fitting só no treino, configuração fixa: macro recall 30,52% (T256) → **45,72% (T512)**; acurácia global 34,65% → 42,53%, ainda inferior à maioria de 54,60%. Fração de comandos anteriores reconhecidos por heurística 2,63% → 47,19%. O contexto maior contém mais issue e histórico, portanto não isola qual informação causa o ganho, nem demonstra por si só melhora neural ou execução real. [Relatório e gráfico](r7/diagnostic/README.md) · diagnóstico neural abaixo. Nenhum conjunto final acessado.
+
+
+### R7 — Diagnóstico neural confirmado
+
+Transformer de 249.681 parâmetros, seed701, inicialização idêntica, mesmos 2.400 exemplos balanceados (480 por classe; 1.426 únicos), 300 atualizações, 837 registros DEV alinhados. Apenas cinco logits para classificação de ação; não é geração livre de comandos ou avaliação de reparo.
+
+| Métrica | T256 | T512 |
+|---|---:|---:|
+| Macro recall | 32,01% | 42,61% |
+| Acurácia global | 33,93% | 40,38% |
+| Acertos minoritários | 98/380 | 127/380 |
+| CE restrita | 1,45385 | 1,27790 |
+| Posições processadas | 465.600 | 1.080.000 |
+
++10,59 pontos percentuais de macro recall, mas 2,32× posições de entrada, não iso-compute. Quatro de cinco classes melhoraram, O piorou. No T512, o TF-IDF clássico ainda supera o neural (macro 45,72% e raw 42,53%); maioria raw 54,60%. Revisão independente das oito matrizes de confusão, hashes, amostragem e controles. Uma seed, DEV reutilizado, sem promoção de arquitetura nem capacidade real. [Relatórios e gráfico de comparação](r7/observations/neural_context/) · [Protocolo](r7/bench/CONTEXT_ACTION_PROTOCOL.md). Próximo teste: escolher informação do histórico dentro do orçamento compacto, sem olhar resultados DEV para ajustar a seleção.

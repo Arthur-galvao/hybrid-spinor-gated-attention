@@ -1,0 +1,240 @@
+{
+  "source_data_rechecked": true,
+  "all_arms_matched": true,
+  "selection_digest": "e33bce95929f302b17fe30d095d0358466ad4c32c4b3f592b6b7591d3e54af68",
+  "data_hashes": {
+    "train_256.jsonl": "afb39835d3b2780aadbac0a3299843ff007e3bdf5f731206faee08792842ebe3",
+    "train_256.npy": "de4ce8353aac51b3cb3428094c18134ea1787bee1a7de6d3eff3c95fbf35cd67",
+    "dev_256.jsonl": "e265c01f1c583de7668ad4c145d7697f858e1697605c4bcf7e35571b7d4e9586",
+    "dev_256.npy": "eb120f41be0c6e8bcf87584514931643f3f0587e6b0727475068f0af553633e7",
+    "train_512.jsonl": "0499ca2e9acb3f5569520b3b8d2c02fee3609d47cf85cbe3b15f2f44d0730d6f",
+    "train_512.npy": "6ac389dc6a683113d7d1b98fad249e81ff8b8b38ad57d9e92d17b74a8d59c569",
+    "dev_512.jsonl": "2d8f9409bb9c917afe2f6e635ab51b1398788f18fd46b12ce463584dcf3134d5",
+    "dev_512.npy": "203d288c502a301cb85812b010713adbdd08072225d05329cbcc1e77575c8b7b"
+  },
+  "contexts": {
+    "256": {
+      "params": 249681,
+      "initialization_digest": "dd0176c5ff0a5cb37fe29687e3815d6357b51ea7639c6841b0c3e1a7544b96c5",
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 457108,
+        "processed_positions": 465600,
+        "padding_positions": 8492,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "unique_records": 1426,
+      "train_seconds": 81.56015071000184,
+      "params_positions_proxy": 697508841600,
+      "input_digest": "a5bd15c39c8659d2fa5299606db43ba149e99b18049a2063b524f2db15283459",
+      "terminal": {
+        "n": 837,
+        "restricted_action_ce": 1.4538512136831683,
+        "accuracy": 0.33930704898446834,
+        "macro_action_accuracy": 0.32012259990915276,
+        "minority_n": 380,
+        "minority_correct": 98,
+        "by_class": {
+          "R": {
+            "n": 457,
+            "correct": 186,
+            "recall": 0.40700218818380746
+          },
+          "W": {
+            "n": 161,
+            "correct": 37,
+            "recall": 0.22981366459627328
+          },
+          "T": {
+            "n": 56,
+            "correct": 10,
+            "recall": 0.17857142857142858
+          },
+          "S": {
+            "n": 34,
+            "correct": 18,
+            "recall": 0.5294117647058824
+          },
+          "O": {
+            "n": 129,
+            "correct": 33,
+            "recall": 0.2558139534883721
+          }
+        },
+        "confusion": [
+          [
+            186,
+            79,
+            104,
+            33,
+            55
+          ],
+          [
+            33,
+            37,
+            34,
+            12,
+            45
+          ],
+          [
+            8,
+            10,
+            10,
+            5,
+            23
+          ],
+          [
+            3,
+            6,
+            2,
+            18,
+            5
+          ],
+          [
+            21,
+            30,
+            23,
+            22,
+            33
+          ]
+        ],
+        "confusion_labels": [
+          "R",
+          "W",
+          "T",
+          "S",
+          "O"
+        ],
+        "visible_positions": 155703,
+        "processed_positions": 162378,
+        "padding_positions": 6675,
+        "majority_reference": {
+          "accuracy": 0.5459976105137395,
+          "macro_action_accuracy": 0.2
+        }
+      },
+      "classical_reference": {
+        "raw": 0.34647550776583036,
+        "macro": 0.305222770055778
+      }
+    },
+    "512": {
+      "params": 249681,
+      "initialization_digest": "dd0176c5ff0a5cb37fe29687e3815d6357b51ea7639c6841b0c3e1a7544b96c5",
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 1058628,
+        "processed_positions": 1080000,
+        "padding_positions": 21372,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "unique_records": 1426,
+      "train_seconds": 241.27796142300576,
+      "params_positions_proxy": 1617932880000,
+      "input_digest": "35e0ce5621f15323b891cb188c0e1042e04e68150e2d6a1fda298c4a2cca135c",
+      "terminal": {
+        "n": 837,
+        "restricted_action_ce": 1.2778991530237669,
+        "accuracy": 0.4038231780167264,
+        "macro_action_accuracy": 0.4260595254379273,
+        "minority_n": 380,
+        "minority_correct": 127,
+        "by_class": {
+          "R": {
+            "n": 457,
+            "correct": 211,
+            "recall": 0.4617067833698031
+          },
+          "W": {
+            "n": 161,
+            "correct": 63,
+            "recall": 0.391304347826087
+          },
+          "T": {
+            "n": 56,
+            "correct": 13,
+            "recall": 0.23214285714285715
+          },
+          "S": {
+            "n": 34,
+            "correct": 30,
+            "recall": 0.8823529411764706
+          },
+          "O": {
+            "n": 129,
+            "correct": 21,
+            "recall": 0.16279069767441862
+          }
+        },
+        "confusion": [
+          [
+            211,
+            154,
+            42,
+            4,
+            46
+          ],
+          [
+            54,
+            63,
+            18,
+            2,
+            24
+          ],
+          [
+            9,
+            25,
+            13,
+            0,
+            9
+          ],
+          [
+            2,
+            0,
+            0,
+            30,
+            2
+          ],
+          [
+            35,
+            45,
+            27,
+            1,
+            21
+          ]
+        ],
+        "confusion_labels": [
+          "R",
+          "W",
+          "T",
+          "S",
+          "O"
+        ],
+        "visible_positions": 361267,
+        "processed_positions": 376650,
+        "padding_positions": 15383,
+        "majority_reference": {
+          "accuracy": 0.5459976105137395,
+          "macro_action_accuracy": 0.2
+        }
+      },
+      "classical_reference": {
+        "raw": 0.4253285543608124,
+        "macro": 0.4571624677067142
+      }
+    }
+  },
+  "note": "Matched examples/labels/initialization, context positions differ; restricted action-only teacher-forced diagnostic, not unrestricted generation or actual SWE."
+}

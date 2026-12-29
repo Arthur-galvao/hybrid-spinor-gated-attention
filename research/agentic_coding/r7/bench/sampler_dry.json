@@ -1,0 +1,114 @@
+{
+  "256": {
+    "100": {
+      "selection_digest": "c27d724cb59701f7a4e058c3b5d299d1ece56e0ce07085183c9bbd1b89825586",
+      "input_digest": "839661a8867f0222b1e2f4b081095ce980d80ab3d0863078e8957350ab867c0d",
+      "counts": {
+        "actions": 800,
+        "visible_positions": 152166,
+        "processed_positions": 155200,
+        "padding_positions": 3034,
+        "by_action": {
+          "R": 160,
+          "W": 160,
+          "T": 160,
+          "S": 160,
+          "O": 160
+        }
+      },
+      "unique_records": 648
+    },
+    "200": {
+      "selection_digest": "e3971b6021f9095490e21f432002b45f3e0e38d49c2b771774cc15a1c7887caa",
+      "input_digest": "49b6fa1e033dd34cbba6e6d7c0233005d821fecaa739435550f739f55fb1e3c4",
+      "counts": {
+        "actions": 1600,
+        "visible_positions": 304774,
+        "processed_positions": 310400,
+        "padding_positions": 5626,
+        "by_action": {
+          "R": 320,
+          "W": 320,
+          "T": 320,
+          "S": 320,
+          "O": 320
+        }
+      },
+      "unique_records": 1094
+    },
+    "300": {
+      "selection_digest": "e33bce95929f302b17fe30d095d0358466ad4c32c4b3f592b6b7591d3e54af68",
+      "input_digest": "a5bd15c39c8659d2fa5299606db43ba149e99b18049a2063b524f2db15283459",
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 457108,
+        "processed_positions": 465600,
+        "padding_positions": 8492,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "unique_records": 1426
+    }
+  },
+  "512": {
+    "100": {
+      "selection_digest": "c27d724cb59701f7a4e058c3b5d299d1ece56e0ce07085183c9bbd1b89825586",
+      "input_digest": "15997f16e76f50da96bc8e7b6ae2ae64271a0c465c8f4abe54a802102248cefc",
+      "counts": {
+        "actions": 800,
+        "visible_positions": 352182,
+        "processed_positions": 360000,
+        "padding_positions": 7818,
+        "by_action": {
+          "R": 160,
+          "W": 160,
+          "T": 160,
+          "S": 160,
+          "O": 160
+        }
+      },
+      "unique_records": 648
+    },
+    "200": {
+      "selection_digest": "e3971b6021f9095490e21f432002b45f3e0e38d49c2b771774cc15a1c7887caa",
+      "input_digest": "6023adcca98b83515e771cf4dce00b00996dcd2d9dd7a16cd97e21e87a85e732",
+      "counts": {
+        "actions": 1600,
+        "visible_positions": 705798,
+        "processed_positions": 720000,
+        "padding_positions": 14202,
+        "by_action": {
+          "R": 320,
+          "W": 320,
+          "T": 320,
+          "S": 320,
+          "O": 320
+        }
+      },
+      "unique_records": 1094
+    },
+    "300": {
+      "selection_digest": "e33bce95929f302b17fe30d095d0358466ad4c32c4b3f592b6b7591d3e54af68",
+      "input_digest": "35e0ce5621f15323b891cb188c0e1042e04e68150e2d6a1fda298c4a2cca135c",
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 1058628,
+        "processed_positions": 1080000,
+        "padding_positions": 21372,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "unique_records": 1426
+    }
+  }
+}

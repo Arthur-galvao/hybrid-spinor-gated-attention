@@ -1,0 +1,180 @@
+{
+  "config": {
+    "context": 256,
+    "seed": 701,
+    "steps": 300,
+    "batch": 8,
+    "threads": 1,
+    "lr": 0.003,
+    "eval_every": 100,
+    "objective": "restricted 5-class CE at true visible prefix end; no code/argument CE",
+    "params": 249681,
+    "model_config": {
+      "variant": "transformer",
+      "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+      "vocab_size": 260,
+      "target_params": 250000,
+      "parameters": 249681,
+      "param_delta_pct": -0.1276000000000055,
+      "d_model": 80,
+      "n_spinors": 16,
+      "n_loops": 2,
+      "d_exp": 61,
+      "n_experts": 4,
+      "max_seq_len": 256,
+      "window": null,
+      "tied_embeddings": false
+    },
+    "initialization_digest": "dd0176c5ff0a5cb37fe29687e3815d6357b51ea7639c6841b0c3e1a7544b96c5",
+    "data_hashes": {
+      "train_256.jsonl": "afb39835d3b2780aadbac0a3299843ff007e3bdf5f731206faee08792842ebe3",
+      "train_256.npy": "de4ce8353aac51b3cb3428094c18134ea1787bee1a7de6d3eff3c95fbf35cd67",
+      "dev_256.jsonl": "e265c01f1c583de7668ad4c145d7697f858e1697605c4bcf7e35571b7d4e9586",
+      "dev_256.npy": "eb120f41be0c6e8bcf87584514931643f3f0587e6b0727475068f0af553633e7",
+      "train_512.jsonl": "0499ca2e9acb3f5569520b3b8d2c02fee3609d47cf85cbe3b15f2f44d0730d6f",
+      "train_512.npy": "6ac389dc6a683113d7d1b98fad249e81ff8b8b38ad57d9e92d17b74a8d59c569",
+      "dev_512.jsonl": "2d8f9409bb9c917afe2f6e635ab51b1398788f18fd46b12ce463584dcf3134d5",
+      "dev_512.npy": "203d288c502a301cb85812b010713adbdd08072225d05329cbcc1e77575c8b7b"
+    },
+    "source_hashes": {
+      "r7/train_context_action.py": "d199ab7777e9a7891a75fd99a4de71694605ec0a023f77e54f859f6fdcea11cf",
+      "r7/test_train_context_action.py": "a8d7da806729b2e7db10db8de89cded7baec687ea4c409878584c611db418409",
+      "r7/sampler_dry.json": "8e8fd9a9219da6edc82ebbccba0b268e35f9263a64889fb79752163083bb1b00",
+      "r2/train_r2.py": "2a7e1f45cf711035858f3b8026f327af6eb5f1279cc57b38d73b70c55c3a92b6",
+      "r1/train.py": "d2253585cac403e7d424be00d81ae1d4f54da46624a17eb94cafae5e7b97c2f3",
+      "r1/r2_records.py": "b91f43f6f3089dad69371f210c1f0b144626f5f74fef4b5f2417ad8cb1e206f8",
+      "r1/prepare_agent.py": "9426eba0372cddef2bcff21cd5887debf662878ddc1fa62a02be78407be844c5",
+      "r2/arch/models.py": "84c2d32e0614b5a3fe64223e8fbe9718d78103d673692d7b8332bc306c494891",
+      "r2/arch/models_r2.py": "1dc2f0cb336f4176c0b245d01c9615c8124776e04a4313d734db3b67d2d5db0d",
+      "r2/arch/upstream/hybrid_attention_benchmark.py": "1806fc6b5e37dfd32d75ccf1a8031aafe68a70d0acc712e485f4496262fdf23c",
+      "r2/arch/upstream/nns.py": "0c6bf41c521c9d5c0bcf284c7f5ac017c2ee50251381e455aa2beec4aafc6567",
+      "r2/arch/upstream/nns_v3.py": "9a5c07f436c6c8675a6c223e76f2aa0bfbf037d4f852c3c437f2609ad4fe6ee1"
+    },
+    "original_review_sha256": "6b6a1717aab26ef5c73b184385d853ddcd346a04f793e6444aa223a7012ca121",
+    "review_sha256": "ec56bbc0257128a74352f51e0f4c03b4fef1565154ce3c9230b27f865ecec165",
+    "torch": "2.7.1+cpu",
+    "position_policy": "right pad each batch to longest visible prefix, gather true last prompt byte",
+    "classes": [
+      "R",
+      "W",
+      "T",
+      "S",
+      "O"
+    ],
+    "classical_reference": {
+      "raw": 0.34647550776583036,
+      "macro": 0.305222770055778
+    },
+    "classical_reference_sha256": "9215117efe5dde560dea48f4df409c1ff9fddf77cd5d2b6d7efd71590f38e5ce"
+  },
+  "counts": {
+    "actions": 2400,
+    "visible_positions": 457108,
+    "processed_positions": 465600,
+    "padding_positions": 8492,
+    "by_action": {
+      "R": 480,
+      "W": 480,
+      "T": 480,
+      "S": 480,
+      "O": 480
+    }
+  },
+  "unique_records": 1426,
+  "selection_digest": "e33bce95929f302b17fe30d095d0358466ad4c32c4b3f592b6b7591d3e54af68",
+  "input_digest": "a5bd15c39c8659d2fa5299606db43ba149e99b18049a2063b524f2db15283459",
+  "source_data_rechecked": true,
+  "train_seconds": 81.56015071000184,
+  "peak_process_rss_mib": 439.9765625,
+  "params_positions_proxy": 697508841600,
+  "note": "Restricted 5-class prompt-only diagnostic, no generation, no code/argument CE or command execution. Context arms same train labels/examples and params, not equal processed positions/FLOPs. Shared CPU timing descriptive.",
+  "terminal": {
+    "step": 300,
+    "dev": {
+      "n": 837,
+      "restricted_action_ce": 1.4538512136831683,
+      "accuracy": 0.33930704898446834,
+      "macro_action_accuracy": 0.32012259990915276,
+      "minority_n": 380,
+      "minority_correct": 98,
+      "by_class": {
+        "R": {
+          "n": 457,
+          "correct": 186,
+          "recall": 0.40700218818380746
+        },
+        "W": {
+          "n": 161,
+          "correct": 37,
+          "recall": 0.22981366459627328
+        },
+        "T": {
+          "n": 56,
+          "correct": 10,
+          "recall": 0.17857142857142858
+        },
+        "S": {
+          "n": 34,
+          "correct": 18,
+          "recall": 0.5294117647058824
+        },
+        "O": {
+          "n": 129,
+          "correct": 33,
+          "recall": 0.2558139534883721
+        }
+      },
+      "confusion": [
+        [
+          186,
+          79,
+          104,
+          33,
+          55
+        ],
+        [
+          33,
+          37,
+          34,
+          12,
+          45
+        ],
+        [
+          8,
+          10,
+          10,
+          5,
+          23
+        ],
+        [
+          3,
+          6,
+          2,
+          18,
+          5
+        ],
+        [
+          21,
+          30,
+          23,
+          22,
+          33
+        ]
+      ],
+      "confusion_labels": [
+        "R",
+        "W",
+        "T",
+        "S",
+        "O"
+      ],
+      "visible_positions": 155703,
+      "processed_positions": 162378,
+      "padding_positions": 6675,
+      "majority_reference": {
+        "accuracy": 0.5459976105137395,
+        "macro_action_accuracy": 0.2
+      }
+    }
+  }
+}
