@@ -1,0 +1,15 @@
+# R9 standalone Gated-Delta style control
+
+Architecture `standalone_gdn_tied` is a pure causal LM using the known scalar Gated DeltaNet update ([paper, ICLR 2025](https://arxiv.org/abs/2412.06464), [official FLA layer](https://github.com/fla-org/flash-linear-attention/blob/main/fla/layers/gated_deltanet.py)). It is a tiny independent reference, not a reproduction of the published model/kernel or a novelty claim. See DELTA_SPINOR_R9.md for original Spinor repo, Community Memo, prior R2 and GDN2/HF provenance.
+
+**Design.** Two independent pre-norm GDN-style memory + dense SwiGLU (the pinned R2 DenseFFN) residual blocks, one unshared input embedding and one untied V260 head, final RMSNorm. No Spinor, TALA, GQA, global or local attention; no depth loops or MoE. Retain the experimental controller's normalized queries/keys, gate projections and output gate. Collapse decay logits across each head's key channels into scalar alpha; collapse learned erase/write logits into shared scalar beta. Both gate parameter sets remain active through the means. With M [H,V,K], P=alpha*M and M'=P+beta*(v−P k)kᵀ, output M'q. The synthetic matrix test matches the existing pinned R2 scalar gated delta implementation. Short convolutions/fused kernels used by full GDN models are intentionally absent.
+
+**Budget.** Width80, 4 heads, K8 V20, FFN width283, two independent blocks. 249,968 trainable parameters (−0.0128% target) vs 249,789 for Spinor-GDN2 pair (0.0717% difference). Parameter count 2*260*80 +2*(36,144+80+3*80*283)+80 =249,968. 36,144 per memory layer, 35,840 projection MAC/token/layer; 67,920 dense FFN MAC/token/layer, 228,320 linear-projection MAC/token including output head across both blocks. Memory recurrence per layer/token 2,672 multiplications +1,840 additions/subtractions in reference; excludes gate means/nonlinearities, norm, output gate, residuals, backward. Same number of memory invocations as the two-loop hybrid, different parameter sharing and FFN/topology; compare quality under matched parameter/processed-position budget, not iso-FLOPs.
+
+Matrix state =2,560 FP32 bytes/sequence/layer; two independent layers =5,120 bytes/sequence. Sequential scan O(T H V K), no whole-sequence attention matrix. Training history grows linearly with T. No implementation of whole-model cached incremental decode, no measured VRAM or speed claim.
+
+**Tests.** Three standalone synthetic groups pass: oracle vs pinned R2 scalar recurrence, state continuation and reset, deterministic parameter initialization, exact layer count/no-attention audit, untied embeddings, T256 arbitrary future perturbation and padded/short prefix causal agreement (max future diff0, short1.19e−7), batch independence, finite gradients throughout. No corpus/final reads or generated command execution. No fit until independent architecture and common harness review.
+
+- Source SHA256 `0ee0526247f327503db7ba494cb2b293d556799b1101bf2093803becf1ebd222`
+- Tests SHA256 `1fae713550744e584f0b903216d4f0ef610c620447281ba1db58fb6bf5ebc9eb`
+- Reused frozen controller SHA256 `b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b`

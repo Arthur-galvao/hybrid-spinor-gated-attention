@@ -119,3 +119,21 @@ Benchmark DEV adicional de continuação genuína de código (139 repos train/37
 | GDN decoupled × Spinor |2,23059|87,63%|1|
 
 Jester extrema vs mean, ambos 250.116 parâmetros e init idêntico: macro real43,76% vs44,28%, raw37,16% vs35,01%, minoritárias136 vs149/380, não houve ganho convincente. Na ação de overwrite sintética, extrema109/129 vs média86/129 (+17,83 pp), oposto à previsão; porém greedy exato0/4 vs1/4. Hipótese de distratores específicos permanece sem teste direto. J2/J3 são propostas não treinadas. [Apêndice Jester auditado](r9/arch/outcomes/JESTER_2026-12-29.md) · [lote 004](r9/observations/screen/batch004/) · [lote 005](r9/observations/screen/batch005/). Sem decisão de escala nem ranking selado.
+
+### R9 — Lote 006 e continuação de código real
+
+GDN standalone (249.968 parâmetros, sem Spinor ou atenção): macro real44,96%, raw43,13%, minoritárias132/380 e CE1,22760; workflow code NLL2,22601, ação82,875%, CE.39706, exato4/24. Contra Loop Transformer 3/24 e Spinor+TALA 3/24, sinal misto de uma seed, não promoção. GDN híbrido tied vs decoupled tem mesmos parâmetros e inicialização: ação workflow84,125% vs87,625%, CE.44541 vs.43198, exato1/24 ambos; macro real43,70% vs43,79%. [Lote 006](r9/observations/screen/batch006/).
+
+Continuação genuína de código DEV, cinco alternativas, mesmos 36 spans de repositórios disjuntos (acaso esperado7,2/36). Modelos com checkpoint de workflow concluído, sem ajuste:
+
+| Modelo | Exato de seleção/36 |
+|---|---:|
+| Loop Transformer |9|
+| Spinor + TALA |14|
+| Mamba-style standalone |14|
+| Spinor no_global |12|
+| NNT Stack |11|
+| NNT Grid4 |9|
+| Jester extrema |6|
+
+Wilson 95% de 14/36 = 24,8%–55,1%; amostra pequena e demais intervalos largos. Todas as gerações livres exatas 0/24 (piso); linha UTF-8 terminada não equivale a sintaxe ou semântica correta. Resultado secundário, não ranking final nem reparo de código. [Relatórios e intervalos](r9/observations/code_span_dev/). Benchmark semântico selado ainda não gerado.
