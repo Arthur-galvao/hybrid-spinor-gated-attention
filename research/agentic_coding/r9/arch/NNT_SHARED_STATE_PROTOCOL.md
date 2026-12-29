@@ -1,0 +1,29 @@
+# NNT latent-state pilot (final answer only, no emitted scratchpad)
+
+## Scope
+
+Arthur's clarification: "anchor" means emitted intermediate chain-of-thought tokens, not a special input token and not recurrent embedding injection. We preserve the actual input prompt, and expose a token prediction only after two internal depth rounds. We do **not** decode an external scratchpad between rounds. Hidden calculation is not evidence of human-like thought. No JEPA, LFM cell or scaling in this trial.
+
+The original NNT authors' PDF [§3.1–3.4](https://www.alphaxiv.org/abs/2612.nnt.pdf) describes a recurrent grid with bottom input embedding injected every pass, learned own/below gains, synchronous states and top mean/RMS. Its LM demonstration is a single bottom-to-top pass, not empirical proof of multi-pass gains. In the pinned Hybrid repo's `nns_blocks.py` (source SHA256 e4483badce9b0ada2f6a00649eabf76f483730dd4ba827214a7f4793b64987f4), MultiBlockNNT uses distinct native Spinor/SwiGLU blocks, input node offsets, Mars full-state same-token channel coupling, readout and pre/coda GQA. The present proxy shares one cell across nodes/depth, enabling much wider states at the matched cap; this sacrifices independent model weights and can synchronize nodes. The NNT architecture is not a reproduction of the original grid. Real input is introduced once at causal prelude in both arms, intentionally without repeated x injection, a separate design decision from emitted reasoning tokens.
+
+## Matched pair
+
+- `nnt_shared_persistent` and `nnt_shared_pooled_overwrite`.
+- Exact250123 trainable parameters each, D96, K19 native Spinors, I479 SwiGLU hidden, 4 live node states, 2 depth rounds, tied vocab260 input/output. One shared native S²+SwiGLU cell, 8 visits per sample. Causal GQA prelude/coda, Mars q/k/v same-token across node axis with learned edges and gates, learned readout.
+- Initial states from `bound(RMSNorm(emb(x)+GQA(emb(x)))+node_offset)`, no special token. `bound(z)=z/sqrt(1+mean(z²))` over feature axis. Both arms compute pooled state and previous state combination; first round selector0 and identical outputs. Second round selector0 (persistent) or1 (overwrite), pooled mean broadcast plus learned identity offsets. Shared cell and coupler form bounded proposal, then `state_next=.5*source+.5*proposal`. Per-token RMS≤1 for finite real arithmetic; this is not contraction, numerical guarantee for arbitrary values or quality. Both same layer counts/shapes, same trainable weights/init, context and total data. No full-model streaming state across sequences. No emissions before final readout.
+- Parameter reconciliation: fixed112171 +288I; I479 gives250123. Node states are D-dimensional hidden representations, not persisted S² orientation states. Shared native Spinor computes causal normalized S² projection and field rotation internally.
+- Seed912 initial model digest both `13c0c2a0453416063b6c3dc124146778e184beb92bdcd9a7ed38b8326ea7e23c`. Source-only tests passed exact counts/init/first pass, second divergence, zero-sum perturbation invariant only for pooled route, native shared calls, bounded states, causal future/prefix/batch, lag32/64/128 influence and all finite/live gradients. Initial synthetic B8/T64 pass1 mean normalized spread .002195 and RMS .514 (both); pass2 persistent .002609/.448, pooled .007517/.449. Higher pooled spread is consistent with restoring fixed offsets, illustrating why spread is not semantic utility. No training here.
+
+## Narrow task proposed for separate approval
+
+Use a finite symbolic multi-hop mapping or serial finite-state composition task with explicit prompt, one final answer token, no intermediate output. Require balanced answer labels, oracle exact100%, chance baseline and one-hop/last-op/majority shortcuts near chance; stage complexity tracked. Train/dev disjoint by exact composition, preferably same prompt length and operator/hop count for the matched core test; holdout chains/combinations, not just random duplicated prompts. Include one-hop floor/ceiling calibration. Independent data generator/audit must ensure no answer leakage, no final labels in prompt, no duplicate across split, and one target token gathered from final input position. Exact same draw stream and budget both arms. No arbitrary code execution, no real safety-critical task. Do not train or generate a final test set before root approval and source/task gates. Basic language NLL may be a separate context check, not evidence of compositional internal deliberation; do not mix objectives or promote from a single seed.
+
+## Diagnostic/falsification
+
+On synthetic or separately approved dev, aggregate per round normalized node spread, per-token RMS, state displacement and prior-state cosine, readout effective lanes, common-to-total message energy. To test retention of *input information*, use one-token controlled prompt perturbation at fixed lag and measure final logits and intermediate-state deltas (aggregate only; no raw states). On compositional dev report final-answer accuracy/CE by hop count and unseen composition, calibrated oracle/chance and shortcut baselines. A stable state or higher spread without better answer accuracy is not evidence for useful latent deliberation. Persistent must improve heldout final answer under matched control rather than only train accuracy. A single seed is exploratory; replicate only if justified. Artificial CoT comparison is not part of this pair; cannot assert token savings relative to a system trained to emit CoT.
+
+## Frozen source
+
+`nnt_shared_state.py`:516a10b815320a8fbfe46a0c46d29471258fd5c9107c1858cc6d3d375f157747
+`test_nnt_shared_state.py`:324445b25bb9d27ff488156edde852d2448024f7528f3c813c2f703f0bbfc62e
+`delta_spinor.py`:b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b and its exact transitive upstream pins.
