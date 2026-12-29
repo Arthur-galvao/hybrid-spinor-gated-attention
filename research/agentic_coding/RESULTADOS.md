@@ -107,3 +107,15 @@ Seis treinos adicionais auditados; resultados de ação restrita real com a mesm
 NNT Stack workflow: code NLL2,24988, ação66,875%, completion CE0,53997, exato1/24. Outros braços de workflow pendentes. Não há ranking antes de comparação completa e avaliação inédita. Controle GDN pareado tem mesmos parâmetros/init e diferenças pequenas em uma seed.
 
 Benchmark DEV adicional de continuação genuína de código (139 repos train/37 repos validação disjuntos, 36 exemplos 12 por linguagem, cinco alternativas): Transformer Go2/12, Java4/12, Python3/12, total9/36 (25% vs acaso20%). Geração livre 0 válidas/0 exatas por 8 em cada linguagem. Não prova reparo semântico e o piso de geração livre não discrimina. Sem matches normalizados de span completo no treino; 4/36 linhas-alvo genéricas reaparecem e auditoria aproximada não exaustiva. [Lote 003](r9/observations/screen/batch003/) · [Jester: hipóteses pré-resultados](r9/arch/JESTER.md). O benchmark semântico selado ainda não foi gerado.
+
+### R9 — Lotes 004/005: NNT, Spinor puro, Jester e GDN
+
+| Modelo (braço workflow) | NLL código | Ação workflow | Exato/24 |
+|---|---:|---:|---:|
+| NNT Grid4 |2,31168|67,75%|1|
+| Spinor puro |2,23743|25,00%|0|
+| Jester extrema |2,39457|74,38%|0|
+| Jester mean control |2,40363|75,63%|1|
+| GDN decoupled × Spinor |2,23059|87,63%|1|
+
+Jester extrema vs mean, ambos 250.116 parâmetros e init idêntico: macro real43,76% vs44,28%, raw37,16% vs35,01%, minoritárias136 vs149/380, não houve ganho convincente. Na ação de overwrite sintética, extrema109/129 vs média86/129 (+17,83 pp), oposto à previsão; porém greedy exato0/4 vs1/4. Hipótese de distratores específicos permanece sem teste direto. J2/J3 são propostas não treinadas. [Apêndice Jester auditado](r9/arch/outcomes/JESTER_2026-12-29.md) · [lote 004](r9/observations/screen/batch004/) · [lote 005](r9/observations/screen/batch005/). Sem decisão de escala nem ranking selado.
