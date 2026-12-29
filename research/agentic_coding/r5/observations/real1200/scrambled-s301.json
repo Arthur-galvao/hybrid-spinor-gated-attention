@@ -1,0 +1,134 @@
+{
+  "config": {
+    "name": "transformer_pointer_scrambled",
+    "seed": 301,
+    "context": 256,
+    "batch": 4,
+    "steps": 1200,
+    "threads": 1,
+    "eval_every": 300,
+    "val_batches": 12,
+    "lr": 0.003,
+    "action_weight": 1.0,
+    "source": "real",
+    "objective": "completion_action",
+    "target": 250000,
+    "schedule": "code3_real1",
+    "data_hashes": {
+      "train_256.jsonl": "afb39835d3b2780aadbac0a3299843ff007e3bdf5f731206faee08792842ebe3",
+      "train_256.npy": "de4ce8353aac51b3cb3428094c18134ea1787bee1a7de6d3eff3c95fbf35cd67",
+      "dev_256.jsonl": "e265c01f1c583de7668ad4c145d7697f858e1697605c4bcf7e35571b7d4e9586",
+      "dev_256.npy": "eb120f41be0c6e8bcf87584514931643f3f0587e6b0727475068f0af553633e7",
+      "code_train": "1cd06ebf2da6b7d8c9551fcac0c5f4d7d54b7341d60db13ae07bfef427ebac8e",
+      "code_val": "cc38e2ddf22e05d823b0a3c44b6236e1a911df7c6f8f03419dff2827c9bc39b3"
+    },
+    "source_hashes": {
+      "r5/arch/pointer_copy.py": "f474fdc05cc3f778dbbba16603244c58f506c0aaced7b8dd3a4555054bad6f78",
+      "r5/train_pointer_real.py": "81161125cefc8a6c5ddcd76646d58699440dbe43b9da8bb2dc84fe4ec866e18e",
+      "r5/test_train_pointer_real.py": "127c49f66e202c7cbce5d35579cbe2c550f3253aacd4cb268f0986b69a887d7b",
+      "r5/train_pointer_real_long.py": "9ed03779f5096e7272c880b427cb378609ba61522b87fe3099d5ce81c70058da",
+      "r5/test_train_pointer_real_long.py": "f9ece6df38dbc899faacb26895d69035ad7a83070f5fcf7338191c40e2b81e6d",
+      "r2/train_r2.py": "2a7e1f45cf711035858f3b8026f327af6eb5f1279cc57b38d73b70c55c3a92b6",
+      "r1/train.py": "d2253585cac403e7d424be00d81ae1d4f54da46624a17eb94cafae5e7b97c2f3",
+      "r1/r2_records.py": "b91f43f6f3089dad69371f210c1f0b144626f5f74fef4b5f2417ad8cb1e206f8",
+      "r1/prepare_agent.py": "9426eba0372cddef2bcff21cd5887debf662878ddc1fa62a02be78407be844c5",
+      "r2/arch/models_r2.py": "1dc2f0cb336f4176c0b245d01c9615c8124776e04a4313d734db3b67d2d5db0d",
+      "r1/arch/models.py": "84c2d32e0614b5a3fe64223e8fbe9718d78103d673692d7b8332bc306c494891",
+      "r1/arch/upstream/hybrid_attention_benchmark.py": "1806fc6b5e37dfd32d75ccf1a8031aafe68a70d0acc712e485f4496262fdf23c",
+      "r1/arch/upstream/nns.py": "0c6bf41c521c9d5c0bcf284c7f5ac017c2ee50251381e455aa2beec4aafc6567",
+      "r1/arch/upstream/nns_v3.py": "9a5c07f436c6c8675a6c223e76f2aa0bfbf037d4f852c3c437f2609ad4fe6ee1",
+      "r2/arch/models.py": "84c2d32e0614b5a3fe64223e8fbe9718d78103d673692d7b8332bc306c494891",
+      "r2/arch/upstream/hybrid_attention_benchmark.py": "1806fc6b5e37dfd32d75ccf1a8031aafe68a70d0acc712e485f4496262fdf23c",
+      "r2/arch/upstream/nns.py": "0c6bf41c521c9d5c0bcf284c7f5ac017c2ee50251381e455aa2beec4aafc6567",
+      "r2/arch/upstream/nns_v3.py": "9a5c07f436c6c8675a6c223e76f2aa0bfbf037d4f852c3c437f2609ad4fe6ee1"
+    },
+    "original_review_sha256": "6b6a1717aab26ef5c73b184385d853ddcd346a04f793e6444aa223a7012ca121",
+    "short_transfer_review_sha256": "7b6486edcbe579c3004aa661057e6b1277a249df02ab428ec6bfc9a030e8a7b1",
+    "pointer_review_sha256": "b54f6e38136e99acad168ca77a34d57fb6bfc550b5c7b7664d69208f83d52256",
+    "params": 249122,
+    "model_config": {
+      "variant": "transformer_pointer_scrambled",
+      "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+      "vocab_size": 260,
+      "target_params": 250000,
+      "parameters": 249122,
+      "param_delta_pct": -0.35119999999999596,
+      "d_model": 80,
+      "n_spinors": 16,
+      "n_loops": 2,
+      "d_exp": 60,
+      "n_experts": 4,
+      "max_seq_len": 256,
+      "window": null,
+      "tied_embeddings": false,
+      "pointer_rank": 8,
+      "copy_mode": "scrambled",
+      "base_params": 247761,
+      "pointer_params": 1361
+    },
+    "torch": "2.7.1+cpu",
+    "python": "3.12.16"
+  },
+  "counts": {
+    "total_positions": 1228800,
+    "code_supervised": 921600,
+    "agent_valid": 280799,
+    "agent_completion": 58070,
+    "agent_actions": 1200
+  },
+  "sample_digest": "3efe40922bcaf1d6b3177472d1ba246270533dbfd1490cf163abf1f5695e919d",
+  "source_data_rechecked": true,
+  "train_seconds": 248.97339071500392,
+  "supervised_positions": 979670,
+  "aux_action_positions": 1200,
+  "unique_train_records": 1014,
+  "note": "Observed teacher-forced clipped real command byte/action proxy only; no generation, no command execution, no repair correctness, no official SWE eval. Timing descriptive, shared CPU.",
+  "terminal": {
+    "step": 1200,
+    "code_nll": 1.986539214849472,
+    "dev": {
+      "n": 837,
+      "all_nll": 2.489481556663709,
+      "completion_nll": 1.2639540458795628,
+      "action_nll": 1.2335249476464134,
+      "choice_accuracy": 0.5459976105137395,
+      "unrestricted_accuracy": 0.5459976105137395,
+      "macro_choice_accuracy": 0.2,
+      "macro_unrestricted_accuracy": 0.2,
+      "minority_n": 380,
+      "minority_choice_correct": 0,
+      "minority_unrestricted_correct": 0,
+      "by_action": {
+        "R": {
+          "n": 457,
+          "choice_correct": 457,
+          "unrestricted_correct": 457
+        },
+        "O": {
+          "n": 129,
+          "choice_correct": 0,
+          "unrestricted_correct": 0
+        },
+        "W": {
+          "n": 161,
+          "choice_correct": 0,
+          "unrestricted_correct": 0
+        },
+        "T": {
+          "n": 56,
+          "choice_correct": 0,
+          "unrestricted_correct": 0
+        },
+        "S": {
+          "n": 34,
+          "choice_correct": 0,
+          "unrestricted_correct": 0
+        }
+      },
+      "argument_tokens": 33087,
+      "argument_records": 837,
+      "argument_nll": 1.4705346197504876,
+      "argument_top1_correct": 21391
+    }
+  }
+}

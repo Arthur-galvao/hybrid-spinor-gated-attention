@@ -1,0 +1,171 @@
+{
+  "source_data_rechecked": true,
+  "all_arms_matched": true,
+  "data_hashes": {
+    "train_256.jsonl": "afb39835d3b2780aadbac0a3299843ff007e3bdf5f731206faee08792842ebe3",
+    "train_256.npy": "de4ce8353aac51b3cb3428094c18134ea1787bee1a7de6d3eff3c95fbf35cd67",
+    "dev_256.jsonl": "e265c01f1c583de7668ad4c145d7697f858e1697605c4bcf7e35571b7d4e9586",
+    "dev_256.npy": "eb120f41be0c6e8bcf87584514931643f3f0587e6b0727475068f0af553633e7",
+    "code_train": "1cd06ebf2da6b7d8c9551fcac0c5f4d7d54b7341d60db13ae07bfef427ebac8e",
+    "code_val": "cc38e2ddf22e05d823b0a3c44b6236e1a911df7c6f8f03419dff2827c9bc39b3"
+  },
+  "counts": {
+    "total_positions": 1228800,
+    "code_supervised": 921600,
+    "agent_valid": 280799,
+    "agent_completion": 58070,
+    "agent_actions": 1200
+  },
+  "unique_train_records": 1014,
+  "sample_digest": "3efe40922bcaf1d6b3177472d1ba246270533dbfd1490cf163abf1f5695e919d",
+  "results": {
+    "transformer": {
+      "params": 249681,
+      "train_seconds": 261.20225100400694,
+      "code_nll": 2.048884312311808,
+      "dev": {
+        "n": 837,
+        "all_nll": 2.679331190119607,
+        "completion_nll": 1.3023627612009554,
+        "action_nll": 1.2291447741192016,
+        "choice_accuracy": 0.5471923536439666,
+        "unrestricted_accuracy": 0.5471923536439666,
+        "macro_choice_accuracy": 0.20124223602484473,
+        "macro_unrestricted_accuracy": 0.20124223602484473,
+        "minority_n": 380,
+        "minority_choice_correct": 1,
+        "minority_unrestricted_correct": 1,
+        "by_action": {
+          "R": {
+            "n": 457,
+            "choice_correct": 457,
+            "unrestricted_correct": 457
+          },
+          "O": {
+            "n": 129,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          },
+          "W": {
+            "n": 161,
+            "choice_correct": 1,
+            "unrestricted_correct": 1
+          },
+          "T": {
+            "n": 56,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          },
+          "S": {
+            "n": 34,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          }
+        },
+        "argument_tokens": 33087,
+        "argument_records": 837,
+        "argument_nll": 1.520802157897689,
+        "argument_top1_correct": 20645
+      }
+    },
+    "transformer_pointer_copy": {
+      "params": 249122,
+      "train_seconds": 246.26852423603577,
+      "code_nll": 1.9437176684538524,
+      "dev": {
+        "n": 837,
+        "all_nll": 2.72743505784971,
+        "completion_nll": 1.3151467641781094,
+        "action_nll": 1.229920772775527,
+        "choice_accuracy": 0.5459976105137395,
+        "unrestricted_accuracy": 0.5459976105137395,
+        "macro_choice_accuracy": 0.2,
+        "macro_unrestricted_accuracy": 0.2,
+        "minority_n": 380,
+        "minority_choice_correct": 0,
+        "minority_unrestricted_correct": 0,
+        "by_action": {
+          "R": {
+            "n": 457,
+            "choice_correct": 457,
+            "unrestricted_correct": 457
+          },
+          "O": {
+            "n": 129,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          },
+          "W": {
+            "n": 161,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          },
+          "T": {
+            "n": 56,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          },
+          "S": {
+            "n": 34,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          }
+        },
+        "argument_tokens": 33087,
+        "argument_records": 837,
+        "argument_nll": 1.5155123887921471,
+        "argument_top1_correct": 20733
+      }
+    },
+    "transformer_pointer_scrambled": {
+      "params": 249122,
+      "train_seconds": 248.97339071500392,
+      "code_nll": 1.986539214849472,
+      "dev": {
+        "n": 837,
+        "all_nll": 2.489481556663709,
+        "completion_nll": 1.2639540458795628,
+        "action_nll": 1.2335249476464134,
+        "choice_accuracy": 0.5459976105137395,
+        "unrestricted_accuracy": 0.5459976105137395,
+        "macro_choice_accuracy": 0.2,
+        "macro_unrestricted_accuracy": 0.2,
+        "minority_n": 380,
+        "minority_choice_correct": 0,
+        "minority_unrestricted_correct": 0,
+        "by_action": {
+          "R": {
+            "n": 457,
+            "choice_correct": 457,
+            "unrestricted_correct": 457
+          },
+          "O": {
+            "n": 129,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          },
+          "W": {
+            "n": 161,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          },
+          "T": {
+            "n": 56,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          },
+          "S": {
+            "n": 34,
+            "choice_correct": 0,
+            "unrestricted_correct": 0
+          }
+        },
+        "argument_tokens": 33087,
+        "argument_records": 837,
+        "argument_nll": 1.4705346197504876,
+        "argument_top1_correct": 21391
+      }
+    }
+  },
+  "note": "Aggregate teacher-forced clipped real trajectory proxy, no command execution/generation. Descriptive one seed; no official SWE claim."
+}

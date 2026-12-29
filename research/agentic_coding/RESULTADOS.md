@@ -20,7 +20,7 @@
 | R4 | Pointer-copy aplicado a reparo fechado | Duas seeds: copy12/24 ambas, scrambled0/24 e9/24; 0 inválidos copy; operações12/12, constantes0/12 | Ganho direcional replicado em reparo fechado sintético; não SWE real |
 | R4 | Reativar dispatch esparso original top2 | Expert matmul 2× menos aritmética, paridade FP32/64; ranges de CPU incluem piora | Opcional; sem prova de ganho end-to-end ou GPU |
 | R5 escala | Pointer-copy 249122→501090→1000002 | Exact 19/24 nos três; baselines vanilla3/5/4, CE muito menor; 500k melhor ação/CE | 250k preserva exatidão neste proxy: não aumentar tamanho só por tamanho |
-| R5 real | Transferência copy/scrambled em trajetórias HF | Macro20% nos três, copy arg CE2,427 vs scramble2,388 (pior) | Sem transferência a 300; teste mais longo de1200 em andamento |
+| R5 real | Transferência copy/scrambled em trajetórias HF | 300 passos: macro20% nos três; 1200: macro20–20,12%, copy arg top1 62,66% vs scramble64,65% | Sem vantagem de identidade-copy nos dois orçamentos reais; não promove |
 | R6 | Memória de cópia com kernel positivo | Estado teórico 8KiB/seq; exact19→14/24, valor4→0/6, ação melhora | Rejeitado como substituto de qualidade; hipótese de memória não demonstrada em GPU |
 | R5 | Causal pointer-generator para copiar argumentos | Duas seeds: cópia 40/48 exatas vs scrambled18/48; caminhos44/48 vs27; valores8/12 vs1. Mesmos 24 dev reaproveitados | Ganho de grounding replicado; técnica conhecida, escalada até1M preserva 19/24 |
 
