@@ -176,3 +176,18 @@ Três razões mesmas matrizes de confusão reais (não evidência de identidade 
 ### R10 — Passgrid NNT corrigido (fonte apenas, treino em andamento)
 
 Seis arquiteturas, exatamente249.992 parâmetros cada, oito células H independentes, duas passagens: duas malhas 2×2 interconectadas por mensagens de readout versus uma malha 2×4, três proporções iguais. Mesmos índices de parâmetros/init, sem atenção externa, entrada reinjetada a cada passagem e estado por token, acoplamento causal no mesmo token, primeira passagem idêntica e divergência na segunda. 48/96/144 execuções Spinor e16 LFM; igual capacidade não significa igual custo. Cinco testes independentes e 12 sondagens de lote B8 T128/T194 finitos, máximo observado ~1,05 GiB de RSS por processo em referência CPU, não medição de throughput. [Fonte, protocolo e testes](r9/arch/LFM_NNT_PASSGRID_PROTOCOL.md). As quatro primeiras execuções pareadas 3:1 começaram; demais razões aguardam filas. Nenhuma avaliação selada.
+
+### R10 — NNT 3:1 e continuação LFM
+
+| NNT 3:1 | Macro real | Raw real | Minoritárias/380 | NLL código | Ação workflow | Exato/24 |
+|---|---:|---:|---:|---:|---:|---:|
+| Duas NNTs 2×2 |26,36%|18,64%|81|2,09076|53,75%|0|
+| Uma NNT 2×4 |26,53%|21,03%|101|2,09772|56,875%|0|
+
+Mesmos249.992 parâmetros, init e exemplos; nenhuma vantagem de completar comandos. Uma seed. As razões 6:1/9:1 continuam em treino. [Resultados 3:1](r9/observations/screen/nnt_passgrid_ratio3/).
+
+Continuação genuína de código DEV adicional: LFM conv-only13/36, ratios3:1 14,6:1 16,9:1 15 vs Transformer9/36 (acaso20%, amostra pequena). Todos com free exato0/24. [Relatório](r9/observations/code_span_dev/batch006/).
+
+## R11 — Hipótese de Arthur: ramos latentes paralelos (fonte aprovada)
+
+Arthur propôs dividir a razão serial9:1 em três caminhos×três estágios Spinor, depois fundir para uma unidade LFM. Implementação preserva exatamente250.040 parâmetros e init do serial9, três transformações ortogonais fixas de 0/±120° em pares de canais, mesmo Spinor aplicado em batch×3, resíduos retornados ao referencial comum, fusão por concordância média de cossenos (softmax temperatura.25) versus média uniforme dos mesmos ramos. A concordância não implica correção; dois ramos incorretos podem suprimir o terceiro correto. Sete testes independentes aprovados, seis sondagens B8 finitas, pico RSS393 MiB descritivo, sem afirmação de paralelismo físico/velocidade. [Protocolo e controles](r9/arch/LFM_H_PARALLEL_PROTOCOL.md) · [hipótese do Arthur e métricas](r9/arch/ARTHUR_LFM_H_CONSENSUS_PROTOCOL.md). Quatro braços puros iniciados; NNT paralela condicionada à evidência e recursos. Nenhuma avaliação selada aberta.
