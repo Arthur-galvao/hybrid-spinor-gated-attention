@@ -1,0 +1,335 @@
+{
+  "contexts": {
+    "native256": {
+      "params": 249681,
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 457108,
+        "processed_positions": 465600,
+        "padding_positions": 8492,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "unique_records": 1426,
+      "initialization_digest": "dd0176c5ff0a5cb37fe29687e3815d6357b51ea7639c6841b0c3e1a7544b96c5",
+      "selection_digest": "e33bce95929f302b17fe30d095d0358466ad4c32c4b3f592b6b7591d3e54af68",
+      "input_digest": "a5bd15c39c8659d2fa5299606db43ba149e99b18049a2063b524f2db15283459",
+      "terminal": {
+        "step": 300,
+        "dev": {
+          "n": 837,
+          "restricted_action_ce": 1.4538512136831683,
+          "accuracy": 0.33930704898446834,
+          "macro_action_accuracy": 0.32012259990915276,
+          "minority_n": 380,
+          "minority_correct": 98,
+          "by_class": {
+            "R": {
+              "n": 457,
+              "correct": 186,
+              "recall": 0.40700218818380746
+            },
+            "W": {
+              "n": 161,
+              "correct": 37,
+              "recall": 0.22981366459627328
+            },
+            "T": {
+              "n": 56,
+              "correct": 10,
+              "recall": 0.17857142857142858
+            },
+            "S": {
+              "n": 34,
+              "correct": 18,
+              "recall": 0.5294117647058824
+            },
+            "O": {
+              "n": 129,
+              "correct": 33,
+              "recall": 0.2558139534883721
+            }
+          },
+          "confusion": [
+            [
+              186,
+              79,
+              104,
+              33,
+              55
+            ],
+            [
+              33,
+              37,
+              34,
+              12,
+              45
+            ],
+            [
+              8,
+              10,
+              10,
+              5,
+              23
+            ],
+            [
+              3,
+              6,
+              2,
+              18,
+              5
+            ],
+            [
+              21,
+              30,
+              23,
+              22,
+              33
+            ]
+          ],
+          "confusion_labels": [
+            "R",
+            "W",
+            "T",
+            "S",
+            "O"
+          ],
+          "visible_positions": 155703,
+          "processed_positions": 162378,
+          "padding_positions": 6675,
+          "majority_reference": {
+            "accuracy": 0.5459976105137395,
+            "macro_action_accuracy": 0.2
+          }
+        }
+      },
+      "params_positions_proxy": 697508841600
+    },
+    "native512": {
+      "params": 249681,
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 1058628,
+        "processed_positions": 1080000,
+        "padding_positions": 21372,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "unique_records": 1426,
+      "initialization_digest": "dd0176c5ff0a5cb37fe29687e3815d6357b51ea7639c6841b0c3e1a7544b96c5",
+      "selection_digest": "e33bce95929f302b17fe30d095d0358466ad4c32c4b3f592b6b7591d3e54af68",
+      "input_digest": "35e0ce5621f15323b891cb188c0e1042e04e68150e2d6a1fda298c4a2cca135c",
+      "terminal": {
+        "step": 300,
+        "dev": {
+          "n": 837,
+          "restricted_action_ce": 1.2778991530237669,
+          "accuracy": 0.4038231780167264,
+          "macro_action_accuracy": 0.4260595254379273,
+          "minority_n": 380,
+          "minority_correct": 127,
+          "by_class": {
+            "R": {
+              "n": 457,
+              "correct": 211,
+              "recall": 0.4617067833698031
+            },
+            "W": {
+              "n": 161,
+              "correct": 63,
+              "recall": 0.391304347826087
+            },
+            "T": {
+              "n": 56,
+              "correct": 13,
+              "recall": 0.23214285714285715
+            },
+            "S": {
+              "n": 34,
+              "correct": 30,
+              "recall": 0.8823529411764706
+            },
+            "O": {
+              "n": 129,
+              "correct": 21,
+              "recall": 0.16279069767441862
+            }
+          },
+          "confusion": [
+            [
+              211,
+              154,
+              42,
+              4,
+              46
+            ],
+            [
+              54,
+              63,
+              18,
+              2,
+              24
+            ],
+            [
+              9,
+              25,
+              13,
+              0,
+              9
+            ],
+            [
+              2,
+              0,
+              0,
+              30,
+              2
+            ],
+            [
+              35,
+              45,
+              27,
+              1,
+              21
+            ]
+          ],
+          "confusion_labels": [
+            "R",
+            "W",
+            "T",
+            "S",
+            "O"
+          ],
+          "visible_positions": 361267,
+          "processed_positions": 376650,
+          "padding_positions": 15383,
+          "majority_reference": {
+            "accuracy": 0.5459976105137395,
+            "macro_action_accuracy": 0.2
+          }
+        }
+      },
+      "params_positions_proxy": 1617932880000
+    },
+    "packed256": {
+      "params": 249681,
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 398487,
+        "processed_positions": 465600,
+        "padding_positions": 67113,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "unique_records": 1426,
+      "initialization_digest": "dd0176c5ff0a5cb37fe29687e3815d6357b51ea7639c6841b0c3e1a7544b96c5",
+      "selection_digest": "e33bce95929f302b17fe30d095d0358466ad4c32c4b3f592b6b7591d3e54af68",
+      "input_digest": "a94abcb547fd318075e2aa7d07a48789e4ec4c5c2f22af19337dcdc088f92605",
+      "terminal": {
+        "step": 300,
+        "dev": {
+          "n": 837,
+          "restricted_action_ce": 1.2044361286703162,
+          "accuracy": 0.44683393070489846,
+          "macro_action_accuracy": 0.41337816475254735,
+          "minority_n": 380,
+          "minority_correct": 112,
+          "by_class": {
+            "R": {
+              "n": 457,
+              "correct": 262,
+              "recall": 0.5733041575492341
+            },
+            "W": {
+              "n": 161,
+              "correct": 58,
+              "recall": 0.36024844720496896
+            },
+            "T": {
+              "n": 56,
+              "correct": 15,
+              "recall": 0.26785714285714285
+            },
+            "S": {
+              "n": 34,
+              "correct": 26,
+              "recall": 0.7647058823529411
+            },
+            "O": {
+              "n": 129,
+              "correct": 13,
+              "recall": 0.10077519379844961
+            }
+          },
+          "confusion": [
+            [
+              262,
+              143,
+              19,
+              3,
+              30
+            ],
+            [
+              66,
+              58,
+              10,
+              0,
+              27
+            ],
+            [
+              18,
+              12,
+              15,
+              0,
+              11
+            ],
+            [
+              2,
+              6,
+              0,
+              26,
+              0
+            ],
+            [
+              45,
+              47,
+              23,
+              1,
+              13
+            ]
+          ],
+          "confusion_labels": [
+            "R",
+            "W",
+            "T",
+            "S",
+            "O"
+          ],
+          "visible_positions": 122726,
+          "processed_positions": 150298,
+          "padding_positions": 27572,
+          "majority_reference": {
+            "accuracy": 0.5459976105137395,
+            "macro_action_accuracy": 0.2
+          }
+        }
+      },
+      "params_positions_proxy": 697508841600
+    }
+  },
+  "note": "Prior published R7 same recipe/source/init/sampler/torch; R8 actual restored exact source/data/pack and independently reviewed neural gate, no generation. Terminal aggregate only."
+}

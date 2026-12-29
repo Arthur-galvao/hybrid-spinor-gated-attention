@@ -63,3 +63,18 @@ Política determinística única, pré-registrada antes de avaliar DEV: preserva
 | Compactado no orçamento T256 | 49,63% | 45,28% | 145,63 | 395/837 |
 
 Macro +19,10 pp vs T256 e +3,91 pp vs T512; redução 39,40 bytes visíveis médios vs T256. Todos os registros compactados dentro do limite original. Maioria ainda superior em acurácia global (54,60%); W piora frente a T256. A revisão independente confirma dados restaurados byte a byte após reinício, métricas e cobertura sintática. Não é teste neural, generalização ou execução de comandos. [Relatórios, implementação e gráfico](r7/packing/). Próximo: comparar redes de ~250k (Transformer e Spinor) sob o mesmo protocolo e só aumentar para 500k/1M com evidência.
+
+### R8 — Compactação neural verificada
+
+Mesmo Transformer seed701 de 249.681 parâmetros, mesma inicialização, 2.400 ações balanceadas, 1.426 registros únicos, 300 atualizações; avaliações sobre os mesmos 837 registros, apenas CE restrita a cinco classes.
+
+| Diagnóstico neural | T256 | T512 | T256 compactado |
+|---|---:|---:|---:|
+| Macro recall | 32,01% | 42,61% | 41,34% |
+| Acurácia global | 33,93% | 40,38% | 44,68% |
+| Acertos minoritários | 98/380 | 127/380 | 112/380 |
+| CE restrita | 1,45385 | 1,27790 | 1,20444 |
+| Posições processadas | 465.600 | 1.080.000 | 465.600 |
+| Posições visíveis | 457.108 | 1.058.628 | 398.487 |
+
+Pack vs T256 +9,33 pp macro, +10,75 pp raw, CE −17,2%; mesma quantidade de posições processadas devido ao padding. Pack usa 43,11% das posições processadas de T512, macro −1,27 pp e raw +4,30 pp. A classe O piora e a maioria ainda tem maior raw (54,60%). Uma seed, mesmo conjunto DEV; nenhuma execução real de comandos ou prova de velocidade. [Relatório, dados agregados e gráfico](r8/observations/neural_packing/) · [protocolo](r8/bench/NEURAL_PACKING_PROTOCOL.md). Em seguida: campanha arquitetural em pequena escala, com controles de blocos, composição, NNT e Jester, treino de código público e benchmark semântico inédito com dificuldade calibrada.
