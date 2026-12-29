@@ -301,3 +301,19 @@ Todos os 15 treinos TinyStories terminados e auditados no mesmo orçamento (seed
 NNTs aprendem mas não alcançam BPC do híbrido puro neste orçamento; comparação topológica mista e largura por célula reduzida. Core HexODE preserva atenção e transformações de representação; compara somente regra de roteamento com mesma inicialização e chamadas. Os dois melhoram BPC frente ao antigo 3:1 com mudanças de grafo/profundidade; a separação em si tem BPC ligeiramente pior (0,264%) e maiores acertos discretos. O paralelo tem BPC 0,249% menor que seu serial pareado e +41 bytes, mas −2 palavras; o contraste agrega organização paralela e fusão, não isola consenso. Tempo CPU compartilhado descritivo, sem garantia GPU / FLOPs iguais.
 
 O revisor final recebeu somente métricas anonimizadas, excluído das conversas da equipe: shortlist pragmática de replicação **HexODE separado, HexODE sobrescrita e mini tri-híbrido**. Não é ranking robusto; recomenda novas seeds antes de escala. O Jester sugeriu preservar sinais minoritários em contrastes latentes e a equipe identificou contraexemplo de cancelamento em três vetores a 120°; hipótese não testada, distinta da proposta de lanes do Arthur. Todos os treinos autorizados concluídos. JEPA, novos diagnósticos, NNT6/9 corrigidas, escala de linguagem e final de coding não foram realizados nesta etapa. R3/R5 anteriores 500k/1M foram realmente treinados em seus respectivos proxies; 250M somente construção meta, não treino. Esta etapa está encerrada. Arthur redirecionou a próxima investigação para células NNT mais enxutas com Spinor e estados latentes persistentes, sem LFM3, na R15; nenhuma evidência da nova etapa é alegada aqui.
+
+
+#### R15 — NNT Spinor sem emissão intermediária
+
+[Relatórios, gráficos, metodologia de memória](r15/results/README.md) · [protocolo final-only recuperado](r15/composition/R15_FINAL_ONLY_PROTOCOL.md).
+
+NNT mais enxuta: D96 e quatro estados distintos, bloco nativo Spinor + SwiGLU compartilhado (250.123 parâmetros totais), duas rodadas/8 visitas, comunicação Mars, atenções causais pré e pós. Comparação que preserva o estado de cada nó vs sobrescrita agrupada por média, sem emitir tokens intermediários antes de resposta final. Tarefa sintética de permutações não comutativas, todos oito estados em cada cadeia, 984 treino e 488 DEV, composições ≥2 disjuntas das funções de treinamento. Oráculo iterativo a partir das transições de um passo 100%; acaso uniforme 12,5%.
+
+| Variante | Acurácia /488 | Fácil /40 | Cadeias 2 /64 | Cadeias 3 /192 | Cadeias 4 /192 | Pico RSS CPU |
+|---|---:|---:|---:|---:|---:|---:|
+| Persistente |55 (11,27%)|12|1|20|22|404,195 MiB|
+| Sobrescrita |61 (12,50%)|14|3|20|24|402,332 MiB|
+
+Ambas completaram 600 atualizações, 7.200 rótulos, 57.600 posições visíveis/230.400 processadas, seed1501, 937 exemplos únicos, mesmo digest; CE final 2,155197/2,084159, 0/190 pares com ambas respostas corretas e 0/61 grupos completos. Critério prévio de ≥70% fácil não atingido (30%/35%). **Não há evidência de retenção útil nem conclusão sobre topologia em regime aprendido.** Sem comparação CoT textual, não demonstra sua substituição. A recuperação após reset foi uma nova execução integral com treinador reconstruído, aprovado e publicado antes do treino; primeiros checkpoints perdidos e não combinados.
+
+Memória: 4.001.968 B (~3,817 MiB) de parâmetros, gradientes e dois momentos AdamW FP32 em ambos, fora ativações/temporários/runtime. RSS CPU processo inteiro, não VRAM. Nenhuma demonstração de qualidade equivalente a denso4B em 8GB. Não alterar a tarefa nem escalar com base nesta evidência. R15 concluída; decisão de próximos testes a cargo de Arthur (replicação dos candidatos anteriores ou revisitar objetivo/computação latente).
