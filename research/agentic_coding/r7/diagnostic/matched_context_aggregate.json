@@ -1,0 +1,518 @@
+{
+  "schema": "r2_matched_context_prompt_classifier_v1",
+  "source": "approved real compact train/dev only",
+  "pins": {
+    "train_256.jsonl": "afb39835d3b2780aadbac0a3299843ff007e3bdf5f731206faee08792842ebe3",
+    "dev_256.jsonl": "e265c01f1c583de7668ad4c145d7697f858e1697605c4bcf7e35571b7d4e9586",
+    "train_512.jsonl": "0499ca2e9acb3f5569520b3b8d2c02fee3609d47cf85cbe3b15f2f44d0730d6f",
+    "dev_512.jsonl": "2d8f9409bb9c917afe2f6e635ab51b1398788f18fd46b12ce463584dcf3134d5"
+  },
+  "approval_sha256": "6b6a1717aab26ef5c73b184385d853ddcd346a04f793e6444aa223a7012ca121",
+  "source_sha256": "868fb9270516d740aa50c79bff2d5362589ae6050cc5da0682a98a53746cd8e3",
+  "diagnostic_source_sha256": "c4176b24bfcbaed01db50dee00daa1e3368f46b48ab88f0e6038a082b866bad2",
+  "alignment": "unique exact (trajectory_id,call_id) intersection separately by split, matched action and repository, discard call IDs before features",
+  "overlap": {
+    "train": {
+      "rows256": 3348,
+      "rows512": 3349,
+      "matched": 3348,
+      "only256": 0,
+      "only512": 1,
+      "label_mismatch": 0,
+      "repo_mismatch": 0
+    },
+    "dev": {
+      "rows256": 837,
+      "rows512": 837,
+      "matched": 837,
+      "only256": 0,
+      "only512": 0,
+      "label_mismatch": 0,
+      "repo_mismatch": 0
+    }
+  },
+  "fixed_features": "all_scrub char3\u20135 + word1\u20132 TFIDF, C=1 lbfgs balanced class weight, train vocab/IDF/fit only",
+  "fixed_hyperparameters": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 500,
+    "random_state": 812,
+    "class_weight": "balanced"
+  },
+  "feature_parameters": {
+    "char": {
+      "analyzer": "char",
+      "ngram_range": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "max_features": 50000,
+      "sublinear_tf": true,
+      "lowercase": false,
+      "norm": "l2"
+    },
+    "word": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_features": 20000,
+      "sublinear_tf": true,
+      "lowercase": true,
+      "norm": "l2",
+      "token_pattern": "(?u)\\b\\w+\\b"
+    }
+  },
+  "contexts": {
+    "256": {
+      "train_coverage": {
+        "records": 3348,
+        "action_counts": {
+          "R": 1713,
+          "O": 660,
+          "T": 193,
+          "W": 628,
+          "S": 154
+        },
+        "mean_prompt_bytes": 185.60454002389486,
+        "mean_issue_bytes": 87.0,
+        "mean_history_bytes": 97.60454002389486,
+        "recognized_previous_assistant_fraction": 0.03225806451612903,
+        "recognized_previous_observation_fraction": 0.9292114695340502
+      },
+      "dev_coverage": {
+        "records": 837,
+        "action_counts": {
+          "R": 457,
+          "W": 161,
+          "O": 129,
+          "T": 56,
+          "S": 34
+        },
+        "mean_prompt_bytes": 185.02508960573476,
+        "mean_issue_bytes": 87.0,
+        "mean_history_bytes": 97.02508960573476,
+        "recognized_previous_assistant_fraction": 0.026284348864994027,
+        "recognized_previous_observation_fraction": 0.9235364396654719
+      },
+      "vocabulary": {
+        "char": 50000,
+        "word": 10665
+      },
+      "train": {
+        "n": 3348,
+        "accuracy": 0.7126642771804063,
+        "macro_action_accuracy": 0.7947534618669838,
+        "macro_f1": 0.6816400012357187,
+        "by_class": {
+          "R": {
+            "n": 1713,
+            "correct": 1190,
+            "predicted": 1322,
+            "recall": 0.694687682428488,
+            "precision": 0.9001512859304085,
+            "f1": 0.7841845140032949
+          },
+          "W": {
+            "n": 628,
+            "correct": 445,
+            "predicted": 707,
+            "recall": 0.7085987261146497,
+            "precision": 0.6294200848656294,
+            "f1": 0.6666666666666666
+          },
+          "T": {
+            "n": 193,
+            "correct": 183,
+            "predicted": 395,
+            "recall": 0.9481865284974094,
+            "precision": 0.46329113924050636,
+            "f1": 0.6224489795918368
+          },
+          "S": {
+            "n": 154,
+            "correct": 153,
+            "predicted": 286,
+            "recall": 0.9935064935064936,
+            "precision": 0.534965034965035,
+            "f1": 0.6954545454545454
+          },
+          "O": {
+            "n": 660,
+            "correct": 415,
+            "predicted": 638,
+            "recall": 0.6287878787878788,
+            "precision": 0.6504702194357367,
+            "f1": 0.6394453004622496
+          }
+        },
+        "confusion_labels": [
+          "R",
+          "W",
+          "T",
+          "S",
+          "O"
+        ],
+        "confusion": [
+          [
+            1190,
+            203,
+            99,
+            48,
+            173
+          ],
+          [
+            63,
+            445,
+            43,
+            29,
+            48
+          ],
+          [
+            0,
+            0,
+            183,
+            8,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            153,
+            0
+          ],
+          [
+            69,
+            59,
+            69,
+            48,
+            415
+          ]
+        ]
+      },
+      "dev": {
+        "n": 837,
+        "accuracy": 0.34647550776583036,
+        "macro_action_accuracy": 0.305222770055778,
+        "macro_f1": 0.2748159433087094,
+        "by_class": {
+          "R": {
+            "n": 457,
+            "correct": 152,
+            "predicted": 197,
+            "recall": 0.33260393873085337,
+            "precision": 0.7715736040609137,
+            "f1": 0.4648318042813456
+          },
+          "W": {
+            "n": 161,
+            "correct": 94,
+            "predicted": 398,
+            "recall": 0.5838509316770186,
+            "precision": 0.23618090452261306,
+            "f1": 0.3363148479427549
+          },
+          "T": {
+            "n": 56,
+            "correct": 3,
+            "predicted": 13,
+            "recall": 0.05357142857142857,
+            "precision": 0.23076923076923078,
+            "f1": 0.08695652173913043
+          },
+          "S": {
+            "n": 34,
+            "correct": 11,
+            "predicted": 40,
+            "recall": 0.3235294117647059,
+            "precision": 0.275,
+            "f1": 0.2972972972972973
+          },
+          "O": {
+            "n": 129,
+            "correct": 30,
+            "predicted": 189,
+            "recall": 0.23255813953488372,
+            "precision": 0.15873015873015872,
+            "f1": 0.18867924528301888
+          }
+        },
+        "confusion_labels": [
+          "R",
+          "W",
+          "T",
+          "S",
+          "O"
+        ],
+        "confusion": [
+          [
+            152,
+            196,
+            4,
+            14,
+            91
+          ],
+          [
+            19,
+            94,
+            2,
+            4,
+            42
+          ],
+          [
+            8,
+            28,
+            3,
+            3,
+            14
+          ],
+          [
+            1,
+            10,
+            0,
+            11,
+            12
+          ],
+          [
+            17,
+            70,
+            4,
+            8,
+            30
+          ]
+        ]
+      },
+      "solver_iterations": [
+        53
+      ]
+    },
+    "512": {
+      "train_coverage": {
+        "records": 3348,
+        "action_counts": {
+          "R": 1713,
+          "O": 660,
+          "T": 193,
+          "W": 628,
+          "S": 154
+        },
+        "mean_prompt_bytes": 431.27299880525686,
+        "mean_issue_bytes": 214.50238948626045,
+        "mean_history_bytes": 215.7706093189964,
+        "recognized_previous_assistant_fraction": 0.6338112305854241,
+        "recognized_previous_observation_fraction": 0.9292114695340502
+      },
+      "dev_coverage": {
+        "records": 837,
+        "action_counts": {
+          "R": 457,
+          "W": 161,
+          "O": 129,
+          "T": 56,
+          "S": 34
+        },
+        "mean_prompt_bytes": 430.621266427718,
+        "mean_issue_bytes": 215.0,
+        "mean_history_bytes": 214.62126642771804,
+        "recognized_previous_assistant_fraction": 0.47192353643966545,
+        "recognized_previous_observation_fraction": 0.9235364396654719
+      },
+      "vocabulary": {
+        "char": 50000,
+        "word": 20000
+      },
+      "train": {
+        "n": 3348,
+        "accuracy": 0.7508960573476703,
+        "macro_action_accuracy": 0.8368488631995786,
+        "macro_f1": 0.7501838380940393,
+        "by_class": {
+          "R": {
+            "n": 1713,
+            "correct": 1216,
+            "predicted": 1343,
+            "recall": 0.7098657326328079,
+            "precision": 0.9054355919583023,
+            "f1": 0.7958115183246073
+          },
+          "W": {
+            "n": 628,
+            "correct": 481,
+            "predicted": 732,
+            "recall": 0.7659235668789809,
+            "precision": 0.657103825136612,
+            "f1": 0.7073529411764706
+          },
+          "T": {
+            "n": 193,
+            "correct": 192,
+            "predicted": 372,
+            "recall": 0.9948186528497409,
+            "precision": 0.5161290322580645,
+            "f1": 0.679646017699115
+          },
+          "S": {
+            "n": 154,
+            "correct": 154,
+            "predicted": 197,
+            "recall": 1.0,
+            "precision": 0.7817258883248731,
+            "f1": 0.8774928774928775
+          },
+          "O": {
+            "n": 660,
+            "correct": 471,
+            "predicted": 704,
+            "recall": 0.7136363636363636,
+            "precision": 0.6690340909090909,
+            "f1": 0.6906158357771262
+          }
+        },
+        "confusion_labels": [
+          "R",
+          "W",
+          "T",
+          "S",
+          "O"
+        ],
+        "confusion": [
+          [
+            1216,
+            190,
+            79,
+            42,
+            186
+          ],
+          [
+            61,
+            481,
+            39,
+            1,
+            46
+          ],
+          [
+            0,
+            0,
+            192,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            154,
+            0
+          ],
+          [
+            66,
+            61,
+            62,
+            0,
+            471
+          ]
+        ]
+      },
+      "dev": {
+        "n": 837,
+        "accuracy": 0.4253285543608124,
+        "macro_action_accuracy": 0.4571624677067142,
+        "macro_f1": 0.41386575756416005,
+        "by_class": {
+          "R": {
+            "n": 457,
+            "correct": 196,
+            "predicted": 253,
+            "recall": 0.4288840262582057,
+            "precision": 0.7747035573122529,
+            "f1": 0.5521126760563381
+          },
+          "W": {
+            "n": 161,
+            "correct": 89,
+            "predicted": 343,
+            "recall": 0.5527950310559007,
+            "precision": 0.2594752186588921,
+            "f1": 0.3531746031746032
+          },
+          "T": {
+            "n": 56,
+            "correct": 6,
+            "predicted": 47,
+            "recall": 0.10714285714285714,
+            "precision": 0.1276595744680851,
+            "f1": 0.11650485436893204
+          },
+          "S": {
+            "n": 34,
+            "correct": 32,
+            "predicted": 45,
+            "recall": 0.9411764705882353,
+            "precision": 0.7111111111111111,
+            "f1": 0.810126582278481
+          },
+          "O": {
+            "n": 129,
+            "correct": 33,
+            "predicted": 149,
+            "recall": 0.2558139534883721,
+            "precision": 0.2214765100671141,
+            "f1": 0.23741007194244604
+          }
+        },
+        "confusion_labels": [
+          "R",
+          "W",
+          "T",
+          "S",
+          "O"
+        ],
+        "confusion": [
+          [
+            196,
+            166,
+            15,
+            12,
+            68
+          ],
+          [
+            30,
+            89,
+            8,
+            0,
+            34
+          ],
+          [
+            8,
+            28,
+            6,
+            0,
+            14
+          ],
+          [
+            0,
+            2,
+            0,
+            32,
+            0
+          ],
+          [
+            19,
+            58,
+            18,
+            1,
+            33
+          ]
+        ]
+      },
+      "solver_iterations": [
+        61
+      ]
+    }
+  },
+  "note": "Matched rows and labels, separate train-only vocab+fit per context. Differences descriptive, no tuning/LLM training/official final. Role visibility counts recognized by compact prefix syntax, not verified semantic tool state."
+}

@@ -31,3 +31,8 @@ Os testes de 500k e 1M são treinamento real, não só instanciamento. As dez ar
 
 ## Proveniência
 Repositório original e main preservados. CodeSearchNet MIT e SWE-at-Scale pinados; registros, atributos, arrays, prompts, pesos/otimizadores e marcadores locais **não publicados**. Licenciamento histórico arquivo-a-arquivo de trajetórias ainda não plenamente verificado. Synthetic dev é proxy, final mantido fechado. Revisão independente e checagem de hashes; tempos compartilhados apenas descritivos. Resultados negativos são parte do processo, não ocultados.
+
+
+## R7 — Diagnóstico do histórico real
+
+Mesmos 3348 registros de treino e 837 DEV alinhados por trajetória/chamada e rótulo (um único registro T512 extra excluído do treino). TF-IDF char3–5 + word1–2 balanceado, vocabulário/fitting só no treino, configuração fixa: macro recall 30,52% (T256) → **45,72% (T512)**; acurácia global 34,65% → 42,53%, ainda inferior à maioria de 54,60%. Fração de comandos anteriores reconhecidos por heurística 2,63% → 47,19%. O contexto maior contém mais issue e histórico, portanto não isola qual informação causa o ganho, nem demonstra melhora neural ou execução real. [Relatório e gráfico](r7/diagnostic/README.md) · próximo teste: diagnóstico neural de cinco classes, alinhado e com amostragem idêntica. Nenhum conjunto final acessado.
