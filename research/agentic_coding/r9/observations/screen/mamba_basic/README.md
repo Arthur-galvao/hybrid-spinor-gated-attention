@@ -1,0 +1,7 @@
+# R9 standalone Mamba-style SSM diagnostic — incremental actual terminal reports
+
+Source independently architecture-reviewed: 249668 parameters, four independent causal selective SSM blocks, no Spinor/TALA/Delta/attention or separate FFN. This simplified CPU reference is not an official Mamba reproduction or speed benchmark. Original dependency source and tests byte-identical, task-specific independent review markers required locally; no approval files shipped.
+
+Same fixed R9 packed real action restricted five-class and exact public-code+synthetic workflow training settings, sampler/count/digests and post-source/data review rechecked in both actual terminals. Real macro42.987%, raw32.139%, non-read178/380, restricted CE1.29811. Workflow code NLL1.993386, action91%, completion CE0.444401, full/joint exact0/24. Baseline packed Transformer macro41.338%, raw44.683%, minority112, CE1.20444; base Spinor macro42.159%, raw38.112%, minority137, CE1.29024. Workflow Transformer code NLL2.32495, action74.5%, CE0.41857, exact3/24; base Spinor code2.24386, action76.125%, CE0.49556, exact3/24.
+
+Mamba basic improves code loss and action recall but zero exact synthetic workflow completions, raw real accuracy lower. This is a tradeoff, no promotion ahead of frozen unseen semantic evaluation. One seed, shared-host timing descriptive only, no final read, no code/command execution. Aggregate terminal reports strip checkpoint/loss/timing traces, raw records/weights and local approval files.

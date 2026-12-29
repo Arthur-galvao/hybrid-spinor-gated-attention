@@ -1,0 +1,65 @@
+{
+  "schema": "r9_geometry_candidate_manifest_v1",
+  "status": "implementation_verified_not_training_approval",
+  "published_research_pin": "045d4a5a1ac602574b060272fac8ce5244d130ea",
+  "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+  "files": {
+    "spinor_geometry.py": "4a0a19efe8611019d6d0de4fe59d4e55d2868ba1ace8f65b5e0e7058b094d81e",
+    "test_spinor_geometry.py": "b06539dcc54ea1ec2cbf06aefff2629483d6eaaf74b3b19e41f024f183f7a10c",
+    "bench_spinor_geometry.py": "6b7072f9c52d72d42a576b1ac8e4decd418cec459467ea07eba57245a23265ee",
+    "geometry_cpu_probe.json": "7394b9164f71ab454f8986fe24d96f7c0d547d973873c2eaa4c682dbed918d44",
+    "SPINOR_GEOMETRY_PROTOCOL.md": "0ed4bc2748d833aa0fd16c3f9a79ad8176b4219ea017b18130810c816493405a",
+    "R8_MATCHED_ARCH_PROTOCOL.md": "98c1cc4bead116e5f40d95a22804360b23b1396be9b207212b7c025a00922b9c"
+  },
+  "base_files": {
+    "r2/arch/models.py": "84c2d32e0614b5a3fe64223e8fbe9718d78103d673692d7b8332bc306c494891",
+    "r2/arch/upstream/hybrid_attention_benchmark.py": "1806fc6b5e37dfd32d75ccf1a8031aafe68a70d0acc712e485f4496262fdf23c",
+    "r2/arch/upstream/nns.py": "0c6bf41c521c9d5c0bcf284c7f5ac017c2ee50251381e455aa2beec4aafc6567",
+    "r2/arch/upstream/nns_v3.py": "9a5c07f436c6c8675a6c223e76f2aa0bfbf037d4f852c3c437f2609ad4fe6ee1"
+  },
+  "initialization": {
+    "701": {
+      "spinor": {
+        "params": 249692,
+        "init_digest": "d161144854b99f81699b863085fcedb9ad1e1051adee8654e6462d69f2324bc0"
+      },
+      "spinor_no_global": {
+        "params": 249692,
+        "init_digest": "d161144854b99f81699b863085fcedb9ad1e1051adee8654e6462d69f2324bc0"
+      },
+      "spinor_tangent": {
+        "params": 249692,
+        "init_digest": "d161144854b99f81699b863085fcedb9ad1e1051adee8654e6462d69f2324bc0"
+      }
+    },
+    "401": {
+      "spinor": {
+        "params": 249692,
+        "init_digest": "fac17712b9b460a6bd8ae437511eff603bbf9e1f22f4ef15d77943d3a5c8dca2"
+      },
+      "spinor_no_global": {
+        "params": 249692,
+        "init_digest": "fac17712b9b460a6bd8ae437511eff603bbf9e1f22f4ef15d77943d3a5c8dca2"
+      },
+      "spinor_tangent": {
+        "params": 249692,
+        "init_digest": "fac17712b9b460a6bd8ae437511eff603bbf9e1f22f4ef15d77943d3a5c8dca2"
+      }
+    }
+  },
+  "candidate_names": [
+    "spinor_no_global",
+    "spinor_tangent"
+  ],
+  "model_api": "build_model(name,vocab_size=260,target_params=250000,max_seq_len=256)",
+  "test_result": "5/5 CPU checks passed; no task data, optimizer or fitting",
+  "primary_references": [
+    "https://arxiv.org/abs/2402.19427",
+    "https://arxiv.org/abs/2312.06635",
+    "https://arxiv.org/abs/2402.18668",
+    "https://arxiv.org/abs/2406.06484",
+    "https://arxiv.org/abs/2404.07839"
+  ],
+  "community_memo_pin": "9225bd7d8e1158157f05592549c9398cd3837f56",
+  "note": "No candidate trained; only independent reviewer/common screen approval can gate fit."
+}

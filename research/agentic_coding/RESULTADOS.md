@@ -78,3 +78,16 @@ Mesmo Transformer seed701 de 249.681 parâmetros, mesma inicialização, 2.400 a
 | Posições visíveis | 457.108 | 1.058.628 | 398.487 |
 
 Pack vs T256 +9,33 pp macro, +10,75 pp raw, CE −17,2%; mesma quantidade de posições processadas devido ao padding. Pack usa 43,11% das posições processadas de T512, macro −1,27 pp e raw +4,30 pp. A classe O piora e a maioria ainda tem maior raw (54,60%). Uma seed, mesmo conjunto DEV; nenhuma execução real de comandos ou prova de velocidade. [Relatório, dados agregados e gráfico](r8/observations/neural_packing/) · [protocolo](r8/bench/NEURAL_PACKING_PROTOCOL.md). Em seguida: campanha arquitetural em pequena escala, com controles de blocos, composição, NNT e Jester, treino de código público e benchmark semântico inédito com dificuldade calibrada.
+
+## R9 — Triagem arquitetural pequena (incremental, ainda sem ranking)
+
+Treinos reais ~250k em duas tarefas separadas: A, classificação restrita de ações nas trajetórias reais compactadas; B, código público CodeSearchNet MIT e workflow sintético, mesmos exemplos/posições por tarefa. Transformer packed real é referência R8; demais relatórios terminais verificados. Uma seed por tarefa, custos computacionais diferentes, sem comparação final ou promoção por loss.
+
+| Modelo | Macro real | Raw real | NLL código | Ação workflow | Exato workflow |
+|---|---:|---:|---:|---:|---:|
+| Loop Transformer | 41,34% | 44,68% | 2,32495 | 74,50% | 3/24 |
+| Spinor + TALA | 42,16% | 38,11% | 2,24386 | 76,13% | 3/24 |
+| Spinor no_global | 29,95% | 16,25% | 2,12735 | 81,38% | 0/24 |
+| Mamba-style standalone | 42,99% | 32,14% | 1,99339 | 91,00% | 0/24 |
+
+Melhorar NLL e ação isolada não implica respostas completas melhores; nenhum vencedor. Mamba é referência simplificada, não reprodução oficial ou ganho de velocidade. Calibração DEV semântica de cinco alternativas: Transformer 7/30 fácil, 4/30 médio, 4/30 difícil (acaso esperado 6/30); geração livre 0 válidas/exatas de 8 em cada nível (piso). Sem ajuste pós-calibração. [Resultados incrementais](r9/observations/screen/) · [avaliação DEV](r9/semantic/). Novos modelos (NNT, DeltaNet, Spinor puro, combinações e Jester) continuam em treino e revisão. Ranking cego e benchmark selado ainda pendentes.

@@ -1,0 +1,89 @@
+"""Dev-only semantic / code-span evaluation of a reviewed complete R9 Task B checkpoint.
+No final route or arbitrary code execution. Gate must pin the exact checkpoint,
+generator/scorer sources and deterministic dev-row digest before inference.
+"""
+from __future__ import annotations
+import argparse,hashlib,json,random,sys
+from pathlib import Path
+import numpy as np
+import torch
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/"bench"))
+import screen_architecture as screen
+from semantic_score import expression_dev,code_span_dev
+from expression_tasks import generate_dev,evaluate_candidate
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+def semantic_sources(kind):
+    names=["run_semantic_dev.py","semantic_score.py","test_semantic_score.py"]
+    if kind=="expression":names.extend(["expression_tasks.py","test_expression_tasks.py"])
+    elif kind=="code_span":names.extend(["code_span_tasks.py","test_code_span_tasks.py"])
+    else:raise ValueError("dev evaluator kind")
+    return {name:sha(Path(__file__).with_name(name)) for name in names}
+
+def rows_digest(rows):
+    h=hashlib.sha256()
+    for row in rows:h.update(json.dumps(row,sort_keys=True,separators=(",",":"),ensure_ascii=True).encode()+b"\n")
+    return h.hexdigest()
+
+def load_rows(kind,args):
+    if kind=="expression":return generate_dev()
+    if kind=="code_span":
+        from code_span_tasks import generate_dev as gen_spans
+        return gen_spans(args.code_data)
+    raise ValueError("dev only, unknown kind")
+
+def check_semantic_gate(a,sources,rows,report_hash,checkpoint_hash,training_review):
+    marker=json.loads(a.semantic_approval.read_text())
+    expected=dict(scope="R9 semantic dev only",kind=a.kind,name=a.name,semantic_sources=sources,
+                  dev_rows_sha256=rows_digest(rows),report_sha256=report_hash,checkpoint_sha256=checkpoint_hash,
+                  training_review_sha256=training_review,context=128,decode_limit=40,free_per_tier=8)
+    if marker.get("approved") is not True or any(marker.get(k)!=v for k,v in expected.items()):
+        raise ValueError("independent semantic dev review mismatch")
+    return sha(a.semantic_approval)
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--name",required=True);p.add_argument("--kind",required=True,choices=("expression","code_span"))
+    p.add_argument("--module",type=Path);p.add_argument("--candidate-test",type=Path);p.add_argument("--dependency",action="append",type=Path,default=[])
+    p.add_argument("--workflow-data",type=Path,required=True);p.add_argument("--code-data",type=Path,required=True)
+    p.add_argument("--training-approval",type=Path,required=True);p.add_argument("--semantic-approval",type=Path,required=True)
+    p.add_argument("--checkpoint",type=Path,required=True);p.add_argument("--report",type=Path,required=True)
+    p.add_argument("--out",type=Path,required=True)
+    a=p.parse_args()
+    a.task="workflow_code";a.approval=a.training_approval
+    torch.set_num_threads(1);torch.set_num_interop_threads(1);torch.use_deterministic_algorithms(True)
+    if str(torch.__version__)!="2.7.1+cpu":raise ValueError("training torch version drift")
+    sources=screen.canonical_sources();candidate=screen.candidate_hashes(a)
+    _,data_hashes,dry=screen.prepare_task(a)
+    reviewed_params,reviewed_init,training_review=screen.gate(a,sources,candidate,data_hashes,dry)
+    report=json.loads(a.report.read_text());conf=report["config"]
+    checks=dict(name=a.name,task="workflow_code",sources=sources,candidate=candidate,data_hashes=data_hashes,
+                review_sha256=training_review,params=reviewed_params,initialization_digest=reviewed_init)
+    if any(conf.get(k)!=v for k,v in checks.items()) or report.get("source_data_rechecked") is not True:
+        raise ValueError("terminal training report provenance mismatch")
+    if report["trace"][-1]["step"]!=600 or report["counts"]!=screen.PIN_WORKFLOW_COUNTS or report["input_digest"]!=screen.PIN_WORKFLOW_FINAL:
+        raise ValueError("terminal training counts/digest mismatch")
+    rows=load_rows(a.kind,a);ss=semantic_sources(a.kind);rh=sha(a.report);ch=sha(a.checkpoint)
+    review=check_semantic_gate(a,ss,rows,rh,ch,training_review)
+    # Only approved local weights, no untrusted pickle globals.
+    ck=torch.load(a.checkpoint,map_location="cpu",weights_only=True)
+    if ck["config"]!=conf or ck["step"]!=600 or ck["counts"]!=report["counts"] or ck["input_digest"]!=report["input_digest"]:
+        raise ValueError("checkpoint mismatch")
+    seed=screen.TASKS["workflow_code"]["seed"];random.seed(seed);np.random.seed(seed);torch.manual_seed(seed)
+    model=screen.build_candidate(a)
+    if screen.initialization_digest(model)!=reviewed_init:raise ValueError("checkpoint model source/init mismatch")
+    model.load_state_dict(ck["model"])
+    if a.kind=="expression":
+        result=expression_dev(model,rows,evaluate_candidate,context=128,decode_limit=40,do_free=True,free_per_tier=8)
+    else:result=code_span_dev(model,rows,context=128,decode_limit=40,do_free=True,free_per_tier=8)
+    if (semantic_sources(a.kind),sha(a.report),sha(a.checkpoint),sha(a.semantic_approval))!=(ss,rh,ch,review):
+        raise ValueError("semantic post-run source/checkpoint/review drift")
+    out=dict(kind=a.kind,split="dev",name=a.name,semantic_sources=ss,dev_rows_sha256=rows_digest(rows),
+             checkpoint_sha256=ch,report_sha256=rh,training_review_sha256=training_review,semantic_review_sha256=review,
+             positions_context=128,decode_limit=40,free_per_tier=8,result=result,
+             note="Dev-only semantic diagnostic of exact code+workflow trained checkpoint. Five-option rank separate from bounded free text; no shell/exec/official SWE/final.")
+    screen.json_write(a.out,out)
+if __name__=="__main__":main()

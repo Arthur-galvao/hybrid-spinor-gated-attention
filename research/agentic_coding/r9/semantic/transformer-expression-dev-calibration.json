@@ -1,0 +1,95 @@
+{
+  "kind": "expression",
+  "split": "dev",
+  "name": "transformer",
+  "semantic_sources": {
+    "run_semantic_dev.py": "e16270888c25d6dd1bc7f9a7affde8bf605dcad5c5e6094da708922c20da9e05",
+    "semantic_score.py": "9b03b4fc8cb7aa7d383ca217cdc2112d591eeba79d8509d0d60b4ca4d5ed4415",
+    "test_semantic_score.py": "b43fe3c646e65e3d711de0a1bed1dbe9f0345c2a182d5a66b25dc23ee4ad5ecd",
+    "expression_tasks.py": "b788ba7def896234390f72a329dd4c8b2e85c3de36d7cac15c5d6f03384eef90",
+    "test_expression_tasks.py": "7eba45f03f6a91675511e1646c11642fbc60f8b1b3b3acb05179e4e2e467ddbb"
+  },
+  "dev_rows_sha256": "6bd18dc3b334561185d30244eb6192380f9eada4fab8ce67a00a009cab27dd5f",
+  "checkpoint_sha256": "b7da956bebd47d4036043deec3559ffa4222cc158b84d8120b00f6e5af8ed9d5",
+  "report_sha256": "b1963ffc7dfe8e46e8a30c5319dc8390b06af26578a6b4724572739de5054ddf",
+  "training_review_sha256": "bf1affe4ec4159a464b1e9e01635b64bdca8ceb87f560034bc276283190eaba6",
+  "semantic_review_sha256": "282686bd063debfb8ec309cec502d2b2e02bef544ab9545793c282dd540305d9",
+  "positions_context": 128,
+  "decode_limit": 40,
+  "free_per_tier": 8,
+  "result": {
+    "n": 90,
+    "forced_selection": {
+      "medium": {
+        "n": 30,
+        "exact": 4,
+        "exact_rate": 0.13333333333333333,
+        "valid": 30,
+        "valid_rate": 1.0,
+        "mean_partial_hidden_case_fraction": 0.21388888888888888,
+        "saturation": "non_saturated"
+      },
+      "hard": {
+        "n": 30,
+        "exact": 4,
+        "exact_rate": 0.13333333333333333,
+        "valid": 30,
+        "valid_rate": 1.0,
+        "mean_partial_hidden_case_fraction": 0.3194444444444444,
+        "saturation": "non_saturated"
+      },
+      "easy": {
+        "n": 30,
+        "exact": 7,
+        "exact_rate": 0.23333333333333334,
+        "valid": 30,
+        "valid_rate": 1.0,
+        "mean_partial_hidden_case_fraction": 0.2722222222222222,
+        "saturation": "non_saturated"
+      }
+    },
+    "free_generation": {
+      "medium": {
+        "n": 8,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_partial_hidden_case_fraction": 0.0,
+        "saturation": "floor_all_zero"
+      },
+      "hard": {
+        "n": 8,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_partial_hidden_case_fraction": 0.0,
+        "saturation": "floor_all_zero"
+      },
+      "easy": {
+        "n": 8,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_partial_hidden_case_fraction": 0.0,
+        "saturation": "floor_all_zero"
+      }
+    },
+    "uniform_chance_exact": 0.2,
+    "uniform_chance_mean_partial_by_tier": {
+      "medium": 0.2922222222222222,
+      "hard": 0.42277777777777775,
+      "easy": 0.24166666666666667
+    },
+    "true_candidate_conditional_mean_nll_by_tier": {
+      "medium": 5.365075073137829,
+      "hard": 4.752380081744874,
+      "easy": 5.71489503065745
+    },
+    "free_subset_policy": "first 8 per tier in fixed randomized generator order",
+    "note": "Five-option conditional byte NLL ranking, semantic tests by bounded interpreter; no arbitrary execution. Free decode is separate, invalid/truncated parse counted failure; saturated exact tiers not rankable."
+  },
+  "note": "Dev-only semantic diagnostic of exact code+workflow trained checkpoint. Five-option rank separate from bounded free text; no shell/exec/official SWE/final."
+}
