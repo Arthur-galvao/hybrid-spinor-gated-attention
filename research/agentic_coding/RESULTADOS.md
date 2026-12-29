@@ -191,3 +191,26 @@ Continuação genuína de código DEV adicional: LFM conv-only13/36, ratios3:1 1
 ## R11 — Hipótese de Arthur: ramos latentes paralelos (fonte aprovada)
 
 Arthur propôs dividir a razão serial9:1 em três caminhos×três estágios Spinor, depois fundir para uma unidade LFM. Implementação preserva exatamente250.040 parâmetros e init do serial9, três transformações ortogonais fixas de 0/±120° em pares de canais, mesmo Spinor aplicado em batch×3, resíduos retornados ao referencial comum, fusão por concordância média de cossenos (softmax temperatura.25) versus média uniforme dos mesmos ramos. A concordância não implica correção; dois ramos incorretos podem suprimir o terceiro correto. Sete testes independentes aprovados, seis sondagens B8 finitas, pico RSS393 MiB descritivo, sem afirmação de paralelismo físico/velocidade. [Protocolo e controles](r9/arch/LFM_H_PARALLEL_PROTOCOL.md) · [hipótese do Arthur e métricas](r9/arch/ARTHUR_LFM_H_CONSENSUS_PROTOCOL.md). Quatro braços puros iniciados; NNT paralela condicionada à evidência e recursos. Nenhuma avaliação selada aberta.
+
+### R11 — Consenso puro terminado; diagnóstico latente
+
+Mesmos250.040 parâmetros e init do serial9, quatro treinos auditados. Consenso/média real têm matriz de confusão igual à do serial9 (macro22,972%, raw24,134%, minoritárias127/380), CE1,584110/1,584633. Workflow code NLL2,014355/2,016705, ação337/347 de800, CE.640887/.640905, exato0/24 ambos. Serial9 exato0. [Relatórios](r9/observations/screen/lfm_h/). Diagnóstico agregado nos mesmos32 prefixos por tarefa: caminhos residuais realmente distintos (cosseno médio .331/.366 contra cosseno dos estados finais .874/.909), spread .445/.420, pesos efetivos2,870/2,850 de3, peso máximo .411/.416, desvio da média .089/.094. Concordância modifica pouco a fusão e não demonstra ganho semântico. Seleção code-span DEV consenso14/36, média11, serial15, free0; amostra pequena. A extensão NNT paralela não foi treinada.
+
+### R10 — NNT 6:1 encerrada, 9:1 pausada
+
+NNT única/dupla 6:1: real macro23,09%/25,22%, raw18,64%/24,49%, minoritárias81/130; workflow code2,09318/2,09277, ação418/419 de800, CE.599633/.599114, exato0/24 ambos. [Lote 6:1](r9/observations/screen/nnt_passgrid_ratio6/). Continuação DEV 3:1 única11/36, dupla12/36, free0. A razão9:1 foi pausada antes de qualquer treino em resposta à mudança de direção.
+
+## R12 — Aprendizado básico e correção arquitetural
+
+A campanha complexa foi interrompida para investigar a adequação de modelos de250k. Auditorias independentes indicam pesos efetivamente atualizados e ausência de bug crítico de índice/máscara/decodificação. As variantes conv-only tinham influência de bytes distantes praticamente nula: a simplificação omitiu SWA/GQA presentes no LFM3 oficial. Não é reprodução fiel da arquitetura tri-híbrida nem veredito geral sobre Spinor. A referência Hybrid original separa transformações de estado Spinor da atenção explícita. O benchmark final original de WikiText-2 de8.192 passos usa AdamW; NorMuon/WSD pertence ao experimento inicial, e diferenças de otimizador não foram isoladas aqui. Os resultados antigos não serão descartados, mas permanecem diagnósticos limitados.
+
+Novo teste sintético **de linguagem simples**, vocab260/126 palavras ativas, 2016 train/368 DEV, combinações e templates disjuntos, delay4 ausente do treino; sem corpus natural nem alegação de linguagem geral. Mesmo seed901,300 passos, B8 T64, 153.600 posições processadas, 34.235 alvos válidos, 4.800 alvos de resposta. Oracle100%, chance forçada agregada30,43%.
+
+| Modelo | Primeiro token exato/368 | Forçado/368 | Geração livre/32 | CE alvo |
+|---|---:|---:|---:|---:|
+| Loop Transformer |286 (77,72%)|316 (85,87%)|25|.749927|
+| Hybrid Spinor original |143 (38,86%)|224 (60,87%)|14|1.094016|
+| LFM mini tri-híbrido |80 (21,74%)|131 (35,60%)|12|1.566142|
+| LFM mini + Spinor |58 (15,76%)|141 (38,32%)|5|1.436124|
+
+Transformer/Hybrid: concordância40/80 vs37/80, atributo78 vs48, curto79 vs42, atraso89/128 vs16/128; templates inéditos120/184 vs55/184. Delay4 ainda difícil. Mini-LFM correto Conv→SWA→Conv→GQA, +Spinor residual mantendo ambas atenções, 249.856/249.936 parâmetros; melhora CE alvo e forçado mas reduz exato irrestrito e livre, ambos atrasos16/128. Uma seed, orçamento muito pequeno, não superioridade geral. [Protocolo e fontes](r9/language/) · [baseline, gráficos e curvas](r9/observations/language/baseline001/) · [mini-LFM e gráficos](r9/observations/language/mini002/). Cinco variantes corrigidas 3:1/6:1/9:1 e ramos média/consenso (três transformações Spinor independentes, ciclo LFM preservado, 250.096 parâmetros) em execução no mesmo protocolo; não são os modelos conv-only anteriores. Nenhum teste final aberto.
