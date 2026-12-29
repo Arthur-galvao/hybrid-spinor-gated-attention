@@ -13,3 +13,8 @@ viewer_*.json
 repo_license_current.json
 
 r1/bench/results/
+
+r2/bench/results/
+trajectory_review_approval.json
+*.lock
+.matplotlib/

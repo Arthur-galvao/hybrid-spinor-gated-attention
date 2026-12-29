@@ -1,0 +1,346 @@
+{
+  "vocab": 260,
+  "encoding": "UTF8 bytes 0-255, PAD256 BOS257 EOS258 SEP259",
+  "target_reserve": 24,
+  "train_recipes": [
+    [],
+    [
+      "missing"
+    ],
+    [
+      "stale"
+    ],
+    [
+      "writefail"
+    ],
+    [
+      "testfail"
+    ],
+    [
+      "transient"
+    ],
+    [
+      "overwrite"
+    ]
+  ],
+  "final_recipes": [
+    [
+      "missing",
+      "stale"
+    ],
+    [
+      "missing",
+      "testfail"
+    ],
+    [
+      "stale",
+      "writefail"
+    ],
+    [
+      "stale",
+      "testfail"
+    ],
+    [
+      "writefail",
+      "testfail"
+    ],
+    [
+      "transient",
+      "overwrite"
+    ],
+    [
+      "missing",
+      "writefail",
+      "testfail"
+    ],
+    [
+      "testfail",
+      "overwrite"
+    ],
+    [
+      "stale",
+      "overwrite"
+    ],
+    [
+      "missing",
+      "transient",
+      "overwrite"
+    ],
+    [
+      "writefail",
+      "overwrite"
+    ]
+  ],
+  "contexts": {
+    "128": {
+      "train": {
+        "records": 6000,
+        "actions": {
+          "R": 1500,
+          "S": 1500,
+          "T": 1500,
+          "W": 1500
+        },
+        "recipe_counts": {
+          "base": 944,
+          "testfail": 696,
+          "writefail": 967,
+          "overwrite": 1004,
+          "stale": 1016,
+          "missing": 950,
+          "transient": 423
+        },
+        "oracle_exact": 1.0,
+        "last_event_action": 0.418,
+        "last_event_exact": 0.20766666666666667,
+        "ambiguous_same_last_observation_fraction": 0.7251666666666666,
+        "max_prompt_bytes": 101,
+        "mean_distractors": 1.4948333333333332,
+        "tokens": 440203,
+        "sha256": "4293cab2ca006951cd558e66a581306176e9ecb8b9deed99cac4ecbd2d10cdc0",
+        "last_relevant_action": 0.901,
+        "last_relevant_exact": 0.8588333333333333
+      },
+      "dev": {
+        "records": 800,
+        "actions": {
+          "W": 200,
+          "R": 200,
+          "S": 200,
+          "T": 200
+        },
+        "recipe_counts": {
+          "writefail": 138,
+          "base": 108,
+          "overwrite": 129,
+          "transient": 44,
+          "missing": 140,
+          "stale": 137,
+          "testfail": 104
+        },
+        "oracle_exact": 1.0,
+        "last_event_action": 0.43125,
+        "last_event_exact": 0.21875,
+        "ambiguous_same_last_observation_fraction": 0.1675,
+        "max_prompt_bytes": 101,
+        "mean_distractors": 1.48375,
+        "tokens": 58727,
+        "sha256": "259f7a8d062c20941001a24066233a19f034d832d09095427fd354fd7709a860",
+        "last_relevant_action": 0.895,
+        "last_relevant_exact": 0.8475
+      },
+      "final": {
+        "records": 800,
+        "actions": {
+          "R": 200,
+          "T": 200,
+          "S": 200,
+          "W": 200
+        },
+        "recipe_counts": {
+          "stale+overwrite": 73,
+          "transient+overwrite": 81,
+          "writefail+overwrite": 92,
+          "missing+stale": 102,
+          "stale+writefail": 86,
+          "missing+writefail+testfail": 49,
+          "testfail+overwrite": 82,
+          "stale+testfail": 43,
+          "missing+transient+overwrite": 82,
+          "writefail+testfail": 58,
+          "missing+testfail": 52
+        },
+        "oracle_exact": 1.0,
+        "last_event_action": 0.45625,
+        "last_event_exact": 0.25875,
+        "ambiguous_same_last_observation_fraction": 0.17,
+        "max_prompt_bytes": 101,
+        "mean_distractors": 1.16375,
+        "tokens": 77494,
+        "sha256": "234c7831761570df441bfab85b7bbc246a032af9ecbd6309fa594678fc1d0f17",
+        "last_relevant_action": 0.79125,
+        "last_relevant_exact": 0.71375
+      }
+    },
+    "256": {
+      "train": {
+        "records": 6000,
+        "actions": {
+          "T": 1500,
+          "R": 1500,
+          "S": 1500,
+          "W": 1500
+        },
+        "recipe_counts": {
+          "transient": 421,
+          "writefail": 1033,
+          "base": 929,
+          "stale": 953,
+          "missing": 989,
+          "testfail": 715,
+          "overwrite": 960
+        },
+        "oracle_exact": 1.0,
+        "last_event_action": 0.249,
+        "last_event_exact": 0.0,
+        "ambiguous_same_last_observation_fraction": 0.5268333333333334,
+        "max_prompt_bytes": 202,
+        "mean_distractors": 9.5035,
+        "tokens": 831882,
+        "sha256": "3611538b2493a0dda74fab764d5431613072ae9cd76742e46c72529461cf152b",
+        "last_relevant_action": 0.9053333333333333,
+        "last_relevant_exact": 0.8603333333333333
+      },
+      "dev": {
+        "records": 800,
+        "actions": {
+          "R": 200,
+          "W": 200,
+          "T": 200,
+          "S": 200
+        },
+        "recipe_counts": {
+          "writefail": 126,
+          "missing": 143,
+          "testfail": 91,
+          "stale": 140,
+          "base": 119,
+          "overwrite": 108,
+          "transient": 73
+        },
+        "oracle_exact": 1.0,
+        "last_event_action": 0.24625,
+        "last_event_exact": 0.0,
+        "ambiguous_same_last_observation_fraction": 0.11,
+        "max_prompt_bytes": 194,
+        "mean_distractors": 9.4125,
+        "tokens": 109748,
+        "sha256": "97ab33ff7f51d25c12eada67ded801132c8c6291b658f7502a1fd181748d6a42",
+        "last_relevant_action": 0.91,
+        "last_relevant_exact": 0.8675
+      },
+      "final": {
+        "records": 800,
+        "actions": {
+          "W": 200,
+          "R": 200,
+          "S": 200,
+          "T": 200
+        },
+        "recipe_counts": {
+          "testfail+overwrite": 77,
+          "missing+stale": 104,
+          "writefail+testfail": 37,
+          "writefail+overwrite": 81,
+          "stale+writefail": 80,
+          "missing+transient+overwrite": 91,
+          "missing+writefail+testfail": 48,
+          "transient+overwrite": 72,
+          "stale+testfail": 54,
+          "stale+overwrite": 98,
+          "missing+testfail": 58
+        },
+        "oracle_exact": 1.0,
+        "last_event_action": 0.25125,
+        "last_event_exact": 0.0,
+        "ambiguous_same_last_observation_fraction": 0.09625,
+        "max_prompt_bytes": 224,
+        "mean_distractors": 9.44875,
+        "tokens": 132076,
+        "sha256": "7aadb4b4aa597567727e0580b70485ee1ba6f987b9b4ac943c01a60a235ccd24",
+        "last_relevant_action": 0.77625,
+        "last_relevant_exact": 0.70625
+      }
+    },
+    "512": {
+      "train": {
+        "records": 6000,
+        "actions": {
+          "T": 1500,
+          "W": 1500,
+          "S": 1500,
+          "R": 1500
+        },
+        "recipe_counts": {
+          "overwrite": 982,
+          "missing": 967,
+          "stale": 938,
+          "testfail": 713,
+          "writefail": 985,
+          "transient": 455,
+          "base": 960
+        },
+        "oracle_exact": 1.0,
+        "last_event_action": 0.25116666666666665,
+        "last_event_exact": 0.0,
+        "ambiguous_same_last_observation_fraction": 0.31116666666666665,
+        "max_prompt_bytes": 373,
+        "mean_distractors": 24.0495,
+        "tokens": 1611331,
+        "sha256": "3254772753b7a48db2bd10a3c3c0ce413c7cdff6af1bc87331f4df344f091c2c",
+        "last_relevant_action": 0.902,
+        "last_relevant_exact": 0.859
+      },
+      "dev": {
+        "records": 800,
+        "actions": {
+          "T": 200,
+          "W": 200,
+          "S": 200,
+          "R": 200
+        },
+        "recipe_counts": {
+          "missing": 144,
+          "stale": 121,
+          "writefail": 146,
+          "overwrite": 122,
+          "testfail": 85,
+          "base": 123,
+          "transient": 59
+        },
+        "oracle_exact": 1.0,
+        "last_event_action": 0.255,
+        "last_event_exact": 0.0,
+        "ambiguous_same_last_observation_fraction": 0.05125,
+        "max_prompt_bytes": 373,
+        "mean_distractors": 24.145,
+        "tokens": 215194,
+        "sha256": "d864d5a7c9066f278802b20a1988cee68a85fbfce1253b526ff7a6165d8f2601",
+        "last_relevant_action": 0.9125,
+        "last_relevant_exact": 0.87625
+      },
+      "final": {
+        "records": 800,
+        "actions": {
+          "W": 200,
+          "S": 200,
+          "T": 200,
+          "R": 200
+        },
+        "recipe_counts": {
+          "missing+writefail+testfail": 51,
+          "missing+testfail": 57,
+          "missing+transient+overwrite": 73,
+          "testfail+overwrite": 77,
+          "transient+overwrite": 74,
+          "stale+testfail": 54,
+          "writefail+testfail": 46,
+          "stale+overwrite": 84,
+          "missing+stale": 105,
+          "stale+writefail": 104,
+          "writefail+overwrite": 75
+        },
+        "oracle_exact": 1.0,
+        "last_event_action": 0.235,
+        "last_event_exact": 0.0,
+        "ambiguous_same_last_observation_fraction": 0.04,
+        "max_prompt_bytes": 395,
+        "mean_distractors": 23.795,
+        "tokens": 233856,
+        "sha256": "793aafa6435c2f981d6bf6ebdbaf597180522911be17c21b8d9e745c87d0a0da",
+        "last_relevant_action": 0.80625,
+        "last_relevant_exact": 0.72375
+      }
+    }
+  }
+}

@@ -40,15 +40,22 @@ def bar(ax, metric, title, xlabel, percent=False, fmt=None):
  for sp in ['top','right','left']:ax.spines[sp].set_visible(False)
  ax.tick_params(axis='y',length=0); ax.tick_params(labelsize=9)
  if percent: ax.xaxis.set_major_formatter(PercentFormatter(1));ax.set_xlim(0,1)
+ else: ax.set_xlim(0,max(hi)*1.15)
+ for yi,mean,maximum in zip(y,means,hi):
+  label=f'{mean*100:.2f}%' if percent else f'{mean:.3f}' if metric=='bpc' else f'{mean:,.0f}'
+  if percent and maximum>.87:
+   ax.annotate(label,(maximum,yi),xytext=(-6,-9),textcoords='offset points',fontsize=9,ha='right',color='#0f172a')
+  else:
+   ax.annotate(label,(maximum,yi),xytext=(5,-9),textcoords='offset points',fontsize=9,ha='left',color='#0f172a')
  if metric=='action':ax.axvline(.25,color='#b45309',ls='--',lw=1.2,label='25% de chance');ax.legend(loc='lower right',frameon=False,fontsize=9)
 
 plt.rcParams.update({'font.family':'DejaVu Sans','figure.facecolor':'white','axes.facecolor':'white','text.color':'#0f172a','axes.labelcolor':'#334155','xtick.color':'#334155','ytick.color':'#334155'})
 fig,axs=plt.subplots(2,2,figsize=(16,9),dpi=120)
-bar(axs[0,0],'bpc','Código real: perda em validação','Bits por byte (↓)')
+bar(axs[0,0],'bpc','Código real: perda em validação','Bits por posição (bytes + marcadores, ↓)')
 bar(axs[0,1],'action','Proxy de decisão de ferramenta','Ação correta entre 4 opções (↑)',True)
 bar(axs[1,0],'unrestricted','Primeiro byte sem restrição','Ação correta no vocabulário inteiro (↑)',True)
 bar(axs[1,1],'throughput','Throughput de treino CPU','Posições de byte/s (↑)')
-fig.suptitle('Hybrid Spinor · R1 | Triagem em ~250 mil parâmetros',fontsize=21,fontweight='bold',x=.04,ha='left',y=.97)
+fig.suptitle(f'Hybrid Spinor · R1 | Triagem em ~250 mil parâmetros ({len(rows)}/21)',fontsize=21,fontweight='bold',x=.04,ha='left',y=.97)
 fig.text(.04,.92,'CodeSearchNet MIT + proxy sintético · 102.400 posições por execução · média, mínimo/máximo e seeds individuais',fontsize=11,color='#334155')
 fig.text(.04,.022,'Triagem subtreinada, não benchmark SWE. Throughput em CPU compartilhada, não VRAM/GPU. Acurácia restrita ≠ execução de ferramentas. Barras: média; traços: min–max.',fontsize=9,color='#475569')
 fig.subplots_adjust(left=.18,right=.97,top=.86,bottom=.10,wspace=.46,hspace=.52)

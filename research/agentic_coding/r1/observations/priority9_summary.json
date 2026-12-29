@@ -1,0 +1,208 @@
+{
+  "shared_training_seconds": 12.552515230999916,
+  "matched_tokens": 102400,
+  "results": {
+    "spinor_gated": {
+      "seeds": [
+        101,
+        102,
+        103
+      ],
+      "params": 250325,
+      "tokens": 102400,
+      "code_nll": [
+        2.7021663586298623,
+        2.6955767472585044,
+        2.6948529879252114
+      ],
+      "agent_nll": [
+        2.2002240220705667,
+        2.247418383757273,
+        2.2264248728752136
+      ],
+      "median_code_nll": 2.6955767472585044,
+      "median_agent_nll": 2.2264248728752136,
+      "median_tokens_s": 2361.2536955668656,
+      "median_peak_process_rss_mib": 510.48828125,
+      "median_train_time_s": 47.19456798400097,
+      "choice_accuracy": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "unrestricted_action_accuracy": [
+        0.0,
+        0.008333333333333333,
+        0.0
+      ],
+      "structured_valid_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_completion_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_observed_checkpoints_at_shared_training_seconds": [
+        {
+          "step": 25,
+          "tokens": 25600,
+          "train_time_s": 11.625927577000311,
+          "code_val_nll": 2.9981684486071267,
+          "agent_val_nll": 2.9431416988372803
+        },
+        {
+          "step": 25,
+          "tokens": 25600,
+          "train_time_s": 11.273621707000075,
+          "code_val_nll": 3.0164023637771606,
+          "agent_val_nll": 2.9560359915097556
+        },
+        {
+          "step": 0,
+          "tokens": 0,
+          "train_time_s": 0.0,
+          "code_val_nll": 5.885387659072876,
+          "agent_val_nll": 5.719309687614441
+        }
+      ]
+    },
+    "spinor_loopfilm": {
+      "seeds": [
+        101,
+        102,
+        103
+      ],
+      "params": 249685,
+      "tokens": 102400,
+      "code_nll": [
+        2.6985374689102173,
+        2.704076826572418,
+        2.7043169339497886
+      ],
+      "agent_nll": [
+        2.2061843872070312,
+        2.2551883657773337,
+        2.225615461667379
+      ],
+      "median_code_nll": 2.704076826572418,
+      "median_agent_nll": 2.225615461667379,
+      "median_tokens_s": 2078.579137539596,
+      "median_peak_process_rss_mib": 509.859375,
+      "median_train_time_s": 59.620445504000486,
+      "choice_accuracy": [
+        0.25,
+        0.2075,
+        0.25
+      ],
+      "unrestricted_action_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "structured_valid_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_completion_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_observed_checkpoints_at_shared_training_seconds": [
+        {
+          "step": 0,
+          "tokens": 0,
+          "train_time_s": 0.0,
+          "code_val_nll": 5.687034209569295,
+          "agent_val_nll": 5.725543181101481
+        },
+        {
+          "step": 25,
+          "tokens": 25600,
+          "train_time_s": 10.867353979999734,
+          "code_val_nll": 3.0064637263615928,
+          "agent_val_nll": 3.0353737473487854
+        },
+        {
+          "step": 0,
+          "tokens": 0,
+          "train_time_s": 0.0,
+          "code_val_nll": 5.657592415809631,
+          "agent_val_nll": 5.683222611745198
+        }
+      ]
+    },
+    "transformer": {
+      "seeds": [
+        101,
+        102,
+        103
+      ],
+      "params": 249681,
+      "tokens": 102400,
+      "code_nll": [
+        2.7278229196866355,
+        2.7067750096321106,
+        2.7182642817497253
+      ],
+      "agent_nll": [
+        2.2872742811838784,
+        2.2941178480784097,
+        2.29168047507604
+      ],
+      "median_code_nll": 2.7182642817497253,
+      "median_agent_nll": 2.29168047507604,
+      "median_tokens_s": 9053.873891811074,
+      "median_peak_process_rss_mib": 388.39453125,
+      "median_train_time_s": 13.360618322000846,
+      "choice_accuracy": [
+        0.25,
+        0.235,
+        0.25
+      ],
+      "unrestricted_action_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "structured_valid_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_completion_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_observed_checkpoints_at_shared_training_seconds": [
+        {
+          "step": 100,
+          "tokens": 102400,
+          "train_time_s": 12.552515230999916,
+          "code_val_nll": 2.7278229196866355,
+          "agent_val_nll": 2.2872742811838784
+        },
+        {
+          "step": 75,
+          "tokens": 76800,
+          "train_time_s": 10.51069110400067,
+          "code_val_nll": 2.725734233856201,
+          "agent_val_nll": 2.3625292976697287
+        },
+        {
+          "step": 75,
+          "tokens": 76800,
+          "train_time_s": 9.577571784000611,
+          "code_val_nll": 2.7435355981191,
+          "agent_val_nll": 2.3841878175735474
+        }
+      ]
+    }
+  },
+  "note": "At equal time, reports last completed checkpoint at/below shared shortest run duration (not continuous interpolation); different exact times shown. Not measured GPU speed or FLOP counts. Medians across seed runs; per-seed raw values retained."
+}
