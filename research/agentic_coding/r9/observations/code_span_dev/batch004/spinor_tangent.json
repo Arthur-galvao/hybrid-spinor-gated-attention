@@ -1,0 +1,138 @@
+{
+  "kind": "code_span",
+  "split": "dev",
+  "name": "spinor_tangent",
+  "semantic_sources": {
+    "run_code_span_candidate.py": "f1a70c04147491d23081726872999a81f67dcd0c86295e5b4e1c0c172e0fb639",
+    "run_code_span_dev.py": "998943ec1f544fa78a14cc547eb45180d1850fef45186f20051a135ed596e3b2",
+    "semantic_score.py": "9b03b4fc8cb7aa7d383ca217cdc2112d591eeba79d8509d0d60b4ca4d5ed4415",
+    "test_semantic_score.py": "b43fe3c646e65e3d711de0a1bed1dbe9f0345c2a182d5a66b25dc23ee4ad5ecd",
+    "code_span_tasks.py": "170f3be5572d04ff783e828e2612ea9b0d3cf7024a3f19302c2debf5a2841131",
+    "test_code_span_tasks.py": "77cd99e77244888d44eb260324a45ae2a7b8fe0e37ac49376edd70457d25ad99",
+    "code_span_aggregate.json": "534ae1313a9b7c04f96a3d45c8827bbb28488bd4a7e599baf851964e767b8508"
+  },
+  "dev_rows_sha256": "3c4086c8884c4ab0f69b833bb94b32499f6e83871e969259b8b4bad1be94160c",
+  "checkpoint_sha256": "9a5ad39a5e7cf3c92fd8adceda1ac68fc59845ef848801e1a172a1f84d103221",
+  "report_sha256": "ec8a8e526450d6961ddf347074bc7e5832ac0b05281c42d579346232939b4898",
+  "training_review_sha256": "284db1cf2c0645df95ce9b35107f2fa92e2c528b809460c4bb4472f3a3f149ed",
+  "semantic_review_sha256": "f9a4f44d63ab8667cdd5a3ceca57f5d5fb2abb92253e45f43e46405741e2df48",
+  "positions_context": 128,
+  "decode_limit": 40,
+  "free_per_tier": 8,
+  "attribution_hashes": {
+    "attribution_train.jsonl": "9c54e5b7ba3a2010f93fe63fb68aa7884ce857b0b4eeddd50ba2ee1603d81540",
+    "attribution_val.jsonl": "052943044026c5c412974f3f121ae9eac209c74cc807b42a427f54b53d5afcb0"
+  },
+  "result": {
+    "n": 36,
+    "forced_selection": {
+      "go": {
+        "n": 12,
+        "exact": 3,
+        "exact_rate": 0.25,
+        "valid": 12,
+        "valid_rate": 1.0,
+        "mean_partial_hidden_case_fraction": 0.3506613131272841,
+        "saturation": "non_saturated",
+        "wilson95_exact_rate": [
+          0.08894166839405471,
+          0.5323053349335657
+        ]
+      },
+      "java": {
+        "n": 12,
+        "exact": 5,
+        "exact_rate": 0.4166666666666667,
+        "valid": 12,
+        "valid_rate": 1.0,
+        "mean_partial_hidden_case_fraction": 0.6806169539899419,
+        "saturation": "non_saturated",
+        "wilson95_exact_rate": [
+          0.19326031365875665,
+          0.6804886874504503
+        ]
+      },
+      "py": {
+        "n": 12,
+        "exact": 2,
+        "exact_rate": 0.16666666666666666,
+        "valid": 12,
+        "valid_rate": 1.0,
+        "mean_partial_hidden_case_fraction": 0.47683453645074225,
+        "saturation": "non_saturated",
+        "wilson95_exact_rate": [
+          0.04696514218385378,
+          0.4480308622529734
+        ]
+      }
+    },
+    "free_generation": {
+      "go": {
+        "n": 8,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "valid": 1,
+        "valid_rate": 0.125,
+        "mean_partial_hidden_case_fraction": 0.0,
+        "saturation": "floor_all_zero",
+        "wilson95_exact_rate": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "java": {
+        "n": 8,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_partial_hidden_case_fraction": 0.0,
+        "saturation": "floor_all_zero",
+        "wilson95_exact_rate": [
+          0.0,
+          0.32440756488388023
+        ]
+      },
+      "py": {
+        "n": 8,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_partial_hidden_case_fraction": 0.0,
+        "saturation": "floor_all_zero",
+        "wilson95_exact_rate": [
+          0.0,
+          0.32440756488388023
+        ]
+      }
+    },
+    "uniform_chance_exact": 0.2,
+    "true_candidate_conditional_mean_nll_by_tier": {
+      "go": 2.5584977138356524,
+      "java": 1.720551285876891,
+      "py": 1.6010692451168207
+    },
+    "free_subset_policy": "first 8 per tier in fixed randomized generator order",
+    "note": "Genuine repo-disjoint heldout code continuation ranking; not semantic execution. Partial is common-prefix byte fraction. No raw generated predictions logged.",
+    "forced_selection_total": {
+      "n": 36,
+      "exact": 10,
+      "exact_rate": 0.2777777777777778,
+      "wilson95_exact_rate": [
+        0.1584833794013461,
+        0.43992489997397105
+      ]
+    },
+    "free_generation_total": {
+      "n": 24,
+      "exact": 0,
+      "exact_rate": 0.0,
+      "wilson95_exact_rate": [
+        1.3877787807814457e-17,
+        0.13797620467498017
+      ]
+    }
+  },
+  "note": "Dev-only genuine repository-disjoint continuation selection from exact public val, five-option ranking separate from bounded free exact text. No semantics/execution/official SWE/final."
+}
