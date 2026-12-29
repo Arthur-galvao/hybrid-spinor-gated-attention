@@ -1,0 +1,5 @@
+name,label,params,bpc,next_byte_correct,validation_ascii_labels,word_exact,word_n,word_first_byte,word_majority_exact,training_labels,unique_windows,cpu_seconds_train_eval_descriptive,peak_rss_mib
+transformer,Transformer,249681,1.967449840933487,8997,15360,12,128,31,6,614400,9565,148.9932745090009,343.38671875
+spinor,Hybrid Spinor/TALA,249692,1.9542525573058582,9008,15360,15,128,29,6,614400,9565,221.74622464300046,357.8828125
+lfm3_mini_trihybrid,Mini LFM tri-híbrido,249856,1.8944561845996095,9256,15360,15,128,30,6,614400,9565,89.84262365999894,340.33984375
+lfm3_mini_spinor,Mini LFM + Spinor,249936,1.8895080201568406,9247,15360,13,128,26,6,614400,9565,102.03952994599967,343.95703125

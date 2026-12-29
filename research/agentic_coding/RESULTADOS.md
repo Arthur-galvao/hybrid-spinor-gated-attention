@@ -249,3 +249,16 @@ NNT tri-híbrida 3:1 corrigida, uma NNT2×4 vs duas2×2, exatamente250.056 parâ
 ### R13 — TinyStories, linguagem simples de corpus público (em treino)
 
 Dataset [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) versão fixada f54c09fd23315a6f9c86f9dc80f725de7d8f9c64, licença CDLA-Sharing-1.0. Seleção determinística com leitura parcial limitada (6,73 MB), 2.211 histórias ASCII train/240 DEV, 1.991.367 e216.152 bytes, sem duplicatas normalizadas completas nas amostras, janelas fixas dentro de uma história; fonte/arrays e protocolo aprovados. Quatro âncoras ~250k treinam do zero com mesma amostragem614.400 alvos next-byte,1200×B8×T64; BPC e diagnóstico de continuação lexical separado (não compreensão/geração semântica). A avaliação final de coding permanece pausada.
+
+### R13 — TinyStories terminal, quatro controles
+
+1200 passos de treino do zero em cada modelo ~250k, exatos614.400 rótulos ASCII, mesmas janelas/validação de240 histórias, 15.360 bytes avaliados e128 continuações lexicais pré-fixadas. Uma seed912.
+
+| Modelo | BPC validação ↓ | Bytes corretos/15.360 | Palavras exatas/128 |
+|---|---:|---:|---:|
+| Loop Transformer |1,9674498|8.997|12|
+| Hybrid Spinor original |1,9542526|9.008|15|
+| LFM mini tri-híbrido |1,8944562|9.256|15|
+| LFM mini + Spinor |1,8895080|9.247|13|
+
+Original Hybrid reduz BPC em0,67% frente a Transformer; mini family ~3,7–4%, inserção Spinor reduz0,26% frente ao mini controle mas −9 bytes e−2 palavras. Um pequeno ganho de loss, não superioridade robusta ou compreensão/coding. Maioria treino byte19,32%, palavra6/128. Tempos CPU compartilhada descritivos, sem alegação de aceleração. [Relatórios e gráficos auditados](r9/observations/tinystories/anchors001/). Cinco variantes corrigidas com razões/consenso entram no MESMO protocolo; sem treino final ou escala.

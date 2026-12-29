@@ -1,0 +1,334 @@
+{
+  "config": {
+    "name": "lfm3_mini_spinor",
+    "scope": "R11 TinyStories ASCII byte basic language sanity only",
+    "source_pins": {
+      "trainer": "8000d3d5fd87413ab5ec6603e7f40a56f5f74a8607c23bac52e5218f55885320",
+      "trainer_test": "a30e3d36523d43052eca86122e7c18fb318964ff25623e88f9eff483e44fcb41",
+      "dataset_source": "9f758b7c52d66cf6a750d36b1f202b7ee2bbba1d03391a4da05649ccf63f3d68",
+      "dataset_converter": "2634a1a9e49a934ecb3a695804408e6b9f3748cdeebb11b0cc246a4a9d4c11ad",
+      "dataset_test": "91566df257b315a9982f96baecac81107731c0ea4cf65b10d70db9fd6a1e71fa",
+      "common_language_trainer": "d73ef274c7e08d47cef789a0629545c81c6e3938a646fe9789553b0a0e0752ad",
+      "common": {
+        "r7/train_context_action.py": "d199ab7777e9a7891a75fd99a4de71694605ec0a023f77e54f859f6fdcea11cf",
+        "r7/test_train_context_action.py": "a8d7da806729b2e7db10db8de89cded7baec687ea4c409878584c611db418409",
+        "r7/sampler_dry.json": "8e8fd9a9219da6edc82ebbccba0b268e35f9263a64889fb79752163083bb1b00",
+        "r2/train_r2.py": "2a7e1f45cf711035858f3b8026f327af6eb5f1279cc57b38d73b70c55c3a92b6",
+        "r1/train.py": "d2253585cac403e7d424be00d81ae1d4f54da46624a17eb94cafae5e7b97c2f3",
+        "r1/r2_records.py": "b91f43f6f3089dad69371f210c1f0b144626f5f74fef4b5f2417ad8cb1e206f8",
+        "r1/prepare_agent.py": "9426eba0372cddef2bcff21cd5887debf662878ddc1fa62a02be78407be844c5",
+        "r2/arch/models.py": "84c2d32e0614b5a3fe64223e8fbe9718d78103d673692d7b8332bc306c494891",
+        "r2/arch/models_r2.py": "1dc2f0cb336f4176c0b245d01c9615c8124776e04a4313d734db3b67d2d5db0d",
+        "r2/arch/upstream/hybrid_attention_benchmark.py": "1806fc6b5e37dfd32d75ccf1a8031aafe68a70d0acc712e485f4496262fdf23c",
+        "r2/arch/upstream/nns.py": "0c6bf41c521c9d5c0bcf284c7f5ac017c2ee50251381e455aa2beec4aafc6567",
+        "r2/arch/upstream/nns_v3.py": "9a5c07f436c6c8675a6c223e76f2aa0bfbf037d4f852c3c437f2609ad4fe6ee1",
+        "r8/train_packed_action.py": "3b6ba4ec708e9608a88ac664257d4fb32c0a37d30a39dedf35086c864985a0b3",
+        "r8/test_train_packed_action.py": "527ca352295230c74aa543371d6c4b79da728dc94b50db717559d772fdc6931d",
+        "r8/pack_visible_context.py": "068b34c882fc185714e6a0e7e7e282a25d01e73e2da68a90e2b5ea81060a7960",
+        "r8/test_pack_visible_context.py": "683eb4ef15caaf13d7d2cc9b82249dce170cdea307eabf5fac88a6e9308b7843",
+        "r8/packing_aggregate.json": "31925cd1b11244649cfd30b16e899a5052c84aa9c7c826058b4382649bd33cd4",
+        "r8/packed_sampler_dry.json": "2ddbf55eea8fa53f8d49b27c35afe0de39c75e263200bd220335c86c84f3f53b",
+        "r7/prior/T256-s701.json": "f56f7eb189863db5e795125ae07e091bdda79245d30bf3c1abde2a48b46391ff",
+        "r7/prior/T512-s701.json": "b3e09f57abd4d0d6a47f44f8963b3b45e869aeb181966ebec51bfdc7c981f21f",
+        "r7/prior/matched_summary.json": "23dfc85cf14bb9c33f469354115491d51ae74e801a6d55704f2c60a7cc90ea72",
+        "r9/screen_architecture.py": "7f90c483e1539d0c5c4c6690dc2d2754884219190071124d68849a50a569ed8b",
+        "r9/test_screen_architecture.py": "bfd662dfa33571e32c3cbd035beaa8e227c530a30e4a151f024f3041bd2c45a7",
+        "r3/workflow_eval.py": "0d20f697d39405b5d013ecb11fafad9bc3e8425d0cd6dfd6222014f2e10bc221",
+        "r3/train_workflow.py": "2f3e7b94ac0a1a2848742eccc5028fb16eb5e743c6650f22253e49a7d9d6c968"
+      },
+      "candidate": {
+        "module_sha256": "632a461bd461409cb910bc55db9d452dcf6d8f2580b6c4cd99b2f24b81a1aef5",
+        "test_sha256": "4178c003960280481fe4c1ffb11c8813935404d07aec49955ded204fabf706eb",
+        "dependency_hashes": {
+          "lfm3_reference.py": "b7a088897865325575c1d5f4077620cd7dec9d3b00add7736a504cf34ec5f23c",
+          "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+        }
+      }
+    },
+    "data_hashes": {
+      "stats.json": "9949d6737c50c4028e8c221367779f80403833cbf7e03da854fb9aa7c235b586",
+      "train.npy": "70a79a8cb33f9bd83a60ff3f2ffa1cf5261e6e5d35d1e47833dcdaefb6fa208a",
+      "train_offsets.npy": "6244cd27cccb777c917e5d8570578beecb91a1b3fa6273ed79fb98112ff300fa",
+      "dev.npy": "8271f0b2023d3cb19775bb74f1f0526675aa3a4eb9046c6d77920b1777bd3adf",
+      "dev_offsets.npy": "45f40a000146fce94c68cecedc6aace9e63ad3c0b30446b63f308f572a41da42",
+      "dev_windows.npy": "6cc3ad5a8b06116abb42d4686363a8def5a30ee787451d34a487ee49defafde6"
+    },
+    "train_stories": 2211,
+    "dev_stories": 240,
+    "train_ascii_bytes": 1991367,
+    "dev_ascii_bytes": 216152,
+    "validation_digest": "da8e82493fbe911b5414117d9593c603d00c0973cfe1a217587406ccf5d98ebd",
+    "validation_windows": 240,
+    "validation_policy": "fixed one window per sampled official validation story seed925401",
+    "word_tasks": 128,
+    "seed": 912,
+    "steps": 1200,
+    "batch": 8,
+    "context": 64,
+    "params": 249936,
+    "initialization_digest": "af53fac0adf82d00466fb1b22e7b98fef89e25bc36230c7195850c1fc3e9f831",
+    "model_config": {
+      "variant": "lfm3_mini_spinor",
+      "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+      "lfm3_official_revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+      "lfm_primitive_source_sha256": "b7a088897865325575c1d5f4077620cd7dec9d3b00add7736a504cf34ec5f23c",
+      "vocab_size": 260,
+      "target_params": 250000,
+      "parameters": 249936,
+      "param_delta_pct": -0.025600000000003398,
+      "d_model": 64,
+      "hidden_dim": 220,
+      "head_dim": 16,
+      "num_attention_heads": 4,
+      "num_key_value_heads": 1,
+      "max_seq_len": 64,
+      "tied_embeddings": true,
+      "layer_types": [
+        "conv",
+        "sliding_attention",
+        "conv",
+        "full_attention"
+      ],
+      "layer_parameter_counts": [
+        59328,
+        53024,
+        59328,
+        53024
+      ],
+      "conv_kernel": 7,
+      "sliding_window": 16,
+      "official_sliding_window": 256,
+      "lfm_weight_init": "normal(.02), independent module-name streams; common same-shape weights equal",
+      "spinor_after_layer": 1,
+      "spinor_parameters": 8528,
+      "spinor_kind": "native_s2_short_ema",
+      "n_spinors": 13,
+      "paired_baseline_hidden_dim": 231,
+      "paired_spinor_hidden_dim": 220,
+      "note": "one independently weighted official-pattern tri-hybrid cycle, not full LFM3. Local window 16; global zero-tail RoPE. FFN width trades capacity for inserted Spinor; equal params not equal compute. Tied embeddings by default, unlike original R9 byte baselines."
+    },
+    "objective": "all raw ASCII next-byte CE, full V260 denominator, no EOS/PAD/BOS labels",
+    "sampler": {
+      "100": {
+        "digest": "e8d1c865950bd129bf5457a9dc9dbdf28cad43b5423000d00ffbf1d7b5c9c226",
+        "updates": 100,
+        "ascii_labels": 51200,
+        "unique_windows": 800
+      },
+      "200": {
+        "digest": "41f8f327c2ac984263d07992956df751bff53290c93c5be760adcd7e6eb840b4",
+        "updates": 200,
+        "ascii_labels": 102400,
+        "unique_windows": 1599
+      },
+      "300": {
+        "digest": "0b2c4eb947998302ffd33cca1a6ef2b5415dd4b8e4825a8628b338d9a31aacc0",
+        "updates": 300,
+        "ascii_labels": 153600,
+        "unique_windows": 2397
+      },
+      "600": {
+        "digest": "798f48d0433355599d9913bc6e0e0c8a9a7b8ed7f22d1a989b4173c63f9cf10e",
+        "updates": 600,
+        "ascii_labels": 307200,
+        "unique_windows": 4792
+      },
+      "900": {
+        "digest": "2a7b77eb24ea4206c37d82614e43b5e510b9ea2f484a7d6977ca25f94ce75a93",
+        "updates": 900,
+        "ascii_labels": 460800,
+        "unique_windows": 7182
+      },
+      "1200": {
+        "digest": "2872148618d026b11776ab9928adebbf79328beadad7837acc7ad9da8deee823",
+        "updates": 1200,
+        "ascii_labels": 614400,
+        "unique_windows": 9565
+      }
+    },
+    "lr": 0.003,
+    "torch": "2.7.1+cpu",
+    "review_sha256": "7e87087f9b0e3f7908197b84e011f95e3ffbe099225a239ab33fc5bade68c5e1"
+  },
+  "trace": [
+    {
+      "step": 0,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 40,
+        "next_byte_accuracy": 0.0026041666666666665,
+        "majority_byte_accuracy": 0.19322916666666667,
+        "nll_nats": 5.6139075756073,
+        "bpc": 8.099156619337634,
+        "word_n": 128,
+        "word_exact": 0,
+        "word_first_byte_correct": 0,
+        "word_terminated": 72,
+        "word_majority_exact": 6,
+        "word_exact_accuracy": 0.0,
+        "word_majority_accuracy": 0.046875,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from official-DEV sampled stories, not IID; exact lexical continuation may have multiple valid alternatives"
+      }
+    },
+    {
+      "step": 100,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 6248,
+        "next_byte_accuracy": 0.40677083333333336,
+        "majority_byte_accuracy": 0.19322916666666667,
+        "nll_nats": 2.0538510640462238,
+        "bpc": 2.963080744824008,
+        "word_n": 128,
+        "word_exact": 6,
+        "word_first_byte_correct": 23,
+        "word_terminated": 128,
+        "word_majority_exact": 6,
+        "word_exact_accuracy": 0.046875,
+        "word_majority_accuracy": 0.046875,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from official-DEV sampled stories, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "e8d1c865950bd129bf5457a9dc9dbdf28cad43b5423000d00ffbf1d7b5c9c226",
+        "updates": 100,
+        "ascii_labels": 51200,
+        "unique_windows": 800
+      }
+    },
+    {
+      "step": 200,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 7088,
+        "next_byte_accuracy": 0.46145833333333336,
+        "majority_byte_accuracy": 0.19322916666666667,
+        "nll_nats": 1.823947008450826,
+        "bpc": 2.631399303936267,
+        "word_n": 128,
+        "word_exact": 7,
+        "word_first_byte_correct": 24,
+        "word_terminated": 128,
+        "word_majority_exact": 6,
+        "word_exact_accuracy": 0.0546875,
+        "word_majority_accuracy": 0.046875,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from official-DEV sampled stories, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "41f8f327c2ac984263d07992956df751bff53290c93c5be760adcd7e6eb840b4",
+        "updates": 200,
+        "ascii_labels": 102400,
+        "unique_windows": 1599
+      }
+    },
+    {
+      "step": 300,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 7491,
+        "next_byte_accuracy": 0.4876953125,
+        "majority_byte_accuracy": 0.19322916666666667,
+        "nll_nats": 1.69305766026179,
+        "bpc": 2.4425658903987557,
+        "word_n": 128,
+        "word_exact": 7,
+        "word_first_byte_correct": 19,
+        "word_terminated": 128,
+        "word_majority_exact": 6,
+        "word_exact_accuracy": 0.0546875,
+        "word_majority_accuracy": 0.046875,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from official-DEV sampled stories, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "0b2c4eb947998302ffd33cca1a6ef2b5415dd4b8e4825a8628b338d9a31aacc0",
+        "updates": 300,
+        "ascii_labels": 153600,
+        "unique_windows": 2397
+      }
+    },
+    {
+      "step": 600,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 8446,
+        "next_byte_accuracy": 0.5498697916666667,
+        "majority_byte_accuracy": 0.19322916666666667,
+        "nll_nats": 1.4911474625269572,
+        "bpc": 2.1512710494218026,
+        "word_n": 128,
+        "word_exact": 11,
+        "word_first_byte_correct": 31,
+        "word_terminated": 128,
+        "word_majority_exact": 6,
+        "word_exact_accuracy": 0.0859375,
+        "word_majority_accuracy": 0.046875,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from official-DEV sampled stories, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "798f48d0433355599d9913bc6e0e0c8a9a7b8ed7f22d1a989b4173c63f9cf10e",
+        "updates": 600,
+        "ascii_labels": 307200,
+        "unique_windows": 4792
+      }
+    },
+    {
+      "step": 900,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 8955,
+        "next_byte_accuracy": 0.5830078125,
+        "majority_byte_accuracy": 0.19322916666666667,
+        "nll_nats": 1.3751742402712503,
+        "bpc": 1.9839570567975808,
+        "word_n": 128,
+        "word_exact": 17,
+        "word_first_byte_correct": 28,
+        "word_terminated": 128,
+        "word_majority_exact": 6,
+        "word_exact_accuracy": 0.1328125,
+        "word_majority_accuracy": 0.046875,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from official-DEV sampled stories, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "2a7b77eb24ea4206c37d82614e43b5e510b9ea2f484a7d6977ca25f94ce75a93",
+        "updates": 900,
+        "ascii_labels": 460800,
+        "unique_windows": 7182
+      }
+    },
+    {
+      "step": 1200,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 9247,
+        "next_byte_accuracy": 0.6020182291666667,
+        "majority_byte_accuracy": 0.19322916666666667,
+        "nll_nats": 1.3097071568171184,
+        "bpc": 1.8895080201568406,
+        "word_n": 128,
+        "word_exact": 13,
+        "word_first_byte_correct": 26,
+        "word_terminated": 128,
+        "word_majority_exact": 6,
+        "word_exact_accuracy": 0.1015625,
+        "word_majority_accuracy": 0.046875,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from official-DEV sampled stories, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "2872148618d026b11776ab9928adebbf79328beadad7837acc7ad9da8deee823",
+        "updates": 1200,
+        "ascii_labels": 614400,
+        "unique_windows": 9565
+      }
+    }
+  ],
+  "actual_train_budget": {
+    "digest": "2872148618d026b11776ab9928adebbf79328beadad7837acc7ad9da8deee823",
+    "updates": 1200,
+    "ascii_labels": 614400,
+    "unique_windows": 9565
+  },
+  "source_data_rechecked": true,
+  "train_seconds": 102.03952994599967,
+  "peak_process_rss_mib": 343.95703125,
+  "note": "ASCII-filtered TinyStories generated English stories, public corpus subset, no pretraining. BPC raw byte CE with full V260 denominator, no PAD/EOS/BOS. Word exact fixed heldout continuations, not reasoning or general writing. No raw outputs or final. Shared CPU time descriptive."
+}
