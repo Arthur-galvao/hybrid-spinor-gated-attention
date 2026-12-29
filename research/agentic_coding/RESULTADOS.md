@@ -161,3 +161,18 @@ GDN2 aditivo × Spinor: real macro40,81%, raw31,66%, minoritárias152/380, CE1,3
 Arthur solicitou variações da unidade híbrida Spinor:LFM3 3:1, 6:1 e 9:1 com ~250k e depois uso como célula de uma NNT. Referência LFM3 convolucional oficial (13/24 camadas do modelo original), implementada de forma independente; não é reprodução completa ou uso dos pesos oficiais. As três razões têm 250.040 parâmetros e init idêntico; o mesmo estágio Spinor é repetido 3/6/9 vezes antes de uma etapa LFM. Controle LFM conv-only250.016. A profundidade/custo varia mesmo com parâmetros iguais. Dez testes de arquitetura independentes aprovados; os oito braços do protocolo comum estão em execução, sem resultados publicados ainda. [Fonte e protocolo](r9/arch/LFM_SPINOR_RATIO_PROTOCOL.md).
 
 A topologia NNT foi confirmada pelo usuário após apresentar uma imagem: cada quadrado é uma célula H inteira; duas NNTs de 2×2 interconectadas versus uma NNT monolítica 2×4, oito células independentes e duas passagens, com estado próprio, entrada reinjetada, propagação vertical e mensagens no mesmo token, readout médio superior. Seis variantes planejadas (três razões×duas topologias) após a bateria pura e gates individuais. Sem avaliação final até encerrar os novos testes.
+
+### R10 — Oito treinos puros concluídos e auditados
+
+| Modelo | Macro ação real | NLL código | Ação workflow | CE conclusão | Exato/24 |
+|---|---:|---:|---:|---:|---:|
+| LFM conv-only |23,24%|2,01238|38,625%|.64387|0|
+| Spinor:LFM 3:1 |22,97%|2,00740|43,125%|.64095|0|
+| Spinor:LFM 6:1 |22,97%|2,00363|43,625%|.64307|0|
+| Spinor:LFM 9:1 |22,97%|2,01221|41,00%|.64036|0|
+
+Três razões mesmas matrizes de confusão reais (não evidência de identidade de previsão por registro), raw24,13%, minoritárias127/380; controle raw12,90%, minoritárias34/380. Todos os oito braços terminais, mesmos exemplos por tarefa, init idêntico entre razões e verificação independente. Repetir estágios Spinor não demonstrou ganho convincente de capacidade; NLL de código melhor que Transformer não implica conclusão de comandos. [Relatórios auditados](r9/observations/screen/lfm_ratio/).
+
+### R10 — Passgrid NNT corrigido (fonte apenas, treino em andamento)
+
+Seis arquiteturas, exatamente249.992 parâmetros cada, oito células H independentes, duas passagens: duas malhas 2×2 interconectadas por mensagens de readout versus uma malha 2×4, três proporções iguais. Mesmos índices de parâmetros/init, sem atenção externa, entrada reinjetada a cada passagem e estado por token, acoplamento causal no mesmo token, primeira passagem idêntica e divergência na segunda. 48/96/144 execuções Spinor e16 LFM; igual capacidade não significa igual custo. Cinco testes independentes e 12 sondagens de lote B8 T128/T194 finitos, máximo observado ~1,05 GiB de RSS por processo em referência CPU, não medição de throughput. [Fonte, protocolo e testes](r9/arch/LFM_NNT_PASSGRID_PROTOCOL.md). As quatro primeiras execuções pareadas 3:1 começaram; demais razões aguardam filas. Nenhuma avaliação selada.

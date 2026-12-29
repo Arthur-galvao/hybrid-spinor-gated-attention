@@ -1,0 +1,209 @@
+{
+  "rows": [
+    {
+      "name": "nnt_passgrid_single_3to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 128,
+      "warmup_seconds": 1.5903699259997666,
+      "measured_forward_backward_seconds": 1.0166802059993643,
+      "process_peak_rss_mib": 553.4765625,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_single_3to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 194,
+      "warmup_seconds": 1.8444441940000615,
+      "measured_forward_backward_seconds": 1.4424662510000417,
+      "process_peak_rss_mib": 673.6171875,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_single_6to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 128,
+      "warmup_seconds": 1.8699483450000116,
+      "measured_forward_backward_seconds": 2.508763632999944,
+      "process_peak_rss_mib": 669.70703125,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_single_6to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 194,
+      "warmup_seconds": 4.236171425000066,
+      "measured_forward_backward_seconds": 3.224169353000434,
+      "process_peak_rss_mib": 849.640625,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_single_9to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 128,
+      "warmup_seconds": 3.0692227059998913,
+      "measured_forward_backward_seconds": 1.94577254899923,
+      "process_peak_rss_mib": 801.109375,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_single_9to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 194,
+      "warmup_seconds": 7.197033021000607,
+      "measured_forward_backward_seconds": 6.577021872999467,
+      "process_peak_rss_mib": 1035.28125,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_multi_3to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 128,
+      "warmup_seconds": 2.9560740859997168,
+      "measured_forward_backward_seconds": 3.2180200109996804,
+      "process_peak_rss_mib": 553.203125,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_multi_3to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 194,
+      "warmup_seconds": 2.0344858960006604,
+      "measured_forward_backward_seconds": 2.2946073849998356,
+      "process_peak_rss_mib": 676.45703125,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_multi_6to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 128,
+      "warmup_seconds": 2.5593496970004708,
+      "measured_forward_backward_seconds": 1.8747655490005855,
+      "process_peak_rss_mib": 671.27734375,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_multi_6to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 194,
+      "warmup_seconds": 7.46996960100023,
+      "measured_forward_backward_seconds": 2.637522870999419,
+      "process_peak_rss_mib": 849.3125,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_multi_9to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 128,
+      "warmup_seconds": 3.5137513150002633,
+      "measured_forward_backward_seconds": 3.6404988160002176,
+      "process_peak_rss_mib": 793.2890625,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "nnt_passgrid_multi_9to1",
+      "params": 249992,
+      "d_model": 40,
+      "lfm_hidden_dim": 154,
+      "batch": 8,
+      "context": 194,
+      "warmup_seconds": 5.874515930000598,
+      "measured_forward_backward_seconds": 4.4316635169998335,
+      "process_peak_rss_mib": 1045.8828125,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu"
+    }
+  ],
+  "note": "Fresh processes; one warm-up and one measured random tensor fwd+bwd at fixed shapes, no optimizer step/corpus/train/eval, RSS descriptive and actual training memory/time may differ."
+}
