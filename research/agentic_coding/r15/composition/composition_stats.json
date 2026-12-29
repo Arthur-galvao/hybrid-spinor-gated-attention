@@ -1,0 +1,281 @@
+{
+  "vocab_size": 260,
+  "state_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "op_names": [
+    "alpha",
+    "beta",
+    "gamma",
+    "delta",
+    "epsilon"
+  ],
+  "op_permutations": {
+    "alpha": [
+      6,
+      7,
+      4,
+      0,
+      3,
+      2,
+      5,
+      1
+    ],
+    "beta": [
+      5,
+      7,
+      3,
+      6,
+      0,
+      4,
+      1,
+      2
+    ],
+    "gamma": [
+      3,
+      0,
+      5,
+      6,
+      1,
+      7,
+      2,
+      4
+    ],
+    "delta": [
+      3,
+      6,
+      7,
+      2,
+      1,
+      4,
+      5,
+      0
+    ],
+    "epsilon": [
+      7,
+      6,
+      1,
+      4,
+      5,
+      3,
+      2,
+      0
+    ]
+  },
+  "seed_op": 150021,
+  "seed_split": 150022,
+  "seed_row_order": 150023,
+  "context": 32,
+  "train_records": 984,
+  "dev_records": 488,
+  "train_groups_by_depth": {
+    "1": 5,
+    "2": 17,
+    "3": 101
+  },
+  "train_target_counts_by_depth": {
+    "1": {
+      "7": 5,
+      "2": 5,
+      "0": 5,
+      "4": 5,
+      "3": 5,
+      "6": 5,
+      "5": 5,
+      "1": 5
+    },
+    "2": {
+      "2": 17,
+      "0": 17,
+      "7": 17,
+      "1": 17,
+      "4": 17,
+      "6": 17,
+      "3": 17,
+      "5": 17
+    },
+    "3": {
+      "5": 101,
+      "1": 101,
+      "4": 101,
+      "6": 101,
+      "0": 101,
+      "2": 101,
+      "3": 101,
+      "7": 101
+    }
+  },
+  "train_composite_unique": 123,
+  "train_chain_groups_removed_to_avoid_function_overlap": 0,
+  "dev_by_tier": {
+    "depth_1_easy": {
+      "n": 40,
+      "chain_groups": 5,
+      "unique_composite_functions": 5,
+      "exact_train_chain_overlap": 5,
+      "train_composite_function_overlap": 5,
+      "uniform_chance": 0.125,
+      "target_counts": {
+        "5": 5,
+        "1": 5,
+        "0": 5,
+        "7": 5,
+        "4": 5,
+        "3": 5,
+        "2": 5,
+        "6": 5
+      },
+      "bag_keys_seen": 40,
+      "baseline_correct": {
+        "uniform_majority": 5,
+        "copy_start": 0,
+        "first_op_only": 40,
+        "last_op_only": 40,
+        "bag_lookup_with_majority_fallback": 40,
+        "canonical_sorted_ops": 40,
+        "ordered_edit_nearest": 40,
+        "iterative_onehop_oracle": 40
+      }
+    },
+    "depth_2_heldout": {
+      "n": 64,
+      "chain_groups": 8,
+      "unique_composite_functions": 8,
+      "exact_train_chain_overlap": 0,
+      "train_composite_function_overlap": 0,
+      "uniform_chance": 0.125,
+      "target_counts": {
+        "1": 8,
+        "5": 8,
+        "2": 8,
+        "4": 8,
+        "6": 8,
+        "7": 8,
+        "3": 8,
+        "0": 8
+      },
+      "bag_keys_seen": 0,
+      "baseline_correct": {
+        "uniform_majority": 8,
+        "copy_start": 12,
+        "first_op_only": 0,
+        "last_op_only": 0,
+        "bag_lookup_with_majority_fallback": 8,
+        "canonical_sorted_ops": 37,
+        "ordered_edit_nearest": 0,
+        "iterative_onehop_oracle": 64
+      }
+    },
+    "depth_3_heldout": {
+      "n": 192,
+      "chain_groups": 24,
+      "unique_composite_functions": 24,
+      "exact_train_chain_overlap": 0,
+      "train_composite_function_overlap": 0,
+      "uniform_chance": 0.125,
+      "target_counts": {
+        "0": 24,
+        "4": 24,
+        "5": 24,
+        "7": 24,
+        "6": 24,
+        "1": 24,
+        "3": 24,
+        "2": 24
+      },
+      "bag_keys_seen": 192,
+      "baseline_correct": {
+        "uniform_majority": 24,
+        "copy_start": 18,
+        "first_op_only": 24,
+        "last_op_only": 29,
+        "bag_lookup_with_majority_fallback": 30,
+        "canonical_sorted_ops": 50,
+        "ordered_edit_nearest": 8,
+        "iterative_onehop_oracle": 192
+      }
+    },
+    "depth_4_unseen": {
+      "n": 192,
+      "chain_groups": 24,
+      "unique_composite_functions": 24,
+      "exact_train_chain_overlap": 0,
+      "train_composite_function_overlap": 0,
+      "uniform_chance": 0.125,
+      "target_counts": {
+        "0": 24,
+        "3": 24,
+        "4": 24,
+        "1": 24,
+        "5": 24,
+        "6": 24,
+        "2": 24,
+        "7": 24
+      },
+      "bag_keys_seen": 0,
+      "baseline_correct": {
+        "uniform_majority": 24,
+        "copy_start": 30,
+        "first_op_only": 17,
+        "last_op_only": 21,
+        "bag_lookup_with_majority_fallback": 24,
+        "canonical_sorted_ops": 49,
+        "ordered_edit_nearest": 0,
+        "iterative_onehop_oracle": 192
+      }
+    }
+  },
+  "order_pairs": {
+    "depth_2_heldout": {
+      "different_target_order_pairs": 27,
+      "uniform_majority_both_correct": 0,
+      "copy_start_both_correct": 0,
+      "first_op_only_both_correct": 0,
+      "last_op_only_both_correct": 0,
+      "bag_lookup_with_majority_fallback_both_correct": 0,
+      "canonical_sorted_ops_both_correct": 0,
+      "ordered_edit_nearest_both_correct": 0,
+      "iterative_onehop_oracle_both_correct": 27
+    },
+    "depth_3_heldout": {
+      "different_target_order_pairs": 83,
+      "uniform_majority_both_correct": 0,
+      "copy_start_both_correct": 0,
+      "first_op_only_both_correct": 0,
+      "last_op_only_both_correct": 2,
+      "bag_lookup_with_majority_fallback_both_correct": 0,
+      "canonical_sorted_ops_both_correct": 0,
+      "ordered_edit_nearest_both_correct": 1,
+      "iterative_onehop_oracle_both_correct": 83
+    },
+    "depth_4_unseen": {
+      "different_target_order_pairs": 80,
+      "uniform_majority_both_correct": 0,
+      "copy_start_both_correct": 0,
+      "first_op_only_both_correct": 0,
+      "last_op_only_both_correct": 0,
+      "bag_lookup_with_majority_fallback_both_correct": 0,
+      "canonical_sorted_ops_both_correct": 0,
+      "ordered_edit_nearest_both_correct": 0,
+      "iterative_onehop_oracle_both_correct": 80
+    }
+  },
+  "uniform_chance_all": 0.125,
+  "max_prompt_tokens": 10,
+  "final_generated": false,
+  "train_record_digest": "e392ba7df6737ae67fe437ba407222a8e408667ff01025a5833ad2ef2d046f2f",
+  "dev_record_digest": "cfdf0fb9c6d486654a9eec987b7722bde2a26d2feb0812445d54103f5393734c",
+  "scope": "Synthetic final-only ordered permutations; all8 starts per chain balanced. Depth1 dev intentionally shares learned op but alternate template; no heldout composition claim for easy1. Exact chain AND whole function disjoint on depth2/3/4. No emitted intermediate states; initial start may equal final by a composite fixed point, copy-start baseline reports this.",
+  "file_sha256": {
+    "train.jsonl": "8f29651b568893c61798560a584bc8c7fa124ae228741ab5a5e4bdbab34e2d09",
+    "dev.jsonl": "6b1899118f1a3ecf9e579b3853b79fcc418ecb4e3a3902b0b85de3f548bf3cb4",
+    "vocab.json": "1029bcc28c8a40a35ffaa6ad82b97d3521c3a72f7fac471537f95924f7c615ca"
+  }
+}
