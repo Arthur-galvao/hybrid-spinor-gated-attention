@@ -1,0 +1,271 @@
+{
+  "schema": "r9_composition_manifest_v1",
+  "status": "implementation_verified_not_fit_approval",
+  "files": {
+    "hybrid_composition.py": "1d6c347620539763d65c3ed84ea0f7d83e2bc5ae27c7854187e91ea4349c3141",
+    "test_hybrid_composition.py": "9918d5cf7d994e25ce3a8b4fac27ea7b96bc1e98a8dcc750033169939a41e7b7",
+    "models_mamba.py": "608a5bfd58edcfd9887aa3ec7e917e6c4fa5ae7979f0c3bd47ddd751cd3770fb",
+    "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+  },
+  "component_pins": {
+    "models_mamba.py": "608a5bfd58edcfd9887aa3ec7e917e6c4fa5ae7979f0c3bd47ddd751cd3770fb",
+    "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+  },
+  "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+  "initialization": {
+    "701": {
+      "spinor_pure": {
+        "params": 250289,
+        "init_digest": "9df7f7f0681ec653524e8c6baf05657711423cbf23e20c112461bad7bd97bc86",
+        "config": {
+          "variant": "spinor_pure",
+          "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+          "component_pins": {
+            "models_mamba.py": "608a5bfd58edcfd9887aa3ec7e917e6c4fa5ae7979f0c3bd47ddd751cd3770fb",
+            "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+          },
+          "vocab_size": 260,
+          "target_params": 250000,
+          "parameters": 250289,
+          "param_delta_pct": 0.11559999999999349,
+          "d_model": 80,
+          "n_spinors": 16,
+          "n_loops": 2,
+          "d_exp": 176,
+          "n_experts": 4,
+          "max_seq_len": 256,
+          "tied_embeddings": false,
+          "core": "three_native_spinor+MoE",
+          "attention": "none",
+          "memory_rule": null,
+          "state_reset": "fresh_per_sequence_module_call_and_depth_loop",
+          "component_counts": {
+            "emb": 20800,
+            "prelude_norm": 80,
+            "spin1": 13056,
+            "spin2": 13056,
+            "spin3": 13056,
+            "ffn_norm": 80,
+            "ffn": 169280,
+            "coda_norm": 80,
+            "lm_head": 20800
+          },
+          "direct_scalar_parameters": 1
+        }
+      },
+      "loop_spinor_ssm_delta": {
+        "params": 249822,
+        "init_digest": "58bc04e96063d8d3f403800e2615491f144bae93acf698a63d0332ecf63913e0",
+        "config": {
+          "variant": "loop_spinor_ssm_delta",
+          "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+          "component_pins": {
+            "models_mamba.py": "608a5bfd58edcfd9887aa3ec7e917e6c4fa5ae7979f0c3bd47ddd751cd3770fb",
+            "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+          },
+          "vocab_size": 260,
+          "target_params": 250000,
+          "parameters": 249822,
+          "param_delta_pct": -0.07120000000000459,
+          "d_model": 80,
+          "n_spinors": 16,
+          "n_loops": 2,
+          "d_exp": 98,
+          "n_experts": 4,
+          "max_seq_len": 256,
+          "tied_embeddings": false,
+          "core": "selective_SSM_S2+loop_GQA+gated_delta_memory+MoE",
+          "attention": "GQA_prelude_coda_and_core",
+          "memory_rule": "tied",
+          "state_reset": "fresh_per_sequence_module_call_and_depth_loop",
+          "component_counts": {
+            "emb": 20800,
+            "pre": 19280,
+            "prelude_norm": 80,
+            "spin": 13156,
+            "attn": 25720,
+            "delta": 36144,
+            "ffn_norm": 80,
+            "ffn": 94400,
+            "post": 19280,
+            "coda_norm": 80,
+            "lm_head": 20800
+          },
+          "direct_scalar_parameters": 2
+        }
+      },
+      "loop_spinor_ssm_additive": {
+        "params": 249822,
+        "init_digest": "58bc04e96063d8d3f403800e2615491f144bae93acf698a63d0332ecf63913e0",
+        "config": {
+          "variant": "loop_spinor_ssm_additive",
+          "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+          "component_pins": {
+            "models_mamba.py": "608a5bfd58edcfd9887aa3ec7e917e6c4fa5ae7979f0c3bd47ddd751cd3770fb",
+            "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+          },
+          "vocab_size": 260,
+          "target_params": 250000,
+          "parameters": 249822,
+          "param_delta_pct": -0.07120000000000459,
+          "d_model": 80,
+          "n_spinors": 16,
+          "n_loops": 2,
+          "d_exp": 98,
+          "n_experts": 4,
+          "max_seq_len": 256,
+          "tied_embeddings": false,
+          "core": "selective_SSM_S2+loop_GQA+gated_delta_memory+MoE",
+          "attention": "GQA_prelude_coda_and_core",
+          "memory_rule": "additive",
+          "state_reset": "fresh_per_sequence_module_call_and_depth_loop",
+          "component_counts": {
+            "emb": 20800,
+            "pre": 19280,
+            "prelude_norm": 80,
+            "spin": 13156,
+            "attn": 25720,
+            "delta": 36144,
+            "ffn_norm": 80,
+            "ffn": 94400,
+            "post": 19280,
+            "coda_norm": 80,
+            "lm_head": 20800
+          },
+          "direct_scalar_parameters": 2
+        }
+      }
+    },
+    "401": {
+      "spinor_pure": {
+        "params": 250289,
+        "init_digest": "3436d415f42f882321f23ce3fe9f0734d5e7e4fd73992f443e75aea1e6604394",
+        "config": {
+          "variant": "spinor_pure",
+          "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+          "component_pins": {
+            "models_mamba.py": "608a5bfd58edcfd9887aa3ec7e917e6c4fa5ae7979f0c3bd47ddd751cd3770fb",
+            "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+          },
+          "vocab_size": 260,
+          "target_params": 250000,
+          "parameters": 250289,
+          "param_delta_pct": 0.11559999999999349,
+          "d_model": 80,
+          "n_spinors": 16,
+          "n_loops": 2,
+          "d_exp": 176,
+          "n_experts": 4,
+          "max_seq_len": 256,
+          "tied_embeddings": false,
+          "core": "three_native_spinor+MoE",
+          "attention": "none",
+          "memory_rule": null,
+          "state_reset": "fresh_per_sequence_module_call_and_depth_loop",
+          "component_counts": {
+            "emb": 20800,
+            "prelude_norm": 80,
+            "spin1": 13056,
+            "spin2": 13056,
+            "spin3": 13056,
+            "ffn_norm": 80,
+            "ffn": 169280,
+            "coda_norm": 80,
+            "lm_head": 20800
+          },
+          "direct_scalar_parameters": 1
+        }
+      },
+      "loop_spinor_ssm_delta": {
+        "params": 249822,
+        "init_digest": "d1d621cb6a382e4e8cf6ccb88b5f6d3e8917f1bceb9029d57f4607e5f4564043",
+        "config": {
+          "variant": "loop_spinor_ssm_delta",
+          "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+          "component_pins": {
+            "models_mamba.py": "608a5bfd58edcfd9887aa3ec7e917e6c4fa5ae7979f0c3bd47ddd751cd3770fb",
+            "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+          },
+          "vocab_size": 260,
+          "target_params": 250000,
+          "parameters": 249822,
+          "param_delta_pct": -0.07120000000000459,
+          "d_model": 80,
+          "n_spinors": 16,
+          "n_loops": 2,
+          "d_exp": 98,
+          "n_experts": 4,
+          "max_seq_len": 256,
+          "tied_embeddings": false,
+          "core": "selective_SSM_S2+loop_GQA+gated_delta_memory+MoE",
+          "attention": "GQA_prelude_coda_and_core",
+          "memory_rule": "tied",
+          "state_reset": "fresh_per_sequence_module_call_and_depth_loop",
+          "component_counts": {
+            "emb": 20800,
+            "pre": 19280,
+            "prelude_norm": 80,
+            "spin": 13156,
+            "attn": 25720,
+            "delta": 36144,
+            "ffn_norm": 80,
+            "ffn": 94400,
+            "post": 19280,
+            "coda_norm": 80,
+            "lm_head": 20800
+          },
+          "direct_scalar_parameters": 2
+        }
+      },
+      "loop_spinor_ssm_additive": {
+        "params": 249822,
+        "init_digest": "d1d621cb6a382e4e8cf6ccb88b5f6d3e8917f1bceb9029d57f4607e5f4564043",
+        "config": {
+          "variant": "loop_spinor_ssm_additive",
+          "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+          "component_pins": {
+            "models_mamba.py": "608a5bfd58edcfd9887aa3ec7e917e6c4fa5ae7979f0c3bd47ddd751cd3770fb",
+            "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+          },
+          "vocab_size": 260,
+          "target_params": 250000,
+          "parameters": 249822,
+          "param_delta_pct": -0.07120000000000459,
+          "d_model": 80,
+          "n_spinors": 16,
+          "n_loops": 2,
+          "d_exp": 98,
+          "n_experts": 4,
+          "max_seq_len": 256,
+          "tied_embeddings": false,
+          "core": "selective_SSM_S2+loop_GQA+gated_delta_memory+MoE",
+          "attention": "GQA_prelude_coda_and_core",
+          "memory_rule": "additive",
+          "state_reset": "fresh_per_sequence_module_call_and_depth_loop",
+          "component_counts": {
+            "emb": 20800,
+            "pre": 19280,
+            "prelude_norm": 80,
+            "spin": 13156,
+            "attn": 25720,
+            "delta": 36144,
+            "ffn_norm": 80,
+            "ffn": 94400,
+            "post": 19280,
+            "coda_norm": 80,
+            "lm_head": 20800
+          },
+          "direct_scalar_parameters": 2
+        }
+      }
+    }
+  },
+  "candidate_names": [
+    "spinor_pure",
+    "loop_spinor_ssm_delta",
+    "loop_spinor_ssm_additive"
+  ],
+  "model_api": "build_model(name,vocab_size=260,target_params=250000,max_seq_len=256)",
+  "tests": "5/5 synthetic CPU pass; no task data, training or final",
+  "note": "Independent review and benchmark gate needed before fit"
+}

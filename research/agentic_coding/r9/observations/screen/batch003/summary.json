@@ -1,0 +1,1310 @@
+{
+  "status": "incremental completed actual fits, not final ranking",
+  "results": {
+    "spinor_gdn2_decoupled-real_packed": {
+      "params": 249789,
+      "source_data_rechecked": true,
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 398487,
+        "processed_positions": 465600,
+        "padding_positions": 67113,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "terminal": {
+        "step": 300,
+        "dev": {
+          "n": 837,
+          "restricted_action_ce": 1.237237030639688,
+          "accuracy": 0.3942652329749104,
+          "macro_action_accuracy": 0.4378495120128795,
+          "minority_n": 380,
+          "minority_correct": 126,
+          "by_class": {
+            "R": {
+              "n": 457,
+              "correct": 204,
+              "recall": 0.44638949671772427
+            },
+            "W": {
+              "n": 161,
+              "correct": 51,
+              "recall": 0.3167701863354037
+            },
+            "T": {
+              "n": 56,
+              "correct": 15,
+              "recall": 0.26785714285714285
+            },
+            "S": {
+              "n": 34,
+              "correct": 32,
+              "recall": 0.9411764705882353
+            },
+            "O": {
+              "n": 129,
+              "correct": 28,
+              "recall": 0.21705426356589147
+            }
+          },
+          "confusion": [
+            [
+              204,
+              137,
+              40,
+              8,
+              68
+            ],
+            [
+              44,
+              51,
+              16,
+              0,
+              50
+            ],
+            [
+              13,
+              8,
+              15,
+              0,
+              20
+            ],
+            [
+              0,
+              2,
+              0,
+              32,
+              0
+            ],
+            [
+              25,
+              38,
+              37,
+              1,
+              28
+            ]
+          ],
+          "confusion_labels": [
+            "R",
+            "W",
+            "T",
+            "S",
+            "O"
+          ],
+          "visible_positions": 122726,
+          "processed_positions": 150298,
+          "padding_positions": 27572,
+          "majority_reference": {
+            "accuracy": 0.5459976105137395,
+            "macro_action_accuracy": 0.2
+          }
+        }
+      }
+    },
+    "spinor_gdn2_tied-real_packed": {
+      "params": 249789,
+      "source_data_rechecked": true,
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 398487,
+        "processed_positions": 465600,
+        "padding_positions": 67113,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "terminal": {
+        "step": 300,
+        "dev": {
+          "n": 837,
+          "restricted_action_ce": 1.2746461427357747,
+          "accuracy": 0.3823178016726404,
+          "macro_action_accuracy": 0.43696654641395155,
+          "minority_n": 380,
+          "minority_correct": 133,
+          "by_class": {
+            "R": {
+              "n": 457,
+              "correct": 187,
+              "recall": 0.40919037199124725
+            },
+            "W": {
+              "n": 161,
+              "correct": 64,
+              "recall": 0.39751552795031053
+            },
+            "T": {
+              "n": 56,
+              "correct": 17,
+              "recall": 0.30357142857142855
+            },
+            "S": {
+              "n": 34,
+              "correct": 31,
+              "recall": 0.9117647058823529
+            },
+            "O": {
+              "n": 129,
+              "correct": 21,
+              "recall": 0.16279069767441862
+            }
+          },
+          "confusion": [
+            [
+              187,
+              141,
+              52,
+              6,
+              71
+            ],
+            [
+              32,
+              64,
+              23,
+              1,
+              41
+            ],
+            [
+              8,
+              21,
+              17,
+              0,
+              10
+            ],
+            [
+              1,
+              1,
+              1,
+              31,
+              0
+            ],
+            [
+              27,
+              48,
+              32,
+              1,
+              21
+            ]
+          ],
+          "confusion_labels": [
+            "R",
+            "W",
+            "T",
+            "S",
+            "O"
+          ],
+          "visible_positions": 122726,
+          "processed_positions": 150298,
+          "padding_positions": 27572,
+          "majority_reference": {
+            "accuracy": 0.5459976105137395,
+            "macro_action_accuracy": 0.2
+          }
+        }
+      }
+    },
+    "nnt_stack-real_packed": {
+      "params": 249956,
+      "source_data_rechecked": true,
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 398487,
+        "processed_positions": 465600,
+        "padding_positions": 67113,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "terminal": {
+        "step": 300,
+        "dev": {
+          "n": 837,
+          "restricted_action_ce": 1.2379788191612975,
+          "accuracy": 0.44205495818399043,
+          "macro_action_accuracy": 0.43376733492812136,
+          "minority_n": 380,
+          "minority_correct": 117,
+          "by_class": {
+            "R": {
+              "n": 457,
+              "correct": 253,
+              "recall": 0.5536105032822757
+            },
+            "W": {
+              "n": 161,
+              "correct": 52,
+              "recall": 0.32298136645962733
+            },
+            "T": {
+              "n": 56,
+              "correct": 18,
+              "recall": 0.32142857142857145
+            },
+            "S": {
+              "n": 34,
+              "correct": 28,
+              "recall": 0.8235294117647058
+            },
+            "O": {
+              "n": 129,
+              "correct": 19,
+              "recall": 0.14728682170542637
+            }
+          },
+          "confusion": [
+            [
+              253,
+              117,
+              53,
+              3,
+              31
+            ],
+            [
+              65,
+              52,
+              22,
+              0,
+              22
+            ],
+            [
+              14,
+              15,
+              18,
+              0,
+              9
+            ],
+            [
+              1,
+              5,
+              0,
+              28,
+              0
+            ],
+            [
+              41,
+              32,
+              36,
+              1,
+              19
+            ]
+          ],
+          "confusion_labels": [
+            "R",
+            "W",
+            "T",
+            "S",
+            "O"
+          ],
+          "visible_positions": 122726,
+          "processed_positions": 150298,
+          "padding_positions": 27572,
+          "majority_reference": {
+            "accuracy": 0.5459976105137395,
+            "macro_action_accuracy": 0.2
+          }
+        }
+      }
+    },
+    "nnt_stack-workflow_code": {
+      "params": 249956,
+      "source_data_rechecked": true,
+      "counts": {
+        "steps": 600,
+        "code_steps": 300,
+        "workflow_steps": 300,
+        "total_positions": 614400,
+        "code_supervised": 307200,
+        "workflow_valid": 173605,
+        "workflow_completion": 23970,
+        "workflow_actions": 2400,
+        "workflow_padding": 133595,
+        "supervised_positions": 331170,
+        "aux_action_positions": 2400
+      },
+      "terminal": {
+        "step": 600,
+        "dev": {
+          "schema": "workflow_r3_dev_v1",
+          "source": "workflow_r3",
+          "split": "dev",
+          "context": 128,
+          "n": 800,
+          "decoded_n": 24,
+          "decode_limit": 24,
+          "decode_seed": 31713,
+          "decode_selection": "fixed action/motif stratified",
+          "overall": {
+            "n": 800,
+            "completion_tokens": 8000,
+            "completion_nll_sum": 4319.771681724931,
+            "action_nll_sum": 532.3004584666342,
+            "unrestricted_correct": 535,
+            "constrained_correct": 535,
+            "action_in_allowed": 800,
+            "decoded_n": 24,
+            "grammar_valid": 21,
+            "exact_completion": 1,
+            "decoded_action_correct": 12,
+            "path_correct": 2,
+            "revision_applicable": 19,
+            "revision_correct": 12,
+            "value_applicable": 6,
+            "value_correct": 0,
+            "joint_argument_correct": 1,
+            "stops": {
+              "newline": 24
+            },
+            "completion_nll": 0.5399714602156164,
+            "action_nll": 0.6653755730832926,
+            "unrestricted_correct_rate": 0.66875,
+            "constrained_correct_rate": 0.66875,
+            "action_in_allowed_rate": 1.0,
+            "grammar_valid_rate": 0.875,
+            "exact_completion_rate": 0.041666666666666664,
+            "decoded_action_correct_rate": 0.5,
+            "path_correct_rate": 0.08333333333333333,
+            "joint_argument_correct_rate": 0.041666666666666664,
+            "revision_correct_rate": 0.631578947368421,
+            "value_correct_rate": 0.0,
+            "macro_constrained_action": 0.6687500000000001,
+            "macro_unrestricted_action": 0.6687500000000001
+          },
+          "groups": {
+            "action": {
+              "R": {
+                "n": 200,
+                "completion_tokens": 1600,
+                "completion_nll_sum": 803.7529963189736,
+                "action_nll_sum": 169.76132391393185,
+                "unrestricted_correct": 102,
+                "constrained_correct": 102,
+                "action_in_allowed": 200,
+                "decoded_n": 5,
+                "grammar_valid": 4,
+                "exact_completion": 0,
+                "decoded_action_correct": 1,
+                "path_correct": 0,
+                "revision_applicable": 0,
+                "revision_correct": 0,
+                "value_applicable": 0,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 5
+                },
+                "completion_nll": 0.5023456226993585,
+                "action_nll": 0.8488066195696592,
+                "unrestricted_correct_rate": 0.51,
+                "constrained_correct_rate": 0.51,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.8,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.2,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": null,
+                "value_correct_rate": null
+              },
+              "S": {
+                "n": 200,
+                "completion_tokens": 2000,
+                "completion_nll_sum": 865.4422886529937,
+                "action_nll_sum": 100.72956484369934,
+                "unrestricted_correct": 160,
+                "constrained_correct": 160,
+                "action_in_allowed": 200,
+                "decoded_n": 7,
+                "grammar_valid": 7,
+                "exact_completion": 1,
+                "decoded_action_correct": 6,
+                "path_correct": 1,
+                "revision_applicable": 7,
+                "revision_correct": 6,
+                "value_applicable": 0,
+                "value_correct": 0,
+                "joint_argument_correct": 1,
+                "stops": {
+                  "newline": 7
+                },
+                "completion_nll": 0.4327211443264969,
+                "action_nll": 0.5036478242184966,
+                "unrestricted_correct_rate": 0.8,
+                "constrained_correct_rate": 0.8,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.14285714285714285,
+                "decoded_action_correct_rate": 0.8571428571428571,
+                "path_correct_rate": 0.14285714285714285,
+                "joint_argument_correct_rate": 0.14285714285714285,
+                "revision_correct_rate": 0.8571428571428571,
+                "value_correct_rate": null
+              },
+              "T": {
+                "n": 200,
+                "completion_tokens": 2000,
+                "completion_nll_sum": 875.2902518596966,
+                "action_nll_sum": 65.0436290577054,
+                "unrestricted_correct": 180,
+                "constrained_correct": 180,
+                "action_in_allowed": 200,
+                "decoded_n": 6,
+                "grammar_valid": 6,
+                "exact_completion": 0,
+                "decoded_action_correct": 5,
+                "path_correct": 0,
+                "revision_applicable": 6,
+                "revision_correct": 4,
+                "value_applicable": 0,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 6
+                },
+                "completion_nll": 0.4376451259298483,
+                "action_nll": 0.325218145288527,
+                "unrestricted_correct_rate": 0.9,
+                "constrained_correct_rate": 0.9,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.8333333333333334,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.6666666666666666,
+                "value_correct_rate": null
+              },
+              "W": {
+                "n": 200,
+                "completion_tokens": 2400,
+                "completion_nll_sum": 1775.2861448932672,
+                "action_nll_sum": 196.76594065129757,
+                "unrestricted_correct": 93,
+                "constrained_correct": 93,
+                "action_in_allowed": 200,
+                "decoded_n": 6,
+                "grammar_valid": 4,
+                "exact_completion": 0,
+                "decoded_action_correct": 0,
+                "path_correct": 1,
+                "revision_applicable": 6,
+                "revision_correct": 2,
+                "value_applicable": 6,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 6
+                },
+                "completion_nll": 0.7397025603721946,
+                "action_nll": 0.9838297032564879,
+                "unrestricted_correct_rate": 0.465,
+                "constrained_correct_rate": 0.465,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.6666666666666666,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.0,
+                "path_correct_rate": 0.16666666666666666,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.3333333333333333,
+                "value_correct_rate": 0.0
+              }
+            },
+            "motif": {
+              "base": {
+                "n": 108,
+                "completion_tokens": 1074,
+                "completion_nll_sum": 614.1628747679642,
+                "action_nll_sum": 88.89781285822392,
+                "unrestricted_correct": 60,
+                "constrained_correct": 60,
+                "action_in_allowed": 108,
+                "decoded_n": 4,
+                "grammar_valid": 4,
+                "exact_completion": 0,
+                "decoded_action_correct": 1,
+                "path_correct": 0,
+                "revision_applicable": 3,
+                "revision_correct": 2,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.5718462521116986,
+                "action_nll": 0.8231278968354067,
+                "unrestricted_correct_rate": 0.5555555555555556,
+                "constrained_correct_rate": 0.5555555555555556,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.25,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.6666666666666666,
+                "value_correct_rate": 0.0
+              },
+              "missing": {
+                "n": 140,
+                "completion_tokens": 1366,
+                "completion_nll_sum": 718.273973677482,
+                "action_nll_sum": 78.659513104707,
+                "unrestricted_correct": 101,
+                "constrained_correct": 101,
+                "action_in_allowed": 140,
+                "decoded_n": 4,
+                "grammar_valid": 3,
+                "exact_completion": 0,
+                "decoded_action_correct": 2,
+                "path_correct": 0,
+                "revision_applicable": 3,
+                "revision_correct": 2,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.5258228211401772,
+                "action_nll": 0.5618536650336214,
+                "unrestricted_correct_rate": 0.7214285714285714,
+                "constrained_correct_rate": 0.7214285714285714,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.75,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.6666666666666666,
+                "value_correct_rate": 0.0
+              },
+              "overwrite": {
+                "n": 129,
+                "completion_tokens": 1274,
+                "completion_nll_sum": 704.8733358791796,
+                "action_nll_sum": 82.55358178913593,
+                "unrestricted_correct": 85,
+                "constrained_correct": 85,
+                "action_in_allowed": 129,
+                "decoded_n": 4,
+                "grammar_valid": 3,
+                "exact_completion": 0,
+                "decoded_action_correct": 2,
+                "path_correct": 1,
+                "revision_applicable": 3,
+                "revision_correct": 1,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.55327577384551,
+                "action_nll": 0.6399502464274104,
+                "unrestricted_correct_rate": 0.6589147286821705,
+                "constrained_correct_rate": 0.6589147286821705,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.75,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.25,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.3333333333333333,
+                "value_correct_rate": 0.0
+              },
+              "stale": {
+                "n": 137,
+                "completion_tokens": 1356,
+                "completion_nll_sum": 701.1145260683843,
+                "action_nll_sum": 84.02154672704637,
+                "unrestricted_correct": 99,
+                "constrained_correct": 99,
+                "action_in_allowed": 137,
+                "decoded_n": 4,
+                "grammar_valid": 4,
+                "exact_completion": 0,
+                "decoded_action_correct": 2,
+                "path_correct": 0,
+                "revision_applicable": 3,
+                "revision_correct": 3,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.5170461106698999,
+                "action_nll": 0.6132959615112874,
+                "unrestricted_correct_rate": 0.7226277372262774,
+                "constrained_correct_rate": 0.7226277372262774,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 1.0,
+                "value_correct_rate": 0.0
+              },
+              "testfail": {
+                "n": 104,
+                "completion_tokens": 1116,
+                "completion_nll_sum": 638.3187774583348,
+                "action_nll_sum": 85.70695999078453,
+                "unrestricted_correct": 62,
+                "constrained_correct": 62,
+                "action_in_allowed": 104,
+                "decoded_n": 2,
+                "grammar_valid": 2,
+                "exact_completion": 0,
+                "decoded_action_correct": 1,
+                "path_correct": 0,
+                "revision_applicable": 2,
+                "revision_correct": 1,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 2
+                },
+                "completion_nll": 0.5719702306974326,
+                "action_nll": 0.8241053845267743,
+                "unrestricted_correct_rate": 0.5961538461538461,
+                "constrained_correct_rate": 0.5961538461538461,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.5,
+                "value_correct_rate": 0.0
+              },
+              "transient": {
+                "n": 44,
+                "completion_tokens": 440,
+                "completion_nll_sum": 206.14428498607595,
+                "action_nll_sum": 40.17084104567766,
+                "unrestricted_correct": 27,
+                "constrained_correct": 27,
+                "action_in_allowed": 44,
+                "decoded_n": 2,
+                "grammar_valid": 2,
+                "exact_completion": 0,
+                "decoded_action_correct": 1,
+                "path_correct": 0,
+                "revision_applicable": 2,
+                "revision_correct": 2,
+                "value_applicable": 0,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 2
+                },
+                "completion_nll": 0.46850973860471806,
+                "action_nll": 0.9129736601290378,
+                "unrestricted_correct_rate": 0.6136363636363636,
+                "constrained_correct_rate": 0.6136363636363636,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 1.0,
+                "value_correct_rate": null
+              },
+              "writefail": {
+                "n": 138,
+                "completion_tokens": 1374,
+                "completion_nll_sum": 736.8839088875102,
+                "action_nll_sum": 72.29020295105875,
+                "unrestricted_correct": 101,
+                "constrained_correct": 101,
+                "action_in_allowed": 138,
+                "decoded_n": 4,
+                "grammar_valid": 3,
+                "exact_completion": 1,
+                "decoded_action_correct": 3,
+                "path_correct": 1,
+                "revision_applicable": 3,
+                "revision_correct": 1,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 1,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.5363056105440395,
+                "action_nll": 0.5238420503699909,
+                "unrestricted_correct_rate": 0.7318840579710145,
+                "constrained_correct_rate": 0.7318840579710145,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.75,
+                "exact_completion_rate": 0.25,
+                "decoded_action_correct_rate": 0.75,
+                "path_correct_rate": 0.25,
+                "joint_argument_correct_rate": 0.25,
+                "revision_correct_rate": 0.3333333333333333,
+                "value_correct_rate": 0.0
+              }
+            },
+            "motif_combination": {
+              "base": {
+                "n": 108,
+                "completion_tokens": 1074,
+                "completion_nll_sum": 614.1628747679642,
+                "action_nll_sum": 88.89781285822392,
+                "unrestricted_correct": 60,
+                "constrained_correct": 60,
+                "action_in_allowed": 108,
+                "decoded_n": 4,
+                "grammar_valid": 4,
+                "exact_completion": 0,
+                "decoded_action_correct": 1,
+                "path_correct": 0,
+                "revision_applicable": 3,
+                "revision_correct": 2,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.5718462521116986,
+                "action_nll": 0.8231278968354067,
+                "unrestricted_correct_rate": 0.5555555555555556,
+                "constrained_correct_rate": 0.5555555555555556,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.25,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.6666666666666666,
+                "value_correct_rate": 0.0
+              },
+              "missing": {
+                "n": 140,
+                "completion_tokens": 1366,
+                "completion_nll_sum": 718.273973677482,
+                "action_nll_sum": 78.659513104707,
+                "unrestricted_correct": 101,
+                "constrained_correct": 101,
+                "action_in_allowed": 140,
+                "decoded_n": 4,
+                "grammar_valid": 3,
+                "exact_completion": 0,
+                "decoded_action_correct": 2,
+                "path_correct": 0,
+                "revision_applicable": 3,
+                "revision_correct": 2,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.5258228211401772,
+                "action_nll": 0.5618536650336214,
+                "unrestricted_correct_rate": 0.7214285714285714,
+                "constrained_correct_rate": 0.7214285714285714,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.75,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.6666666666666666,
+                "value_correct_rate": 0.0
+              },
+              "overwrite": {
+                "n": 129,
+                "completion_tokens": 1274,
+                "completion_nll_sum": 704.8733358791796,
+                "action_nll_sum": 82.55358178913593,
+                "unrestricted_correct": 85,
+                "constrained_correct": 85,
+                "action_in_allowed": 129,
+                "decoded_n": 4,
+                "grammar_valid": 3,
+                "exact_completion": 0,
+                "decoded_action_correct": 2,
+                "path_correct": 1,
+                "revision_applicable": 3,
+                "revision_correct": 1,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.55327577384551,
+                "action_nll": 0.6399502464274104,
+                "unrestricted_correct_rate": 0.6589147286821705,
+                "constrained_correct_rate": 0.6589147286821705,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.75,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.25,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.3333333333333333,
+                "value_correct_rate": 0.0
+              },
+              "stale": {
+                "n": 137,
+                "completion_tokens": 1356,
+                "completion_nll_sum": 701.1145260683843,
+                "action_nll_sum": 84.02154672704637,
+                "unrestricted_correct": 99,
+                "constrained_correct": 99,
+                "action_in_allowed": 137,
+                "decoded_n": 4,
+                "grammar_valid": 4,
+                "exact_completion": 0,
+                "decoded_action_correct": 2,
+                "path_correct": 0,
+                "revision_applicable": 3,
+                "revision_correct": 3,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.5170461106698999,
+                "action_nll": 0.6132959615112874,
+                "unrestricted_correct_rate": 0.7226277372262774,
+                "constrained_correct_rate": 0.7226277372262774,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 1.0,
+                "value_correct_rate": 0.0
+              },
+              "testfail": {
+                "n": 104,
+                "completion_tokens": 1116,
+                "completion_nll_sum": 638.3187774583348,
+                "action_nll_sum": 85.70695999078453,
+                "unrestricted_correct": 62,
+                "constrained_correct": 62,
+                "action_in_allowed": 104,
+                "decoded_n": 2,
+                "grammar_valid": 2,
+                "exact_completion": 0,
+                "decoded_action_correct": 1,
+                "path_correct": 0,
+                "revision_applicable": 2,
+                "revision_correct": 1,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 2
+                },
+                "completion_nll": 0.5719702306974326,
+                "action_nll": 0.8241053845267743,
+                "unrestricted_correct_rate": 0.5961538461538461,
+                "constrained_correct_rate": 0.5961538461538461,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.5,
+                "value_correct_rate": 0.0
+              },
+              "transient": {
+                "n": 44,
+                "completion_tokens": 440,
+                "completion_nll_sum": 206.14428498607595,
+                "action_nll_sum": 40.17084104567766,
+                "unrestricted_correct": 27,
+                "constrained_correct": 27,
+                "action_in_allowed": 44,
+                "decoded_n": 2,
+                "grammar_valid": 2,
+                "exact_completion": 0,
+                "decoded_action_correct": 1,
+                "path_correct": 0,
+                "revision_applicable": 2,
+                "revision_correct": 2,
+                "value_applicable": 0,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 2
+                },
+                "completion_nll": 0.46850973860471806,
+                "action_nll": 0.9129736601290378,
+                "unrestricted_correct_rate": 0.6136363636363636,
+                "constrained_correct_rate": 0.6136363636363636,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 1.0,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.5,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 1.0,
+                "value_correct_rate": null
+              },
+              "writefail": {
+                "n": 138,
+                "completion_tokens": 1374,
+                "completion_nll_sum": 736.8839088875102,
+                "action_nll_sum": 72.29020295105875,
+                "unrestricted_correct": 101,
+                "constrained_correct": 101,
+                "action_in_allowed": 138,
+                "decoded_n": 4,
+                "grammar_valid": 3,
+                "exact_completion": 1,
+                "decoded_action_correct": 3,
+                "path_correct": 1,
+                "revision_applicable": 3,
+                "revision_correct": 1,
+                "value_applicable": 1,
+                "value_correct": 0,
+                "joint_argument_correct": 1,
+                "stops": {
+                  "newline": 4
+                },
+                "completion_nll": 0.5363056105440395,
+                "action_nll": 0.5238420503699909,
+                "unrestricted_correct_rate": 0.7318840579710145,
+                "constrained_correct_rate": 0.7318840579710145,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.75,
+                "exact_completion_rate": 0.25,
+                "decoded_action_correct_rate": 0.75,
+                "path_correct_rate": 0.25,
+                "joint_argument_correct_rate": 0.25,
+                "revision_correct_rate": 0.3333333333333333,
+                "value_correct_rate": 0.0
+              }
+            },
+            "prompt_length_bytes": {
+              "0-63": {
+                "n": 443,
+                "completion_tokens": 4372,
+                "completion_nll_sum": 2456.167187025887,
+                "action_nll_sum": 334.50585052371025,
+                "unrestricted_correct": 262,
+                "constrained_correct": 262,
+                "action_in_allowed": 443,
+                "decoded_n": 13,
+                "grammar_valid": 11,
+                "exact_completion": 0,
+                "decoded_action_correct": 4,
+                "path_correct": 0,
+                "revision_applicable": 9,
+                "revision_correct": 6,
+                "value_applicable": 4,
+                "value_correct": 0,
+                "joint_argument_correct": 0,
+                "stops": {
+                  "newline": 13
+                },
+                "completion_nll": 0.5617948735191873,
+                "action_nll": 0.7550922133718064,
+                "unrestricted_correct_rate": 0.5914221218961625,
+                "constrained_correct_rate": 0.5914221218961625,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.8461538461538461,
+                "exact_completion_rate": 0.0,
+                "decoded_action_correct_rate": 0.3076923076923077,
+                "path_correct_rate": 0.0,
+                "joint_argument_correct_rate": 0.0,
+                "revision_correct_rate": 0.6666666666666666,
+                "value_correct_rate": 0.0
+              },
+              "64-127": {
+                "n": 357,
+                "completion_tokens": 3628,
+                "completion_nll_sum": 1863.6044946990442,
+                "action_nll_sum": 197.7946079429239,
+                "unrestricted_correct": 273,
+                "constrained_correct": 273,
+                "action_in_allowed": 357,
+                "decoded_n": 11,
+                "grammar_valid": 10,
+                "exact_completion": 1,
+                "decoded_action_correct": 8,
+                "path_correct": 2,
+                "revision_applicable": 10,
+                "revision_correct": 6,
+                "value_applicable": 2,
+                "value_correct": 0,
+                "joint_argument_correct": 1,
+                "stops": {
+                  "newline": 11
+                },
+                "completion_nll": 0.5136726832136285,
+                "action_nll": 0.5540465208485263,
+                "unrestricted_correct_rate": 0.7647058823529411,
+                "constrained_correct_rate": 0.7647058823529411,
+                "action_in_allowed_rate": 1.0,
+                "grammar_valid_rate": 0.9090909090909091,
+                "exact_completion_rate": 0.09090909090909091,
+                "decoded_action_correct_rate": 0.7272727272727273,
+                "path_correct_rate": 0.18181818181818182,
+                "joint_argument_correct_rate": 0.09090909090909091,
+                "revision_correct_rate": 0.6,
+                "value_correct_rate": 0.0
+              }
+            }
+          },
+          "baseline_dev": {
+            "last_event_action": 0.43125,
+            "last_event_exact": 0.21875,
+            "last_relevant_action": 0.895,
+            "last_relevant_exact": 0.8475,
+            "oracle_exact": 1.0,
+            "majority_action": 0.25,
+            "balanced_random_action": 0.25
+          },
+          "baseline_decode_subset": {
+            "n": 24,
+            "last_event_action": 0.375,
+            "last_event_exact": 0.16666666666666666,
+            "last_relevant_action": 0.9166666666666666,
+            "last_relevant_exact": 0.875
+          },
+          "note": "Counts are aggregate only; no commands executed. Completion CE includes EOS, greedy exact includes newline and stops before EOS. Argument rates use parsed full generation and expected applicable denominators."
+        },
+        "code_dev_nll": 2.2498788237571716
+      }
+    },
+    "nnt_grid4-real_packed": {
+      "params": 249821,
+      "source_data_rechecked": true,
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 398487,
+        "processed_positions": 465600,
+        "padding_positions": 67113,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "terminal": {
+        "step": 300,
+        "dev": {
+          "n": 837,
+          "restricted_action_ce": 1.2641678076685854,
+          "accuracy": 0.3643966547192354,
+          "macro_action_accuracy": 0.4280910267742934,
+          "minority_n": 380,
+          "minority_correct": 124,
+          "by_class": {
+            "R": {
+              "n": 457,
+              "correct": 181,
+              "recall": 0.39606126914660833
+            },
+            "W": {
+              "n": 161,
+              "correct": 39,
+              "recall": 0.2422360248447205
+            },
+            "T": {
+              "n": 56,
+              "correct": 17,
+              "recall": 0.30357142857142855
+            },
+            "S": {
+              "n": 34,
+              "correct": 31,
+              "recall": 0.9117647058823529
+            },
+            "O": {
+              "n": 129,
+              "correct": 37,
+              "recall": 0.2868217054263566
+            }
+          },
+          "confusion": [
+            [
+              181,
+              112,
+              50,
+              5,
+              109
+            ],
+            [
+              56,
+              39,
+              14,
+              1,
+              51
+            ],
+            [
+              8,
+              10,
+              17,
+              0,
+              21
+            ],
+            [
+              0,
+              3,
+              0,
+              31,
+              0
+            ],
+            [
+              25,
+              29,
+              37,
+              1,
+              37
+            ]
+          ],
+          "confusion_labels": [
+            "R",
+            "W",
+            "T",
+            "S",
+            "O"
+          ],
+          "visible_positions": 122726,
+          "processed_positions": 150298,
+          "padding_positions": 27572,
+          "majority_reference": {
+            "accuracy": 0.5459976105137395,
+            "macro_action_accuracy": 0.2
+          }
+        }
+      }
+    },
+    "spinor_pure-real_packed": {
+      "params": 250289,
+      "source_data_rechecked": true,
+      "counts": {
+        "actions": 2400,
+        "visible_positions": 398487,
+        "processed_positions": 465600,
+        "padding_positions": 67113,
+        "by_action": {
+          "R": 480,
+          "W": 480,
+          "T": 480,
+          "S": 480,
+          "O": 480
+        }
+      },
+      "terminal": {
+        "step": 300,
+        "dev": {
+          "n": 837,
+          "restricted_action_ce": 1.5887177443418878,
+          "accuracy": 0.5459976105137395,
+          "macro_action_accuracy": 0.2,
+          "minority_n": 380,
+          "minority_correct": 0,
+          "by_class": {
+            "R": {
+              "n": 457,
+              "correct": 457,
+              "recall": 1.0
+            },
+            "W": {
+              "n": 161,
+              "correct": 0,
+              "recall": 0.0
+            },
+            "T": {
+              "n": 56,
+              "correct": 0,
+              "recall": 0.0
+            },
+            "S": {
+              "n": 34,
+              "correct": 0,
+              "recall": 0.0
+            },
+            "O": {
+              "n": 129,
+              "correct": 0,
+              "recall": 0.0
+            }
+          },
+          "confusion": [
+            [
+              457,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              161,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              56,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              34,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              129,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_labels": [
+            "R",
+            "W",
+            "T",
+            "S",
+            "O"
+          ],
+          "visible_positions": 122726,
+          "processed_positions": 150298,
+          "padding_positions": 27572,
+          "majority_reference": {
+            "accuracy": 0.5459976105137395,
+            "macro_action_accuracy": 0.2
+          }
+        }
+      }
+    }
+  }
+}

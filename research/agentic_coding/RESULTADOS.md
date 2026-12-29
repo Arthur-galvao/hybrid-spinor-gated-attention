@@ -91,3 +91,19 @@ Treinos reais ~250k em duas tarefas separadas: A, classificação restrita de a�
 | Mamba-style standalone | 42,99% | 32,14% | 1,99339 | 91,00% | 0/24 |
 
 Melhorar NLL e ação isolada não implica respostas completas melhores; nenhum vencedor. Mamba é referência simplificada, não reprodução oficial ou ganho de velocidade. Calibração DEV semântica de cinco alternativas: Transformer 7/30 fácil, 4/30 médio, 4/30 difícil (acaso esperado 6/30); geração livre 0 válidas/exatas de 8 em cada nível (piso). Sem ajuste pós-calibração. [Resultados incrementais](r9/observations/screen/) · [avaliação DEV](r9/semantic/). Novos modelos (NNT, DeltaNet, Spinor puro, combinações e Jester) continuam em treino e revisão. Ranking cego e benchmark selado ainda pendentes.
+
+### R9 — Lote incremental 003
+
+Seis treinos adicionais auditados; resultados de ação restrita real com a mesma amostragem:
+
+| Modelo | Macro real | Raw real | Acertos minoritários/380 |
+|---|---:|---:|---:|
+| GDN2 × Spinor (decoupled) |43,79%|39,43%|126|
+| GDN2 × Spinor (tied) |43,70%|38,23%|133|
+| NNT Stack |43,38%|44,21%|117|
+| NNT Grid4 |42,81%|36,44%|124|
+| Spinor puro |20,00%|maioria|0|
+
+NNT Stack workflow: code NLL2,24988, ação66,875%, completion CE0,53997, exato1/24. Outros braços de workflow pendentes. Não há ranking antes de comparação completa e avaliação inédita. Controle GDN pareado tem mesmos parâmetros/init e diferenças pequenas em uma seed.
+
+Benchmark DEV adicional de continuação genuína de código (139 repos train/37 repos validação disjuntos, 36 exemplos 12 por linguagem, cinco alternativas): Transformer Go2/12, Java4/12, Python3/12, total9/36 (25% vs acaso20%). Geração livre 0 válidas/0 exatas por 8 em cada linguagem. Não prova reparo semântico e o piso de geração livre não discrimina. Sem matches normalizados de span completo no treino; 4/36 linhas-alvo genéricas reaparecem e auditoria aproximada não exaustiva. [Lote 003](r9/observations/screen/batch003/) · [Jester: hipóteses pré-resultados](r9/arch/JESTER.md). O benchmark semântico selado ainda não foi gerado.

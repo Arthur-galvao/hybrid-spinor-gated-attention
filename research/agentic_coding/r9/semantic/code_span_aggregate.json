@@ -1,0 +1,102 @@
+{
+  "code_span": {
+    "seed": 914121,
+    "code_array_sha256": {
+      "train": "1cd06ebf2da6b7d8c9551fcac0c5f4d7d54b7341d60db13ae07bfef427ebac8e",
+      "val": "cc38e2ddf22e05d823b0a3c44b6236e1a911df7c6f8f03419dff2827c9bc39b3"
+    },
+    "attribution_url_digest": {
+      "train": "513f1899fcce4906329a4bfc8b489b56e33c32da9af9bca18195ebfd4cd29f3b",
+      "val": "3b9d3e9fa140001d03493152495eb97bf44317c16c0ebb0320965c17c2453e58"
+    },
+    "train_repos": 139,
+    "val_repos": 37,
+    "repo_overlap": 0,
+    "selected_true_repos": 19,
+    "max_true_rows_per_repo": 6,
+    "distractors_from_other_repos_distinct_records": true,
+    "n": 36,
+    "tiers": {
+      "go": 12,
+      "py": 12,
+      "java": 12
+    },
+    "candidate_chance": 0.2,
+    "all_distractors_same_language_kind_and_byte_length_after_indent_normalization": true,
+    "max_combined_bytes_BOS_EOS": 116,
+    "excluded": {
+      "no_four_matched_distractors": 537
+    },
+    "exact_normalized_selected_full_spans": 0,
+    "normalized_target_line_substring_count": 4,
+    "max_bounded_near_jaccard": 0.22580645161290322,
+    "mean_bounded_near_jaccard": 0.04527869942761635,
+    "rows_with_truncated_near_postings": 2,
+    "rows_digest": "0414a7623b23344cc8232617c2a0b171d2e97cf0eccbbfda7e69cbdfe55717b2",
+    "scope": "Held-out code-shaped lines from repo-disjoint original validation; true source continuation, not semantic correctness. Candidate choices matched exact byte length after copying prompt-compatible true indentation. Bounded shingle audit is not exhaustive."
+  },
+  "expression_overlap": {
+    "expression_stats": {
+      "dev_seed": 914083,
+      "sealed_seed_RESERVED": 914097,
+      "sealed_generated": false,
+      "context": 128,
+      "rows": 90,
+      "tiers": {
+        "medium": 30,
+        "hard": 30,
+        "easy": 30
+      },
+      "families": {
+        "nested_residue": 15,
+        "nested_linear": 15,
+        "branch_residue": 15,
+        "binary_select": 15,
+        "binary_shift": 15,
+        "branch_linear": 15
+      },
+      "correct_positions": {
+        "1": 18,
+        "3": 13,
+        "2": 24,
+        "0": 18,
+        "4": 17
+      },
+      "max_combined_bytes_including_BOS_EOS": 86,
+      "hidden_cases_per_task": 12,
+      "visible_cases_per_task": 3,
+      "candidate_chance": 0.2,
+      "rows_digest": "35b186782fcac60d5cacbb24738f336645f24b9a345d6919dfb1d8120f95f615"
+    },
+    "overlap_by_tier": {
+      "easy": {
+        "n": 30,
+        "exact_full_task_substring": 0,
+        "normalized_full_task_substring": 0,
+        "target_expression_raw_substring": 0,
+        "target_expression_normalized_substring": 0,
+        "bounded_near_full_span_ge_.8": 0,
+        "max_bounded_near_jaccard": 0.05063291139240506
+      },
+      "medium": {
+        "n": 30,
+        "exact_full_task_substring": 0,
+        "normalized_full_task_substring": 0,
+        "target_expression_raw_substring": 0,
+        "target_expression_normalized_substring": 0,
+        "bounded_near_full_span_ge_.8": 0,
+        "max_bounded_near_jaccard": 0.025974025974025976
+      },
+      "hard": {
+        "n": 30,
+        "exact_full_task_substring": 0,
+        "normalized_full_task_substring": 0,
+        "target_expression_raw_substring": 0,
+        "target_expression_normalized_substring": 0,
+        "bounded_near_full_span_ge_.8": 0,
+        "max_bounded_near_jaccard": 0.02197802197802198
+      }
+    },
+    "scope": "Checks original train-only corpus; generic expressions may overlap, no universal contamination guarantee."
+  }
+}

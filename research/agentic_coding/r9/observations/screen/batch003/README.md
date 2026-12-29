@@ -1,0 +1,9 @@
+# R9 incremental candidate results — batch 003
+
+Six newly completed real/workflow fits, exact reviewed source/data/count/sample pins and source-data post-rechecked. These are not a full family comparison or ranking: some matching workflow fits remain active, and the sealed semantic benchmark is not yet accessed. All models use fixed common R9 ~250k protocol with the same task-specific examples, updates/optimizer and context positions. Architecture-specific compute differs, times descriptive only.
+
+Real packed terminal macro/raw/minority correct (380): GDN decoupled43.785%/39.427%/126, tied43.697%/38.232%/133; NNT stack43.377%/44.205%/117; NNT grid4 42.809%/36.440%/124. Both GDN variants have identical parameter count and seeded tensors; differences at this stage small and one seed. NNT stack workflow code NLL2.24988, constrained action66.875%, completion CE0.53997, full/joint exact1/24. Pure Spinor real terminal retained in the aggregate-only record; matching workflow pending. Do not infer complete ranking before unseen evaluation.
+
+Separate canonical genuine repo-disjoint code-span DEV calibration: five equal-byte-length options, true source continuation Go2/12, Java4/12, Python3/12 (total9/36 vs uniform20%), free exact/valid0/8 per language (floor, do not rank). This is continuation selection, not semantic code repair. Dataset 139 train vs37 val repos disjoint; exact normalized full span matches0; generic target line substring overlap4/36 disclosed; bounded near-shingle check max.2258 not exhaustive. Synthetic expression dev overlap exact/normalized full+target0, bounded near checks documented in aggregate; no universal no-overlap claim. No final or code execution.
+
+Published terminal aggregates omit checkpoint/loss/timing traces, per-example predictions, record text, model weights, and local approval files. Source architecture modules/tests/dependencies byte-identical to reviewed files; provenance hashes retained.
