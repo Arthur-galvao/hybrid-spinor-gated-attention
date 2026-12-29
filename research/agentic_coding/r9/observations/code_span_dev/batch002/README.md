@@ -1,0 +1,3 @@
+# Additional actual code-span DEV diagnostics
+
+Same fixed 36 true source-continuation tasks, equal-length same-language/code-kind distractors, pinned attribution and code arrays, independently approved candidate checkpoint markers, no arbitrary execution. All five-option forced-choice scores: Jester mean8/36, GDN decoupled8/36, pure Spinor11/36; chance20% and canonical Transformer9/36. Wilson95 intervals retained. Free exact all0/24 and no terminated UTF8 lines for these three, floor not rankable. This is separate repository-disjoint code continuation selection, not semantic code repair. No tuning or sealed evaluation.

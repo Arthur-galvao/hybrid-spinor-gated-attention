@@ -137,3 +137,17 @@ Continuação genuína de código DEV, cinco alternativas, mesmos 36 spans de re
 | Jester extrema |6|
 
 Wilson 95% de 14/36 = 24,8%–55,1%; amostra pequena e demais intervalos largos. Todas as gerações livres exatas 0/24 (piso); linha UTF-8 terminada não equivale a sintaxe ou semântica correta. Resultado secundário, não ranking final nem reparo de código. [Relatórios e intervalos](r9/observations/code_span_dev/). Benchmark semântico selado ainda não gerado.
+
+### R9 — Lote 007: composições SSM/Delta/Spinor
+
+| Modelo ~250k | Macro real | NLL de código | Ação workflow | CE conclusão | Exato/24 |
+|---|---:|---:|---:|---:|---:|
+| Spinor×SSM seletivo |41,32%|2,21813|72,125%|.47177|3|
+| Spinor×SSM controle de leitura |39,92%|2,22417|74,00%|.50693|1|
+| Spinor Tangent |41,73%|2,23035|74,50%|.49433|2|
+| Loop + Spinor + SSM + Delta |40,87%|2,24681|90,50%|.29615|9|
+| Mesmo híbrido, correção aditiva |40,90%|2,29241|76,125%|.31389|11|
+
+Híbridos integrados 249.822 parâmetros, init idêntico dentro de cada tarefa, mesmos dados/posições. Exatos 9/24 e 11/24 vs Loop Transformer e Spinor+TALA 3/24; sinal forte no pequeno workflow sintético, mas macro real não supera controles. Correção delta melhora ação e CE frente à ablação, porém tem menos comandos completos. Não atribuir isoladamente a um bloco, não alegar ganho em código real ou velocidade. SSM seletivo vs controle 249.992 parâmetros, init idêntico, melhor conclusão exata e CE, pior ação workflow. [Lote 007 auditado](r9/observations/screen/batch007/) · [composição](r9/arch/COMPOSITION_PROTOCOL.md).
+
+Continuação genuína de código DEV adicional: Jester mean8/36, GDN decoupled8/36, Spinor puro11/36, GDN tied8/36, standalone GDN9/36. Todos geração livre exata0/24, seleção pequena/noisy, sem ranking. [Lote 002](r9/observations/code_span_dev/batch002/) · [lote 003](r9/observations/code_span_dev/batch003/). Avaliação semântica selada permanece pendente.
