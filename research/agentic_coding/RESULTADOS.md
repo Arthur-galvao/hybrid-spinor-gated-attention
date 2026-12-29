@@ -17,9 +17,12 @@
 | R4 | Reparo fechado (DSL, testes ocultos só na submissão) | 2/24 modelo vs7/24 random-repair, regra/oráculo24/24 | A loss baixa não significou reparo |
 | R4 | Inferência restrita por gramática/inventário, mesmo checkpoint | 2→7/24, 44→0 inválidos, custo posições3,93×, não supera random-repair | Ganho de scaffold, não de arquitetura |
 | R4 | Currículo 50/50 recuperação | Mesma verba: 0/24 vs clean2/24, inválidos152 vs44 | Rejeitado; argumentos/paths não resolvidos |
-| R4 | Pointer-copy aplicado a reparo fechado | 12/24 corretas vs vanilla2 e random-repair7; 0 inválidos; operações12/12, constantes0/12 | Melhor piloto de reparo; falta controle scrambled e replicação |
+| R4 | Pointer-copy aplicado a reparo fechado | Duas seeds: copy12/24 ambas, scrambled0/24 e9/24; 0 inválidos copy; operações12/12, constantes0/12 | Ganho direcional replicado em reparo fechado sintético; não SWE real |
 | R4 | Reativar dispatch esparso original top2 | Expert matmul 2× menos aritmética, paridade FP32/64; ranges de CPU incluem piora | Opcional; sem prova de ganho end-to-end ou GPU |
-| R5 | Causal pointer-generator para copiar argumentos | Duas seeds: cópia 40/48 exatas vs scrambled18/48; caminhos44/48 vs27; valores8/12 vs1. Mesmos 24 dev reaproveitados | Ganho de grounding replicado; técnica conhecida, escalar candidato |
+| R5 escala | Pointer-copy 249122→501090→1000002 | Exact 19/24 nos três; baselines vanilla3/5/4, CE muito menor; 500k melhor ação/CE | 250k preserva exatidão neste proxy: não aumentar tamanho só por tamanho |
+| R5 real | Transferência copy/scrambled em trajetórias HF | Macro20% nos três, copy arg CE2,427 vs scramble2,388 (pior) | Sem transferência a 300; teste mais longo de1200 em andamento |
+| R6 | Memória de cópia com kernel positivo | Estado teórico 8KiB/seq; exact19→14/24, valor4→0/6, ação melhora | Rejeitado como substituto de qualidade; hipótese de memória não demonstrada em GPU |
+| R5 | Causal pointer-generator para copiar argumentos | Duas seeds: cópia 40/48 exatas vs scrambled18/48; caminhos44/48 vs27; valores8/12 vs1. Mesmos 24 dev reaproveitados | Ganho de grounding replicado; técnica conhecida, escalada até1M preserva 19/24 |
 
 Links para detalhes e gráficos: [R1](r1/observations/), [R2](r2/observations/), [R3](r3/observations/), [R4](r4/observations/), [dispatch](r4/dispatch/), [tokenização](r3/tokenizer/REPORT.md).
 

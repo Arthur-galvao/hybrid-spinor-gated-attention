@@ -1,0 +1,6 @@
+# Optional CPU autocast compatibility reference
+Independent review of last-token pointer found that the pinned original Experts.forward fails under CPU BF16 autocast: residual/gate FP32 vs router softmax BF16, scatter requires same dtype. This experimental wrapper casts only the scatter source to the already selected original gate dtype; otherwise duplicates the original known function.
+
+After that fix, gated Spinor CellsV3 triggered a second mixed-dtype CPU failure at torch.linalg.cross(s,H), Float vs BFloat16. Optional reference wrapper disables autocast for the original cell computation and explicitly uses FP32 residual/state when stored cell params FP32. Outside autocast calls exact original method. It does not claim mixed stored-weight support, nor is it a fused or efficient kernel. It is a conservative correctness reference for future hardware profiling.
+
+Four local and four independent CPU tests: reproduce original experts BF16 failure; corrected experts finite forward/backward under BF16 autocast; full Transformer/base/gated finite forward/backward under CPU BF16 autocast with reference enabled; exact bitwise FP32 experts and gated model forward/grad parity, parameter/storage unchanged. CPU PyTorch2.7.1. No actual ROCm/Windows/RX7600/GPU testing and no speed/VRAM or BF16-vs-FP32 quality guarantee. Do not enable by default or change main.

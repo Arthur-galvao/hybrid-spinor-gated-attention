@@ -1,0 +1,30 @@
+{
+  "protocol": "R4 seed602 prospective dry sampler only, no model/optimizer",
+  "seed": 602,
+  "steps": 600,
+  "context": 256,
+  "batch": 4,
+  "counts": {
+    "steps": 600,
+    "records": 2400,
+    "processed_positions": 614400,
+    "valid_positions": 198407,
+    "completion_positions": 21447,
+    "action_positions": 2400,
+    "padding_positions": 415993,
+    "supervised_positions": 21447,
+    "aux_action_positions": 2400,
+    "action_targets": {
+      "R": 623,
+      "W": 614,
+      "T": 591,
+      "S": 572
+    },
+    "categories": {
+      "k": 1177,
+      "op": 1223
+    }
+  },
+  "unique_records": 2000,
+  "sample_digest": "8f87ed205e03e91a62f6517cb72b8776fdc4d2e924195c7ba4d4dc526aa5a539"
+}
