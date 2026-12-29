@@ -214,3 +214,19 @@ Novo teste sintético **de linguagem simples**, vocab260/126 palavras ativas, 20
 | LFM mini + Spinor |58 (15,76%)|141 (38,32%)|5|1.436124|
 
 Transformer/Hybrid: concordância40/80 vs37/80, atributo78 vs48, curto79 vs42, atraso89/128 vs16/128; templates inéditos120/184 vs55/184. Delay4 ainda difícil. Mini-LFM correto Conv→SWA→Conv→GQA, +Spinor residual mantendo ambas atenções, 249.856/249.936 parâmetros; melhora CE alvo e forçado mas reduz exato irrestrito e livre, ambos atrasos16/128. Uma seed, orçamento muito pequeno, não superioridade geral. [Protocolo e fontes](r9/language/) · [baseline, gráficos e curvas](r9/observations/language/baseline001/) · [mini-LFM e gráficos](r9/observations/language/mini002/). Cinco variantes corrigidas 3:1/6:1/9:1 e ramos média/consenso (três transformações Spinor independentes, ciclo LFM preservado, 250.096 parâmetros) em execução no mesmo protocolo; não são os modelos conv-only anteriores. Nenhum teste final aberto.
+
+### R12 — Proporções e ramos corrigidos, linguagem simples
+
+Cinco variantes mantêm as quatro camadas LFM (Conv/SWA/Conv/GQA) e três transformações Spinor independentes, com repetição de ciclos ou ramos paralelos. Exatos250.096 parâmetros e init idêntico, mesmo orçamento e seed901.
+
+| Modelo corrigido | Primeiro token exato/368 | Forçado/368 | Livre/32 | CE alvo |
+|---|---:|---:|---:|---:|
+| 3:1 serial |61|120|9|1,60418|
+| 6:1 serial |70|145|10|1,55673|
+| 9:1 serial |60|136|7|1,47412|
+| 3×3 paralelo média |64|137|8|1,50836|
+| 3×3 paralelo consenso |78|148|11|1,55897|
+
+Consenso melhora discretamente acertos frente à média, mas piora CE e fica abaixo de mini-LFM sem Spinor (80/368 e12/32). Não há ganho monotônico por razão; delay4 permanece4/32 em cada um. Uma seed, orçamento de treino muito curto; não é conclusão geral sobre aprendizado ou coding. [Comparativo de nove modelos, métricas e cinco gráficos auditados](r9/observations/language/ratios003/).
+
+[NNT tri-híbrida corrigida](r9/arch/LFM3_TRICYCLE_PASSGRID_PROTOCOL.md): duas NNTs2×2 versus uma2×4, oito independentemente parametrizadas H, P2, cada Conv→SWA→3 transformações Spinor distintas→Conv→GQA. Exatos250.056 parâmetros, D32/FFN25 estreitos para manter orçamento; mesmo init entre topologias, atenção explícita em cada célula. Cinco testes independentes e B8×T64 shape finite RSS~513 MiB, não treino nem benchmark de velocidade. Gates básicos3:1 para as duas topologias aprovados. A etapa de gramática será seguida por controle de orçamento maior, separado da sessão300, e corpus público simples se disponível. Coding selado ainda pausado.

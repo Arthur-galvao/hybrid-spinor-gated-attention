@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "name": "nnt_tricycle_single_3to1",
+      "params": 250056,
+      "batch": 8,
+      "context": 64,
+      "warmup_seconds": 1.4342788249996374,
+      "measured_forward_backward_seconds": 1.303403313000672,
+      "process_peak_rss_mib": 512.93359375,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu",
+      "budget_meta_only": {
+        "16": {
+          "minimum_params_ffn1": 54136,
+          "fits_fixed_overhead": true,
+          "hidden_dim": 129,
+          "params": 250744,
+          "ffn_to_d": 8.0625
+        },
+        "32": {
+          "minimum_params_ffn1": 176328,
+          "fits_fixed_overhead": true,
+          "hidden_dim": 25,
+          "params": 250056,
+          "ffn_to_d": 0.78125
+        },
+        "48": {
+          "minimum_params_ffn1": 390696,
+          "fits_fixed_overhead": false
+        }
+      },
+      "memory_available_before_mib": 6883.6484375,
+      "min_observed_available_mib": 6033.53515625
+    },
+    {
+      "name": "nnt_tricycle_multi_3to1",
+      "params": 250056,
+      "batch": 8,
+      "context": 64,
+      "warmup_seconds": 1.0616126059994713,
+      "measured_forward_backward_seconds": 1.06072740000036,
+      "process_peak_rss_mib": 512.66796875,
+      "finite": true,
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "torch": "2.7.1+cpu",
+      "budget_meta_only": {
+        "16": {
+          "minimum_params_ffn1": 54136,
+          "fits_fixed_overhead": true,
+          "hidden_dim": 129,
+          "params": 250744,
+          "ffn_to_d": 8.0625
+        },
+        "32": {
+          "minimum_params_ffn1": 176328,
+          "fits_fixed_overhead": true,
+          "hidden_dim": 25,
+          "params": 250056,
+          "ffn_to_d": 0.78125
+        },
+        "48": {
+          "minimum_params_ffn1": 390696,
+          "fits_fixed_overhead": false
+        }
+      },
+      "memory_available_before_mib": 6370.02734375,
+      "min_observed_available_mib": 5972.015625
+    }
+  ],
+  "stopped": null,
+  "headroom_mib": 2048,
+  "admission_mib": 3584,
+  "note": "Fresh process CPU random token fwd/back B8\u00d764, one warmup and one timed pass, no data/optimizer/fit. Shared CPU descriptive only."
+}
