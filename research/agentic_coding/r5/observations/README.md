@@ -32,3 +32,23 @@ Both pointer arms 249,122 parameters, initial state bitwise paired, same exact p
 | Grammar | 24/24 | 24/24 |
 
 Copy byte identity strongly improves argument grounding vs scrambled, +13/24 exact, despite scrambled slight action advantage. Real code loss similar and copy slightly better vs scrambled. Still toy workflow dev, one seed, 24 exact cases and below matched rule heuristic21/24. No robust inference or novelty, true R4 closed loop and seed402 replication are next. Direct prior art: Copy-Paste Language Models (Godey & Artzi, Oct 2026) and earlier code/copy work, see literature.md. Disentangle identity vs geometry (base Spinor with copy compared matched scrambled) before claiming Hybrid Spinor-specific gain.
+
+## Seed402 replication
+Second complete seed, reverse run order, frozen protocol/no retuning. Independently precommitted sample digest3f99e93038c88c8ac3842f17224bcaafa69928809c7d111dc8f8195bc1024207, processed614400, code307200, workflow valid174115/completion24016/actions2400/padding133085, unique supervised331216+2400aux. Same 249122 registered params, same states and inputs within matched pair.
+
+| Metric | Scrambled | Copy |
+|---|---:|---:|
+| Code NLL | 2.365057 | 2.415285 |
+| Completion NLL | 0.302959 | 0.085515 |
+| Action NLL | 0.404673 | 0.340443 |
+| Unrestricted action | 648/800 | 657/800 |
+| Exact | 12/24 | 21/24 |
+| Correct path | 15/24 | 22/24 |
+| Revision | 16/19 | 17/19 |
+| Value | 1/6 | 4/6 |
+| Joint args | 12/24 | 21/24 |
+| Grammar | 24/24 | 23/24 |
+
+Two matched seeds: exact **18/48→40/48** (same 24 dev records reused; not 48 independent tasks), path27/48→44/48, value1/12→8/12. Replicated argument grounding gain, but seed402 code NLL +2.12% and no general action advantage guaranteed. R5 seed402 copy matches strong heuristic's exact21/24 on dev; no final/SWE correctness, known pointer generator mechanism. Candidate to test larger 501090 and 1000002 parameter pointer at same budget and within other backbone; no optimal claim.
+
+Base Spinor plus copy first seed401 actual 250093 params: code NLL2.24475, action73.75%, exact16/24, path20/24, value4/6, completion.12667; compared to prior vanilla base Spinor exact3/24. Matched scrambled Spinor still running; no claim control or superiority over Transformer copy (19/24). 

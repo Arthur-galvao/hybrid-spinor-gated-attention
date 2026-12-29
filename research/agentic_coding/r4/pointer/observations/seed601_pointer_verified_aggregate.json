@@ -1,0 +1,361 @@
+{
+  "schema": "repair_r4_pointer_matched_summary_v1",
+  "cases": 24,
+  "sample_digest": "0f5729ae98c5c4a040d88c9d033f2a5e474cf887efdccffa6a2017cc2e5bca04",
+  "counts": {
+    "steps": 600,
+    "records": 2400,
+    "processed_positions": 614400,
+    "valid_positions": 200596,
+    "completion_positions": 21120,
+    "action_positions": 2400,
+    "padding_positions": 413804,
+    "supervised_positions": 21120,
+    "aux_action_positions": 2400,
+    "action_targets": {
+      "R": 590,
+      "W": 581,
+      "T": 609,
+      "S": 620
+    },
+    "categories": {
+      "op": 1173,
+      "k": 1227
+    }
+  },
+  "clean": {
+    "params": 249681,
+    "train_seconds": 142.4435550260032,
+    "eval_seconds": 9.863391530000172,
+    "median_positions_s": 5226.986988959199,
+    "last20_loss": 0.11517271216289374,
+    "dev": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 0.08333333333333333,
+        "hidden_pass_rate_conditional_submit": 0.08333333333333333,
+        "exact_patch_rate": 0.08333333333333333,
+        "mean_steps": 4.583333333333333,
+        "mean_invalid_commands": 1.8333333333333333,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 0.0,
+          "hidden_pass_rate_conditional_submit": 0.0,
+          "exact_patch_rate": 0.0,
+          "mean_steps": 4.5,
+          "mean_invalid_commands": 1.6666666666666667,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 0.16666666666666666,
+          "hidden_pass_rate_conditional_submit": 0.16666666666666666,
+          "exact_patch_rate": 0.16666666666666666,
+          "mean_steps": 4.666666666666667,
+          "mean_invalid_commands": 2.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        }
+      }
+    },
+    "generation": {
+      "overall": {
+        "counts": {
+          "newline": 83,
+          "attempted": 110,
+          "syntactic_valid": 83,
+          "malformed": 27
+        },
+        "attempted": 110,
+        "terminated_valid_command_rate": 0.7545454545454545,
+        "token_limit_rate": 0.0,
+        "invalid_generation_rate": 0.24545454545454545
+      },
+      "by_category": {
+        "k": {
+          "counts": {
+            "newline": 42,
+            "attempted": 54,
+            "syntactic_valid": 42,
+            "malformed": 12
+          },
+          "attempted": 54,
+          "terminated_valid_command_rate": 0.7777777777777778,
+          "token_limit_rate": 0.0,
+          "invalid_generation_rate": 0.2222222222222222
+        },
+        "op": {
+          "counts": {
+            "newline": 41,
+            "attempted": 56,
+            "syntactic_valid": 41,
+            "malformed": 15
+          },
+          "attempted": 56,
+          "terminated_valid_command_rate": 0.7321428571428571,
+          "token_limit_rate": 0.0,
+          "invalid_generation_rate": 0.26785714285714285
+        }
+      }
+    }
+  },
+  "pointer": {
+    "params": 249122,
+    "train_seconds": 166.7028617870019,
+    "eval_seconds": 9.099620100000266,
+    "median_positions_s": 4550.720355927789,
+    "last20_loss": 0.019457052375219063,
+    "dev": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 0.5,
+        "hidden_pass_rate_conditional_submit": 0.5,
+        "exact_patch_rate": 0.5,
+        "mean_steps": 4.0,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 0.0,
+          "hidden_pass_rate_conditional_submit": 0.0,
+          "exact_patch_rate": 0.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 1.0,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 1.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        }
+      }
+    },
+    "generation": {
+      "overall": {
+        "counts": {
+          "newline": 96,
+          "attempted": 96,
+          "syntactic_valid": 96
+        },
+        "attempted": 96,
+        "terminated_valid_command_rate": 1.0,
+        "token_limit_rate": 0.0,
+        "invalid_generation_rate": 0.0
+      },
+      "by_category": {
+        "k": {
+          "counts": {
+            "newline": 48,
+            "attempted": 48,
+            "syntactic_valid": 48
+          },
+          "attempted": 48,
+          "terminated_valid_command_rate": 1.0,
+          "token_limit_rate": 0.0,
+          "invalid_generation_rate": 0.0
+        },
+        "op": {
+          "counts": {
+            "newline": 48,
+            "attempted": 48,
+            "syntactic_valid": 48
+          },
+          "attempted": 48,
+          "terminated_valid_command_rate": 1.0,
+          "token_limit_rate": 0.0,
+          "invalid_generation_rate": 0.0
+        }
+      }
+    }
+  },
+  "absolute_hidden_pass_delta": 0.4166666666666667,
+  "baseline_same_cases": {
+    "privileged_oracle": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 1.0,
+        "hidden_pass_rate_conditional_submit": 1.0,
+        "exact_patch_rate": 1.0,
+        "mean_steps": 4.0,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 1.0,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 1.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 1.0,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 1.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        }
+      }
+    },
+    "public_rule": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 1.0,
+        "hidden_pass_rate_conditional_submit": 1.0,
+        "exact_patch_rate": 1.0,
+        "mean_steps": 4.0,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 1.0,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 1.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 1.0,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 1.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        }
+      }
+    },
+    "uniform_random": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 0.9583333333333334,
+        "hidden_pass_rate_at_submit": 0.041666666666666664,
+        "hidden_pass_rate_conditional_submit": 0.043478260869565216,
+        "exact_patch_rate": 0.041666666666666664,
+        "mean_steps": 4.25,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 1.4583333333333333,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.041666666666666664
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 0.0,
+          "hidden_pass_rate_conditional_submit": 0.0,
+          "exact_patch_rate": 0.0,
+          "mean_steps": 4.166666666666667,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 0.9166666666666666,
+          "hidden_pass_rate_at_submit": 0.08333333333333333,
+          "hidden_pass_rate_conditional_submit": 0.09090909090909091,
+          "exact_patch_rate": 0.08333333333333333,
+          "mean_steps": 4.333333333333333,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.9166666666666667,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.08333333333333333
+        }
+      }
+    },
+    "random_repair": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 0.2916666666666667,
+        "hidden_pass_rate_at_submit": 0.2916666666666667,
+        "hidden_pass_rate_conditional_submit": 1.0,
+        "exact_patch_rate": 0.2916666666666667,
+        "mean_steps": 9.458333333333334,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 4.041666666666667,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.7083333333333334
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 0.5,
+          "hidden_pass_rate_at_submit": 0.5,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 0.5,
+          "mean_steps": 8.666666666666666,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 3.5833333333333335,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.5
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 0.08333333333333333,
+          "hidden_pass_rate_at_submit": 0.08333333333333333,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 0.08333333333333333,
+          "mean_steps": 10.25,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 4.5,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.9166666666666666
+        }
+      }
+    }
+  },
+  "note": "Known pointer copy mechanism; matched clean data, sampled tensors, seed, processed budget, approximate parameter count, not FLOPs. Single-seed synthetic DEV result only, no raw/final or real coding claim."
+}
