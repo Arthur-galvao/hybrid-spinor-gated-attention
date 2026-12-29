@@ -1,0 +1,75 @@
+{
+  "note": "Meta construction only; no train, allocated model weights, GPU or quality claims. FP32 weights+grad+2 Adam moments only, excludes activations and workspace. Width-only scaling not optimum.",
+  "models": {
+    "transformer": {
+      "params": 249988609,
+      "delta_pct": -0.004556399999999794,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9312801398336887,
+      "weights_grad_adam_fp32_gib": 3.725120559334755
+    },
+    "plain_transformer": {
+      "params": 249999360,
+      "delta_pct": -0.00025599999999847967,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9313201904296875,
+      "weights_grad_adam_fp32_gib": 3.72528076171875
+    },
+    "spinor": {
+      "params": 250008727,
+      "delta_pct": 0.003490799999994465,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9313550852239132,
+      "weights_grad_adam_fp32_gib": 3.7254203408956528
+    },
+    "spinor_gated": {
+      "params": 250006307,
+      "delta_pct": 0.002522799999993275,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9313460700213909,
+      "weights_grad_adam_fp32_gib": 3.7253842800855637
+    },
+    "spinor_delta": {
+      "params": 250007083,
+      "delta_pct": 0.0028332000000075297,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9313489608466625,
+      "weights_grad_adam_fp32_gib": 3.72539584338665
+    },
+    "spinor_additive": {
+      "params": 250007083,
+      "delta_pct": 0.0028332000000075297,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9313489608466625,
+      "weights_grad_adam_fp32_gib": 3.72539584338665
+    },
+    "dual_history": {
+      "params": 249997091,
+      "delta_pct": -0.001163599999998155,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9313117377460003,
+      "weights_grad_adam_fp32_gib": 3.725246950984001
+    },
+    "dual_shift": {
+      "params": 249997091,
+      "delta_pct": -0.001163599999998155,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9313117377460003,
+      "weights_grad_adam_fp32_gib": 3.725246950984001
+    },
+    "no_spinor_delta": {
+      "params": 250003977,
+      "delta_pct": 0.0015907999999953404,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9313373900949955,
+      "weights_grad_adam_fp32_gib": 3.725349560379982
+    },
+    "no_spinor_additive": {
+      "params": 250003977,
+      "delta_pct": 0.0015907999999953404,
+      "d_model": 1536,
+      "weights_fp32_gib": 0.9313373900949955,
+      "weights_grad_adam_fp32_gib": 3.725349560379982
+    }
+  }
+}

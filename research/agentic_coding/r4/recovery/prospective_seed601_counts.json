@@ -1,0 +1,27 @@
+{
+  "protocol": "prospective dry sampler only, no optimizer/model",
+  "seed": 601,
+  "steps": 600,
+  "batch": 4,
+  "context": 256,
+  "counts": {
+    "records": 2400,
+    "valid_positions": 227757,
+    "completion_positions": 21100,
+    "action_positions": 2400,
+    "record_type_clean": 1202,
+    "action_W": 564,
+    "category_op": 1169,
+    "action_S": 597,
+    "category_k": 1231,
+    "action_R": 646,
+    "action_T": 593,
+    "record_type_recovery": 1198,
+    "processed_positions": 614400,
+    "padding_positions": 386643,
+    "unique_records": 2205,
+    "aux_action_positions": 2400,
+    "supervised_positions": 21100
+  },
+  "note": "Same processed budget as clean baseline; supervision counts differ slightly and must report actual values."
+}

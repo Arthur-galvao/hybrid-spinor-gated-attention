@@ -1,0 +1,73 @@
+{
+  "source": "repair_r4_recovery",
+  "origin": "repair_r4 existing train only; no dev/final task/trace opened",
+  "source_hashes": {
+    "train_oracle.jsonl": "a8d4d49fc063b69e06bbf75d8b86f398fed2c0eeb8eeaa1c535bfbcf8848de88",
+    "train_oracle.npy": "1a456bf0596a6ca3f06362c40c001423d8efda5a41520042056f7d0656fa8c0a",
+    "baseline_stats.json": "a0c8afb713222723e7a958d6662d95cc9456ea4b1ac7537d4a4740cd5f5e78dd",
+    "private_train_tasks.jsonl": "553669f5618065b4fbcaafc06b5f7db0506b7ff3eca9a498f3616fbb6e077c73",
+    "task_stats.json": "bf979ac43e3e706958c70583f63b3303ba18732e7bdbed9dccd2981ec9a73a8d"
+  },
+  "context": 256,
+  "fixed_target_reserve": 32,
+  "train_tasks": 1600,
+  "candidate_recovery_pool": 17600,
+  "context_filtered_records": {},
+  "records": 12800,
+  "record_type_counts": {
+    "clean": 6400,
+    "recovery": 6400
+  },
+  "actions": {
+    "T": 3200,
+    "R": 3200,
+    "S": 3200,
+    "W": 3200
+  },
+  "category_counts": {
+    "k": 6400,
+    "op": 6400
+  },
+  "scenario_counts": {
+    "invalid_read": 2402,
+    "invalid_write_failed_test": 2396,
+    "wrong_edit_failed_test": 1602
+  },
+  "scenario_action_counts": {
+    "invalid_read:R": 800,
+    "invalid_read:S": 534,
+    "invalid_read:T": 534,
+    "invalid_read:W": 534,
+    "invalid_write_failed_test:R": 800,
+    "invalid_write_failed_test:S": 532,
+    "invalid_write_failed_test:T": 532,
+    "invalid_write_failed_test:W": 532,
+    "wrong_edit_failed_test:S": 534,
+    "wrong_edit_failed_test:T": 534,
+    "wrong_edit_failed_test:W": 534
+  },
+  "record_type_action_category": {
+    "clean:R:k": 800,
+    "clean:R:op": 800,
+    "clean:S:k": 800,
+    "clean:S:op": 800,
+    "clean:T:k": 800,
+    "clean:T:op": 800,
+    "clean:W:k": 800,
+    "clean:W:op": 800,
+    "recovery:R:k": 800,
+    "recovery:R:op": 800,
+    "recovery:S:k": 800,
+    "recovery:S:op": 800,
+    "recovery:T:k": 800,
+    "recovery:T:op": 800,
+    "recovery:W:k": 800,
+    "recovery:W:op": 800
+  },
+  "max_prompt_bytes": 142,
+  "max_recovery_prompt_bytes": 142,
+  "tokens": 1231455,
+  "array_sha256": "68b8cb80428203761368be19d1ff18fd4c5d5f8d018e2b9c537acbb076ba3ff6",
+  "jsonl_sha256": "f1018bcf18e6e9e6adedad44464c6a079e0960af4183f547732a161f87eb0b57",
+  "note": "Novice invalid path/wrong edit/failed test events only in prior observations. Teacher public rule, no hidden/gold input. Successful clean and recovery records exactly 50/50; matching sampler/training schedule required for future compare. No training performed."
+}

@@ -1,0 +1,41 @@
+{
+  "protocol": "dry deterministic sampler; no model/optimizer",
+  "source": "repair_r4_recovery",
+  "seed": 601,
+  "steps": 600,
+  "batch": 4,
+  "context": 256,
+  "counts": {
+    "steps": 600,
+    "records": 2400,
+    "processed_positions": 614400,
+    "valid_positions": 227757,
+    "completion_positions": 21100,
+    "action_positions": 2400,
+    "padding_positions": 386643,
+    "supervised_positions": 21100,
+    "aux_action_positions": 2400,
+    "action_targets": {
+      "R": 646,
+      "W": 564,
+      "T": 593,
+      "S": 597
+    },
+    "categories": {
+      "op": 1169,
+      "k": 1231
+    },
+    "record_types": {
+      "clean": 1202,
+      "recovery": 1198
+    },
+    "scenarios": {
+      "none": 1202,
+      "wrong_edit_failed_test": 294,
+      "invalid_write_failed_test": 476,
+      "invalid_read": 428
+    }
+  },
+  "unique_records": 2205,
+  "sample_digest": "d7f45f14353e2bcba1a256cbeed091cdedeeacc40ff45736cbe3dee9c13f2b04"
+}

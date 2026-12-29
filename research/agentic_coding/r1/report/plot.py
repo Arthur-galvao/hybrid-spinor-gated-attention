@@ -57,7 +57,7 @@ bar(axs[1,0],'unrestricted','Primeiro byte sem restrição','Ação correta no v
 bar(axs[1,1],'throughput','Throughput de treino CPU','Posições de byte/s (↑)')
 fig.suptitle(f'Hybrid Spinor · R1 | Triagem em ~250 mil parâmetros ({len(rows)}/21)',fontsize=21,fontweight='bold',x=.04,ha='left',y=.97)
 fig.text(.04,.92,'CodeSearchNet MIT + proxy sintético · 102.400 posições por execução · média, mínimo/máximo e seeds individuais',fontsize=11,color='#334155')
-fig.text(.04,.022,'Triagem subtreinada, não benchmark SWE. Throughput em CPU compartilhada, não VRAM/GPU. Acurácia restrita ≠ execução de ferramentas. Barras: média; traços: min–max.',fontsize=9,color='#475569')
+fig.text(.04,.022,'Triagem subtreinada, não SWE. Timing CPU descritivo, co-runs após 9/21; não GPU/VRAM. Ação restrita ≠ execução. Barras: média; traços: min–max.',fontsize=9,color='#475569')
 fig.subplots_adjust(left=.18,right=.97,top=.86,bottom=.10,wspace=.46,hspace=.52)
 fig.savefig(output/'r1_comparacao.png',dpi=120);plt.close(fig)
 print(output/'r1_comparacao.png')

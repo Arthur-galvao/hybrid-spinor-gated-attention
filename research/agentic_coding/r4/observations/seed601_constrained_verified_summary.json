@@ -1,0 +1,81 @@
+{
+  "cases": 24,
+  "unrestricted": {
+    "tasks": 24,
+    "submit_rate": 1.0,
+    "hidden_pass_rate_at_submit": 0.08333333333333333,
+    "hidden_pass_rate_conditional_submit": 0.08333333333333333,
+    "exact_patch_rate": 0.08333333333333333,
+    "mean_steps": 4.583333333333333,
+    "mean_invalid_commands": 1.8333333333333333,
+    "mean_tests": 1.0,
+    "step_limit_rate": 0.0,
+    "context_limit_rate": 0.0
+  },
+  "constrained": {
+    "tasks": 24,
+    "submit_rate": 1.0,
+    "hidden_pass_rate_at_submit": 0.2916666666666667,
+    "hidden_pass_rate_conditional_submit": 0.2916666666666667,
+    "exact_patch_rate": 0.2916666666666667,
+    "mean_steps": 4.0,
+    "mean_invalid_commands": 0.0,
+    "mean_tests": 1.0,
+    "step_limit_rate": 0.0,
+    "context_limit_rate": 0.0
+  },
+  "paired": {
+    "both_pass": 2,
+    "unrestricted_only": 0,
+    "constrained_only": 5,
+    "both_fail": 17
+  },
+  "paired_exact_mcnemar_p_descriptive": 0.0625,
+  "compute_ratios": {
+    "wall_seconds": 2.2015230651629483,
+    "model_calls": 0.21262458471760798,
+    "processed_positions": 3.928337827758334
+  },
+  "unrestricted_compute": {
+    "model_calls": 903,
+    "processed_positions": 69716,
+    "wall_seconds": 8.710759672000222,
+    "command_counts": {
+      "newline": 83,
+      "attempted": 110,
+      "syntactic_valid": 83,
+      "malformed": 27
+    },
+    "candidate_compute": {}
+  },
+  "constrained_compute": {
+    "model_calls": 192,
+    "processed_positions": 273868,
+    "wall_seconds": 19.176938332999725,
+    "command_counts": {
+      "candidate_selected": 96,
+      "attempted": 96,
+      "syntactic_valid": 96
+    },
+    "candidate_compute": {
+      "candidates_scored": 1512,
+      "candidate_target_tokens": 18636,
+      "candidate_batch_positions": 136934,
+      "prefix_check_positions": 136934,
+      "legal_candidates": 1512
+    }
+  },
+  "same_case_random_repair": {
+    "tasks": 24,
+    "submit_rate": 0.2916666666666667,
+    "hidden_pass_rate_at_submit": 0.2916666666666667,
+    "hidden_pass_rate_conditional_submit": 1.0,
+    "exact_patch_rate": 0.2916666666666667,
+    "mean_steps": 9.458333333333334,
+    "mean_invalid_commands": 0.0,
+    "mean_tests": 4.041666666666667,
+    "step_limit_rate": 0.0,
+    "context_limit_rate": 0.7083333333333334
+  },
+  "note": "Small dev-only paired inference scaffolding experiment, no architecture or final claim."
+}

@@ -1,0 +1,29 @@
+# Hybrid Spinor — resultados de pesquisa para agentic coding
+
+**Ainda não existe uma arquitetura comprovadamente vencedora nem um modelo treinado capaz de resolver tarefas reais de programação.** Resultados em CPU, comparação controlada por seeds/dados quando indicada, nenhuma avaliação final usada para seleção. O objetivo é eliminar hipóteses fracas e encontrar ganhos empíricos antes de escalar.
+ 
+## O que já foi medido
+| Etapa | Intervenção | Evidência | Decisão |
+|---|---|---|---|
+| R1 | Sete variantes ~250k (Transformer, base Spinor, gated, local, hybrid, selective, FiLM) | 21/21 treinos, todas as 18 comparações Spinor pareadas com NLL menor; todos 0/24 exatos por run | Pareto descritivo: Transformer, base e local; não escolher por NLL isolada |
+| R2 | Loss completion + ação, sem mudança da arquitetura | Proxy fácil, 2 seeds: ação irrestrita 63,50%→100%, conclusão 19/48→24/48 | Confirmado efeito no proxy explícito, não capacidade de coding |
+| R2 real | Mesma loss em trajetórias de reparo reais HF | Ação irrestrita 9/837→457/837, igual à maioria; macro20% | Não transferiu para decisão real |
+| R2 ponderado | CE auxiliar ponderada por frequência inversa | Macro20→21,02% em duas seeds, NLL e acurácia global piores | Rejeitado como avanço importante |
+| R2 amostragem | Classe uniforme, registro de treino uniforme | Macro20→27,76%, raw54,60→30,70%, apenas duas minoritárias melhoraram | Rejeitado sob gate; sem retuning |
+| R3 | Histórico causal e argumentos em workflow | Loss direcionada: ação40,38→67,75%, conclusão1/24→0/24 | Ação isoladamente insuficiente |
+| R3 | 600 passos, base Spinor vs Transformer | 76,125% vs74,5% ação; Spinor NLL código −3,49%, conclusão NLL pior; ambos3/24 exatas | Tradeoff, sem vencedor |
+| R3 escala | Transformer 249.681→499.185→1.001.121 parâmetros, 614.400 posições idênticas | Código NLL2,325→2,164→2,055; ação74,5→74,5→81,25%; conclusão3→5→4/24 | 1M real treinado; exact não monotônico; uma seed, sem superioridade robusta |
+| R3 tokenizer | BPE512 vs byte260 em código e traces reais dev | ~47% menos posições de código, workflow R3 −0,56% real; 4 braços: BPE512 untied BPC código −3,43%, workflow +7,58%, 0/24 exatas | Não promove agentic coding; tied piora nesta triagem |
+| R4 | Reparo fechado (DSL, testes ocultos só na submissão) | 2/24 modelo vs7/24 random-repair, regra/oráculo24/24 | A loss baixa não significou reparo |
+| R4 | Inferência restrita por gramática/inventário, mesmo checkpoint | 2→7/24, 44→0 inválidos, custo posições3,93×, não supera random-repair | Ganho de scaffold, não de arquitetura |
+| R4 | Currículo 50/50 recuperação | Mesma verba: 0/24 vs clean2/24, inválidos152 vs44 | Rejeitado; argumentos/paths não resolvidos |
+| R4 | Reativar dispatch esparso original top2 | Expert matmul 2× menos aritmética, paridade FP32/64; ranges de CPU incluem piora | Opcional; sem prova de ganho end-to-end ou GPU |
+| R5 | Causal pointer-generator para copiar argumentos | Cópia real 19/24 exatas vs vanilla3/24, path22/24 vs6; controle embaralhado 6/24 com mesmos parâmetros e seed | Sinal de grounding vs controle; técnica conhecida, replicar |
+
+Links para detalhes e gráficos: [R1](r1/observations/), [R2](r2/observations/), [R3](r3/observations/), [R4](r4/observations/), [dispatch](r4/dispatch/), [tokenização](r3/tokenizer/REPORT.md).
+
+## Escala
+Os testes de 500k e 1M são treinamento real, não só instanciamento. As dez arquiteturas com ~250M parâmetros foram **somente construídas em meta device** sem alocar pesos, não treinadas ([metadados](r5/scale/meta250m.json)). FP32 peso+gradiente+dois momentos Adam exigem ~3,73 GiB só de tensores de parâmetros/otimizador; exclui ativações, workspaces e dados. A execução atual usa CPU compartilhada. Treinar 250M substancialmente exige orçamento real de GPU e corpus ampliado, não extrapolar um smoke/contagem de parâmetros. Priorizar o menor modelo que melhora ação **e argumentos completos**, medir compute/bytes e depois dimensionar.
+
+## Proveniência
+Repositório original e main preservados. CodeSearchNet MIT e SWE-at-Scale pinados; registros, atributos, arrays, prompts, pesos/otimizadores e marcadores locais **não publicados**. Licenciamento histórico arquivo-a-arquivo de trajetórias ainda não plenamente verificado. Synthetic dev é proxy, final mantido fechado. Revisão independente e checagem de hashes; tempos compartilhados apenas descritivos. Resultados negativos são parte do processo, não ocultados.

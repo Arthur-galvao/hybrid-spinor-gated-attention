@@ -1,0 +1,336 @@
+{
+  "cases": 24,
+  "unrestricted": {
+    "all": {
+      "tasks": 24,
+      "submit_rate": 1.0,
+      "hidden_pass_rate_at_submit": 0.08333333333333333,
+      "hidden_pass_rate_conditional_submit": 0.08333333333333333,
+      "exact_patch_rate": 0.08333333333333333,
+      "mean_steps": 4.583333333333333,
+      "mean_invalid_commands": 1.8333333333333333,
+      "mean_tests": 1.0,
+      "step_limit_rate": 0.0,
+      "context_limit_rate": 0.0
+    },
+    "by_category": {
+      "k": {
+        "tasks": 12,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 0.0,
+        "hidden_pass_rate_conditional_submit": 0.0,
+        "exact_patch_rate": 0.0,
+        "mean_steps": 4.5,
+        "mean_invalid_commands": 1.6666666666666667,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      },
+      "op": {
+        "tasks": 12,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 0.16666666666666666,
+        "hidden_pass_rate_conditional_submit": 0.16666666666666666,
+        "exact_patch_rate": 0.16666666666666666,
+        "mean_steps": 4.666666666666667,
+        "mean_invalid_commands": 2.0,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      }
+    }
+  },
+  "constrained": {
+    "all": {
+      "tasks": 24,
+      "submit_rate": 1.0,
+      "hidden_pass_rate_at_submit": 0.2916666666666667,
+      "hidden_pass_rate_conditional_submit": 0.2916666666666667,
+      "exact_patch_rate": 0.2916666666666667,
+      "mean_steps": 4.0,
+      "mean_invalid_commands": 0.0,
+      "mean_tests": 1.0,
+      "step_limit_rate": 0.0,
+      "context_limit_rate": 0.0
+    },
+    "by_category": {
+      "k": {
+        "tasks": 12,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 0.0,
+        "hidden_pass_rate_conditional_submit": 0.0,
+        "exact_patch_rate": 0.0,
+        "mean_steps": 4.0,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      },
+      "op": {
+        "tasks": 12,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 0.5833333333333334,
+        "hidden_pass_rate_conditional_submit": 0.5833333333333334,
+        "exact_patch_rate": 0.5833333333333334,
+        "mean_steps": 4.0,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      }
+    }
+  },
+  "paired_hidden_pass": {
+    "both_pass": 2,
+    "unrestricted_only": 0,
+    "constrained_only": 5,
+    "both_fail": 17
+  },
+  "unrestricted_compute": {
+    "model_calls": 903,
+    "processed_positions": 69716,
+    "wall_seconds": 8.710759672000222,
+    "command_counts": {
+      "newline": 83,
+      "attempted": 110,
+      "syntactic_valid": 83,
+      "malformed": 27
+    },
+    "candidate_compute": {}
+  },
+  "constrained_compute": {
+    "model_calls": 192,
+    "processed_positions": 273868,
+    "wall_seconds": 19.176938332999725,
+    "command_counts": {
+      "candidate_selected": 96,
+      "attempted": 96,
+      "syntactic_valid": 96
+    },
+    "candidate_compute": {
+      "candidates_scored": 1512,
+      "candidate_target_tokens": 18636,
+      "candidate_batch_positions": 136934,
+      "prefix_check_positions": 136934,
+      "legal_candidates": 1512
+    }
+  },
+  "baseline_same_cases": {
+    "privileged_oracle": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 1.0,
+        "hidden_pass_rate_conditional_submit": 1.0,
+        "exact_patch_rate": 1.0,
+        "mean_steps": 4.0,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 1.0,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 1.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 1.0,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 1.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        }
+      }
+    },
+    "public_rule": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 1.0,
+        "hidden_pass_rate_at_submit": 1.0,
+        "hidden_pass_rate_conditional_submit": 1.0,
+        "exact_patch_rate": 1.0,
+        "mean_steps": 4.0,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 1.0,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.0
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 1.0,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 1.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 1.0,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 1.0,
+          "mean_steps": 4.0,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        }
+      }
+    },
+    "uniform_random": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 0.9583333333333334,
+        "hidden_pass_rate_at_submit": 0.041666666666666664,
+        "hidden_pass_rate_conditional_submit": 0.043478260869565216,
+        "exact_patch_rate": 0.041666666666666664,
+        "mean_steps": 4.25,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 1.4583333333333333,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.041666666666666664
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 1.0,
+          "hidden_pass_rate_at_submit": 0.0,
+          "hidden_pass_rate_conditional_submit": 0.0,
+          "exact_patch_rate": 0.0,
+          "mean_steps": 4.166666666666667,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.0,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.0
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 0.9166666666666666,
+          "hidden_pass_rate_at_submit": 0.08333333333333333,
+          "hidden_pass_rate_conditional_submit": 0.09090909090909091,
+          "exact_patch_rate": 0.08333333333333333,
+          "mean_steps": 4.333333333333333,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 1.9166666666666667,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.08333333333333333
+        }
+      }
+    },
+    "random_repair": {
+      "all": {
+        "tasks": 24,
+        "submit_rate": 0.2916666666666667,
+        "hidden_pass_rate_at_submit": 0.2916666666666667,
+        "hidden_pass_rate_conditional_submit": 1.0,
+        "exact_patch_rate": 0.2916666666666667,
+        "mean_steps": 9.458333333333334,
+        "mean_invalid_commands": 0.0,
+        "mean_tests": 4.041666666666667,
+        "step_limit_rate": 0.0,
+        "context_limit_rate": 0.7083333333333334
+      },
+      "by_category": {
+        "k": {
+          "tasks": 12,
+          "submit_rate": 0.5,
+          "hidden_pass_rate_at_submit": 0.5,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 0.5,
+          "mean_steps": 8.666666666666666,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 3.5833333333333335,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.5
+        },
+        "op": {
+          "tasks": 12,
+          "submit_rate": 0.08333333333333333,
+          "hidden_pass_rate_at_submit": 0.08333333333333333,
+          "hidden_pass_rate_conditional_submit": 1.0,
+          "exact_patch_rate": 0.08333333333333333,
+          "mean_steps": 10.25,
+          "mean_invalid_commands": 0.0,
+          "mean_tests": 4.5,
+          "step_limit_rate": 0.0,
+          "context_limit_rate": 0.9166666666666666
+        }
+      }
+    }
+  },
+  "schema": "repair_r4_constrained_paired_v1",
+  "source": "repair_r4",
+  "split": "dev",
+  "protocol": {
+    "context": 256,
+    "max_steps": 12,
+    "max_tokens": 32,
+    "cases": 24,
+    "case_seed": 4617,
+    "baseline_seed": 42017,
+    "threads": 1,
+    "score": "mean log probability of command UTF-8 bytes including newline and EOS",
+    "tie_break": "lexicographic command ascending",
+    "candidate_set": "all visible inventory files: R; W op each of 5; W k each of 4; T:all; S:all"
+  },
+  "source_pins": {
+    "source": "repair_r4_constrained_dev",
+    "protocol": {
+      "context": 256,
+      "max_steps": 12,
+      "max_tokens": 32,
+      "cases": 24,
+      "case_seed": 4617,
+      "baseline_seed": 42017,
+      "threads": 1,
+      "score": "mean log probability of command UTF-8 bytes including newline and EOS",
+      "tie_break": "lexicographic command ascending",
+      "candidate_set": "all visible inventory files: R; W op each of 5; W k each of 4; T:all; S:all"
+    },
+    "checkpoint_sha256": "f772db264094b81c54d4e9f9d663751374e97d8a376b3d755d4e8c9f40926146",
+    "prior_report_sha256": "2e726e01f0d9f4a242160e7c63e780c79ef6984709773e4e325a4854532756fd",
+    "decoder_source_sha256": "21932f05debcdc6cde9d17296e4be521987be1c1229c589ab313c5d6c30b3048",
+    "trainer_source_hashes": {
+      "r4/bench/train_repair.py": "1c5447693efe18453cd4b9e59c3ccc3fd5cd819f59ccb26c01b8a24500d2f5b0",
+      "r4/env/model_eval.py": "7635fae2c175dde014e9772f740573a0971a3cacd788c0f4af4497aaa918d6c2",
+      "r4/env/repair_env.py": "47476dd61e1edf18c8e34ddd876eef048df8781c701cd70d9f000fd61b5fc456",
+      "r4/env/generate_tasks.py": "8e415c12213795f6e7ba21aab46ce0ce1b9965f8619f5a54257a5c0df511347b",
+      "r4/env/policies.py": "7aa509b40f1ab1985f5604f0a74b52539cf560fcdd8e53ec5030a39b7546a8d2",
+      "r3/arch/models.py": "84c2d32e0614b5a3fe64223e8fbe9718d78103d673692d7b8332bc306c494891",
+      "r3/arch/models_r2.py": "1dc2f0cb336f4176c0b245d01c9615c8124776e04a4313d734db3b67d2d5db0d",
+      "r3/arch/models_r3.py": "50e5f3244277ced7734fb599afb77f429d3f1d2f4ebe1751296f33ee17d4b4c0",
+      "r3/arch/upstream/hybrid_attention_benchmark.py": "1806fc6b5e37dfd32d75ccf1a8031aafe68a70d0acc712e485f4496262fdf23c",
+      "r3/arch/upstream/nns.py": "0c6bf41c521c9d5c0bcf284c7f5ac017c2ee50251381e455aa2beec4aafc6567",
+      "r3/arch/upstream/nns_v3.py": "9a5c07f436c6c8675a6c223e76f2aa0bfbf037d4f852c3c437f2609ad4fe6ee1"
+    },
+    "expected_dev_hashes": {
+      "task_stats.json": "bf979ac43e3e706958c70583f63b3303ba18732e7bdbed9dccd2981ec9a73a8d",
+      "private_dev_tasks.jsonl": "59b8dfd58389866ff2b515344fbf9cb1344136193784c0ea7cc82fe863081583"
+    }
+  },
+  "approval_sha256": "00ce7ca73991d338329b7166b5dfbb957c88a5352cdd286a223a3ffd14c4c0c7",
+  "dev_hashes": {
+    "private_dev_tasks.jsonl": "59b8dfd58389866ff2b515344fbf9cb1344136193784c0ea7cc82fe863081583",
+    "task_stats.json": "bf979ac43e3e706958c70583f63b3303ba18732e7bdbed9dccd2981ec9a73a8d"
+  },
+  "note": "Same checkpoint/cases/budgets; constrained inference scaffolding intervention, not architecture or training. No final, no raw commands, no hidden state used by scorer."
+}
