@@ -230,3 +230,22 @@ Cinco variantes mantêm as quatro camadas LFM (Conv/SWA/Conv/GQA) e três transf
 Consenso melhora discretamente acertos frente à média, mas piora CE e fica abaixo de mini-LFM sem Spinor (80/368 e12/32). Não há ganho monotônico por razão; delay4 permanece4/32 em cada um. Uma seed, orçamento de treino muito curto; não é conclusão geral sobre aprendizado ou coding. [Comparativo de nove modelos, métricas e cinco gráficos auditados](r9/observations/language/ratios003/).
 
 [NNT tri-híbrida corrigida](r9/arch/LFM3_TRICYCLE_PASSGRID_PROTOCOL.md): duas NNTs2×2 versus uma2×4, oito independentemente parametrizadas H, P2, cada Conv→SWA→3 transformações Spinor distintas→Conv→GQA. Exatos250.056 parâmetros, D32/FFN25 estreitos para manter orçamento; mesmo init entre topologias, atenção explícita em cada célula. Cinco testes independentes e B8×T64 shape finite RSS~513 MiB, não treino nem benchmark de velocidade. Gates básicos3:1 para as duas topologias aprovados. A etapa de gramática será seguida por controle de orçamento maior, separado da sessão300, e corpus público simples se disponível. Coding selado ainda pausado.
+
+### R12 — Orçamento de 1.200 passos: aprendizado muda a comparação
+
+Treinos novos do zero, mesma inicialização e primeiras300 amostras/digests que respectivos modelos de300, agenda LR alongada; **não é continuação e não isola somente número de passos**. Mesmo corpus sintético, 136.575 alvos next-token válidos, 19.200 tokens-alvo, 614.400 posições processadas.
+
+| Modelo | Primeiro token exato/368 | Forçado/368 | Livre/32 | CE alvo |
+|---|---:|---:|---:|---:|
+| Loop Transformer |322|343|22|0,626829|
+| Hybrid Spinor original |306|326|23|0,682786|
+| LFM mini tri-híbrido |140|200|15|1,088784|
+| LFM mini + Spinor |220|267|17|1,241092|
+
+O Hybrid reduz a lacuna de acerto irrestrito para 16 casos e obtém 23/32 vs22/32 no conjunto livre. Atrasos: Transformer122/128 e Spinor106/128; atraso4 inédito26/32 e10/32. A inserção Spinor no mini-LFM ganha80 primeiros tokens e67 escolhas forçadas, mas CE pior; atrasos vistos94/96 vs9/96, atraso4 inédito0/32 vs5/32. O efeito de aprendizado na receita longa é importante, não vitória universal ou prova de generalização. [Curvas, gráfico curto/longo e detalhes](r9/observations/language/long005/).
+
+NNT tri-híbrida 3:1 corrigida, uma NNT2×4 vs duas2×2, exatamente250.056 parâmetros e mesmos dados em300 passos: 36/368 vs34/368 primeiro token,113/117 forçado,2/32 livres cada, CE1,5785/1,5020. Atraso16/128 cada, sem diferença clara. Aprendizado limitado neste orçamento; não há experimento longo NNT que prove subtreino. [Relatório e gráficos](r9/observations/language/nnt004/). Razões adicionais NNT ainda não executadas neste protocolo.
+
+### R13 — TinyStories, linguagem simples de corpus público (em treino)
+
+Dataset [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) versão fixada f54c09fd23315a6f9c86f9dc80f725de7d8f9c64, licença CDLA-Sharing-1.0. Seleção determinística com leitura parcial limitada (6,73 MB), 2.211 histórias ASCII train/240 DEV, 1.991.367 e216.152 bytes, sem duplicatas normalizadas completas nas amostras, janelas fixas dentro de uma história; fonte/arrays e protocolo aprovados. Quatro âncoras ~250k treinam do zero com mesma amostragem614.400 alvos next-byte,1200×B8×T64; BPC e diagnóstico de continuação lexical separado (não compreensão/geração semântica). A avaliação final de coding permanece pausada.

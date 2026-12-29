@@ -1,0 +1,5 @@
+# TinyStories ASCII-byte basic-language sanity (source/data provenance only)
+
+Pinned public official `roneneldan/TinyStories@f54c09fd23315a6f9c86f9dc80f725de7d8f9c64` CDLA-Sharing-1.0, bounded first2400 train and240 official validation rows, ASCII-only filtered, actual2211/240 retained stories and 1,991,367/216,152 ASCII chars. Exact/normalized sampled story dedup within/across train/dev, no global near-duplicate guarantee. Raw arrays local only. Fixed official DEV 240 one-story windows seed925401 (15360 next bytes); fixed 128 lexical word boundary continuation subset. No final generated/read.
+
+Independent separate from synthetic grammar: 1200 seed912 updates B8/T64,614400 actual ASCII next-byte labels, full V260 denominator, no BOS/EOS/PAD labels, AdamW/cosine fixed, story-uniform legal window sampler exact input/target digest. Heldout BPC and next-byte accuracy; word exact unrestricted lexical continuation with train most-frequent word baseline (not unique semantic target), no generated text logging. Independent architecture task gates, no training result claimed in this stage.
