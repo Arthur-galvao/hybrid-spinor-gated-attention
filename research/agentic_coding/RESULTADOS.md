@@ -281,3 +281,23 @@ Original Hybrid reduz BPC em0,67% frente a Transformer; mini family ~3,7–4%, i
 | Paralelo consenso | 1.893992 | 9253 | 13 |
 
 3:1 tem o menor BPC observado (−4,33% frente ao Transformer e −0,64% frente ao mini tri-hybrid), sem prova de superioridade robusta nem de causalidade isolada do Spinor. A ampliação 6:1/9:1 não melhora o BPC; consenso reduz BPC em 0,42% frente à média, mas piora palavras exatas. BPC é medida de previsão do próximo byte, não de competência semântica nem agentic coding. O controle mini tri-hybrid é mais rápido em CPU compartilhada; nenhum resultado de GPU. Resultados e arquivos conferidos independentemente, sem exemplos individuais, pesos ou final de código. Teste natural NNT3:1 nas duas malhas segue em separado, mantendo o orçamento de 250k.
+
+
+#### R13–R14 — fechamento da reavaliação de arquitetura em linguagem
+
+[Relatório consolidado com gráficos](r9/observations/CONSOLIDATED_REDO.md) · [avaliação cega](r9/observations/BLIND_RANKING.md) · [síntese de hipóteses da equipe](r9/arch/LATENT_BRANCH_RESEARCH_NETWORK.md).
+
+Todos os 15 treinos TinyStories terminados e auditados no mesmo orçamento (seed912, 614.400 bytes de treino, 15.360 bytes e 128 palavras de avaliação de desenvolvimento). Seis últimos braços:
+
+| Modelo | BPC ↓ | Bytes corretos /15360 | Palavra exata /128 | CPU s ref. |
+|---|---:|---:|---:|---:|
+| NNT única 2×4 |2.13564612|8685|16|1382.55|
+| NNT duas 2×2 |2.13707753|8713|15|1399.11|
+| HexODE inspirado, A/B separados |1.866359195|9378|18|189.51|
+| HexODE inspirado, sobrescrita B→A |1.861448781|9369|15|190.48|
+| HexODE H serial9 |1.873170563|9325|16|295.66|
+| HexODE H paralelo3×3 consenso|1.868504989|9366|14|259.57|
+
+NNTs aprendem mas não alcançam BPC do híbrido puro neste orçamento; comparação topológica mista e largura por célula reduzida. Core HexODE preserva atenção e transformações de representação; compara somente regra de roteamento com mesma inicialização e chamadas. Os dois melhoram BPC frente ao antigo 3:1 com mudanças de grafo/profundidade; a separação em si tem BPC ligeiramente pior (0,264%) e maiores acertos discretos. O paralelo tem BPC 0,249% menor que seu serial pareado e +41 bytes, mas −2 palavras; o contraste agrega organização paralela e fusão, não isola consenso. Tempo CPU compartilhado descritivo, sem garantia GPU / FLOPs iguais.
+
+O revisor final recebeu somente métricas anonimizadas, excluído das conversas da equipe: shortlist pragmática de replicação **HexODE separado, HexODE sobrescrita e mini tri-híbrido**. Não é ranking robusto; recomenda novas seeds antes de escala. O Jester sugeriu preservar sinais minoritários em contrastes latentes e a equipe identificou contraexemplo de cancelamento em três vetores a 120°; hipótese não testada, distinta da proposta de lanes do Arthur. Todos os treinos autorizados concluídos. JEPA, novos diagnósticos, NNT6/9 corrigidas, escala de linguagem e final de coding não foram realizados nesta etapa. R3/R5 anteriores 500k/1M foram realmente treinados em seus respectivos proxies; 250M somente construção meta, não treino. Esta etapa está encerrada. Arthur redirecionou a próxima investigação para células NNT mais enxutas com Spinor e estados latentes persistentes, sem LFM3, na R15; nenhuma evidência da nova etapa é alegada aqui.
