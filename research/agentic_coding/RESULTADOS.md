@@ -262,3 +262,22 @@ Dataset [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) ve
 | LFM mini + Spinor |1,8895080|9.247|13|
 
 Original Hybrid reduz BPC em0,67% frente a Transformer; mini family ~3,7–4%, inserção Spinor reduz0,26% frente ao mini controle mas −9 bytes e−2 palavras. Um pequeno ganho de loss, não superioridade robusta ou compreensão/coding. Maioria treino byte19,32%, palavra6/128. Tempos CPU compartilhada descritivos, sem alegação de aceleração. [Relatórios e gráficos auditados](r9/observations/tinystories/anchors001/). Cinco variantes corrigidas com razões/consenso entram no MESMO protocolo; sem treino final ou escala.
+
+
+#### R13 — nove arquiteturas corrigidas em linguagem simples (TinyStories)
+
+[Resultados e gráficos comparando as nove arquiteturas](r9/observations/tinystories/ratios002/README.md). Mesmo corpus público fixado, 1200 atualizações B8/T64, seed912, 614.400 alvos ASCII reais, 9.565 janelas únicas; validação fixa 15.360 bytes e 128 continuidades lexicais. Uma seed, parâmetros aproximadamente iguais, **não** FLOPs iguais.
+
+| Arquitetura | BPC ↓ | Bytes corretos /15360 | Palavra exata /128 |
+| --- | ---: | ---: | ---: |
+| Transformer | 1.967450 | 8997 | 12 |
+| Hybrid Spinor/TALA | 1.954253 | 9008 | 15 |
+| Mini LFM tri-hybrid | 1.894456 | 9256 | 15 |
+| Mini LFM + Spinor | 1.889508 | 9247 | 13 |
+| 3:1 | **1.882345** | **9260** | 17 |
+| 6:1 | 1.893605 | 9233 | 14 |
+| 9:1 serial | 1.893243 | 9259 | 17 |
+| Paralelo média | 1.901967 | 9219 | **19** |
+| Paralelo consenso | 1.893992 | 9253 | 13 |
+
+3:1 tem o menor BPC observado (−4,33% frente ao Transformer e −0,64% frente ao mini tri-hybrid), sem prova de superioridade robusta nem de causalidade isolada do Spinor. A ampliação 6:1/9:1 não melhora o BPC; consenso reduz BPC em 0,42% frente à média, mas piora palavras exatas. BPC é medida de previsão do próximo byte, não de competência semântica nem agentic coding. O controle mini tri-hybrid é mais rápido em CPU compartilhada; nenhum resultado de GPU. Resultados e arquivos conferidos independentemente, sem exemplos individuais, pesos ou final de código. Teste natural NNT3:1 nas duas malhas segue em separado, mantendo o orçamento de 250k.
