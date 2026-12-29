@@ -1,0 +1,282 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "R4 DEV closed-loop repair aggregate only",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "repair_r4_dev_v1"
+    },
+    "source": {
+      "const": "repair_r4"
+    },
+    "split": {
+      "const": "dev"
+    },
+    "tasks": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "context": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "steps": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "tokens_per_command": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        },
+        "fixed_context_reserve": {
+          "const": 32
+        }
+      },
+      "required": [
+        "context",
+        "steps",
+        "tokens_per_command",
+        "fixed_context_reserve"
+      ],
+      "additionalProperties": false
+    },
+    "selection": {
+      "type": "object",
+      "properties": {
+        "case_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "case_seed": {
+          "type": "integer"
+        },
+        "baseline_seed": {
+          "type": "integer"
+        },
+        "method": {
+          "enum": [
+            "all",
+            "fixed category-stratified"
+          ]
+        }
+      },
+      "required": [
+        "case_count",
+        "case_seed",
+        "baseline_seed",
+        "method"
+      ],
+      "additionalProperties": false
+    },
+    "model": {
+      "$ref": "#/$defs/groups"
+    },
+    "generation": {
+      "type": "object",
+      "properties": {
+        "overall": {
+          "$ref": "#/$defs/decode"
+        },
+        "by_category": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/decode"
+          }
+        }
+      },
+      "required": [
+        "overall",
+        "by_category"
+      ],
+      "additionalProperties": false
+    },
+    "baseline_same_cases": {
+      "type": "object",
+      "properties": {
+        "privileged_oracle": {
+          "$ref": "#/$defs/groups"
+        },
+        "public_rule": {
+          "$ref": "#/$defs/groups"
+        },
+        "uniform_random": {
+          "$ref": "#/$defs/groups"
+        },
+        "random_repair": {
+          "$ref": "#/$defs/groups"
+        }
+      },
+      "required": [
+        "privileged_oracle",
+        "public_rule",
+        "uniform_random",
+        "random_repair"
+      ],
+      "additionalProperties": false
+    },
+    "source_hashes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "score": {
+      "type": "object",
+      "properties": {
+        "tasks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "submit_rate": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "hidden_pass_rate_at_submit": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "hidden_pass_rate_conditional_submit": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "exact_patch_rate": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "step_limit_rate": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "context_limit_rate": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "mean_steps": {
+          "type": "number",
+          "minimum": 0
+        },
+        "mean_invalid_commands": {
+          "type": "number",
+          "minimum": 0
+        },
+        "mean_tests": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "tasks",
+        "submit_rate",
+        "hidden_pass_rate_at_submit",
+        "hidden_pass_rate_conditional_submit",
+        "exact_patch_rate",
+        "step_limit_rate",
+        "context_limit_rate",
+        "mean_steps",
+        "mean_invalid_commands",
+        "mean_tests"
+      ]
+    },
+    "groups": {
+      "type": "object",
+      "properties": {
+        "all": {
+          "$ref": "#/$defs/score"
+        },
+        "by_category": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/score"
+          }
+        }
+      },
+      "required": [
+        "all",
+        "by_category"
+      ],
+      "additionalProperties": false
+    },
+    "decode": {
+      "type": "object",
+      "properties": {
+        "counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "attempted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "terminated_valid_command_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "token_limit_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "invalid_generation_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "counts",
+        "attempted",
+        "terminated_valid_command_rate",
+        "token_limit_rate",
+        "invalid_generation_rate"
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "source",
+    "split",
+    "tasks",
+    "limits",
+    "selection",
+    "model",
+    "generation",
+    "baseline_same_cases",
+    "note"
+  ]
+}
