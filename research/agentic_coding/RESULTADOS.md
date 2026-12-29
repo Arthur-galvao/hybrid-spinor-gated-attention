@@ -51,3 +51,15 @@ Transformer de 249.681 parâmetros, seed701, inicialização idêntica, mesmos 2
 | Posições processadas | 465.600 | 1.080.000 |
 
 +10,59 pontos percentuais de macro recall, mas 2,32× posições de entrada, não iso-compute. Quatro de cinco classes melhoraram, O piorou. No T512, o TF-IDF clássico ainda supera o neural (macro 45,72% e raw 42,53%); maioria raw 54,60%. Revisão independente das oito matrizes de confusão, hashes, amostragem e controles. Uma seed, DEV reutilizado, sem promoção de arquitetura nem capacidade real. [Relatórios e gráfico de comparação](r7/observations/neural_context/) · [Protocolo](r7/bench/CONTEXT_ACTION_PROTOCOL.md). Próximo teste: escolher informação do histórico dentro do orçamento compacto, sem olhar resultados DEV para ajustar a seleção.
+
+## R8 — Compactação de contexto orientada ao histórico
+
+Política determinística única, pré-registrada antes de avaliar DEV: preservar começo da issue, último comando anterior e última observação visíveis em T512, com aliases locais e ordem cronológica, dentro do limite de bytes de cada prefixo T256 original. Não usa rótulo, ID da chamada-alvo, comando-alvo nem informação futura. Mesmos 3.348 registros train e 837 DEV; controles TF-IDF char+word treinados só em train, receita fixa.
+
+| Classificador | Macro recall | Acurácia global | Média bytes visíveis | Comando anterior reconhecido |
+|---|---:|---:|---:|---:|
+| T256 original | 30,52% | 34,65% | 185,03 | 22/837 |
+| T512 original | 45,72% | 42,53% | 430,62 | 395/837 |
+| Compactado no orçamento T256 | 49,63% | 45,28% | 145,63 | 395/837 |
+
+Macro +19,10 pp vs T256 e +3,91 pp vs T512; redução 39,40 bytes visíveis médios vs T256. Todos os registros compactados dentro do limite original. Maioria ainda superior em acurácia global (54,60%); W piora frente a T256. A revisão independente confirma dados restaurados byte a byte após reinício, métricas e cobertura sintática. Não é teste neural, generalização ou execução de comandos. [Relatórios, implementação e gráfico](r7/packing/). Próximo: comparar redes de ~250k (Transformer e Spinor) sob o mesmo protocolo e só aumentar para 500k/1M com evidência.
