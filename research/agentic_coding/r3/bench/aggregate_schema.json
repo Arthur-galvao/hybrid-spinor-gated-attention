@@ -1,0 +1,439 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "R3 workflow development aggregate only",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "workflow_r3_dev_v1"
+    },
+    "source": {
+      "const": "workflow_r3"
+    },
+    "split": {
+      "const": "dev"
+    },
+    "context": {
+      "enum": [
+        128,
+        256,
+        512
+      ]
+    },
+    "n": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "decoded_n": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "decode_limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 24
+    },
+    "decode_seed": {
+      "type": "integer"
+    },
+    "decode_selection": {
+      "enum": [
+        "all",
+        "fixed action/motif stratified"
+      ]
+    },
+    "overall": {
+      "$ref": "#/$defs/metric"
+    },
+    "groups": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/metric"
+          }
+        },
+        "motif_combination": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/metric"
+          }
+        },
+        "motif": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/metric"
+          }
+        },
+        "prompt_length_bytes": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/metric"
+          }
+        }
+      },
+      "required": [
+        "action",
+        "motif_combination",
+        "motif",
+        "prompt_length_bytes"
+      ],
+      "additionalProperties": false
+    },
+    "baseline_dev": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "last_event_action": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "last_event_exact": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "last_relevant_action": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "last_relevant_exact": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "oracle_exact": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "majority_action": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "balanced_random_action": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "baseline_decode_subset": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "last_event_action": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "last_event_exact": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "last_relevant_action": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "last_relevant_exact": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "n": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "metric": {
+      "type": "object",
+      "properties": {
+        "n": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "completion_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unrestricted_correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "constrained_correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "action_in_allowed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "decoded_n": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "grammar_valid": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "exact_completion": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "decoded_action_correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "path_correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "revision_applicable": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "revision_correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "value_applicable": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "value_correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "joint_argument_correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "completion_nll_sum": {
+          "type": "number",
+          "minimum": 0
+        },
+        "action_nll_sum": {
+          "type": "number",
+          "minimum": 0
+        },
+        "unrestricted_correct_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "constrained_correct_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "action_in_allowed_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "grammar_valid_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "exact_completion_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "decoded_action_correct_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "path_correct_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "revision_correct_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "value_correct_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "joint_argument_correct_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "completion_nll": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "action_nll": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "stops": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "macro_constrained_action": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "macro_unrestricted_action": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "n",
+        "completion_tokens",
+        "unrestricted_correct",
+        "constrained_correct",
+        "action_in_allowed",
+        "decoded_n",
+        "grammar_valid",
+        "exact_completion",
+        "decoded_action_correct",
+        "path_correct",
+        "revision_applicable",
+        "revision_correct",
+        "value_applicable",
+        "value_correct",
+        "joint_argument_correct",
+        "completion_nll_sum",
+        "action_nll_sum",
+        "unrestricted_correct_rate",
+        "constrained_correct_rate",
+        "action_in_allowed_rate",
+        "grammar_valid_rate",
+        "exact_completion_rate",
+        "decoded_action_correct_rate",
+        "path_correct_rate",
+        "revision_correct_rate",
+        "value_correct_rate",
+        "joint_argument_correct_rate",
+        "completion_nll",
+        "action_nll",
+        "stops"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema",
+    "source",
+    "split",
+    "context",
+    "n",
+    "decoded_n",
+    "decode_limit",
+    "decode_seed",
+    "decode_selection",
+    "overall",
+    "groups",
+    "baseline_dev",
+    "baseline_decode_subset",
+    "note"
+  ]
+}

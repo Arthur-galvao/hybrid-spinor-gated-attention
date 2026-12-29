@@ -1,0 +1,63 @@
+{
+  "split_rule": "train/dev one faulty field; final composite faults (two fields or two target files) and two distractors",
+  "splits": {
+    "train": {
+      "tasks": 1600,
+      "categories": {
+        "k": 800,
+        "op": 800
+      },
+      "target_ops": {
+        "MAX": 332,
+        "ADD": 304,
+        "MUL": 313,
+        "SUB": 315,
+        "MIN": 336
+      },
+      "distractors": {
+        "1": 860,
+        "0": 740
+      },
+      "sha256": "553669f5618065b4fbcaafc06b5f7db0506b7ff3eca9a498f3616fbb6e077c73"
+    },
+    "dev": {
+      "tasks": 400,
+      "categories": {
+        "op": 200,
+        "k": 200
+      },
+      "target_ops": {
+        "MAX": 75,
+        "ADD": 81,
+        "MUL": 82,
+        "SUB": 79,
+        "MIN": 83
+      },
+      "distractors": {
+        "1": 217,
+        "0": 183
+      },
+      "sha256": "59b8dfd58389866ff2b515344fbf9cb1344136193784c0ea7cc82fe863081583"
+    },
+    "final": {
+      "tasks": 400,
+      "categories": {
+        "op_and_k": 100,
+        "op+k": 100,
+        "two_k": 100,
+        "two_op": 100
+      },
+      "target_ops": {
+        "SUB": 135,
+        "MUL": 150,
+        "MIN": 133,
+        "ADD": 145,
+        "MAX": 137
+      },
+      "distractors": {
+        "2": 400
+      },
+      "sha256": "b81addea59a2b9d0d2f1120d6145d1bb9695693e84bc55d5e8afcd58f31bdaa2"
+    }
+  }
+}
