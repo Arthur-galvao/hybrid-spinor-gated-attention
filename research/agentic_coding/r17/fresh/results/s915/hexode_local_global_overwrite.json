@@ -1,0 +1,372 @@
+{
+  "config": {
+    "name": "hexode_local_global_overwrite",
+    "scope": "R17 fresh paired HexODE overwrite native versus normalized additive",
+    "source_pins": {
+      "trainer": "82d19bb7acaa26d5a24c01278566c6ccdc1d4690bf9bc48badb4cefeda62e1ed",
+      "trainer_test": "dab5113ab675e4915558e35faeea42b664af93906adb4314f5d3315d38fbe144",
+      "original_trainer": "8000d3d5fd87413ab5ec6603e7f40a56f5f74a8607c23bac52e5218f55885320",
+      "original_trainer_test": "a30e3d36523d43052eca86122e7c18fb318964ff25623e88f9eff483e44fcb41",
+      "r16_trainer": "15ec9a41b23348a7a87c0569397e6505a10c68fc0f2b1d1f2d66d8d1a2b3ea82",
+      "r16_trainer_test": "7d8d35e63b4a0333dabfac147feac7018ac2e10cf6897605ffb3fc1c8c9a0816",
+      "replication_launcher": "8b9c236418783064c7e11dcb9ce4925818c3e8ab4a64855be2dd1dddb1a68892",
+      "replication_protocol": "798fab320b5b6533cc6328aaef58f0fa7715422a5be54c1c143ab03df4e1f34b",
+      "dataset_source": "6f656ec45f66498814e3fbc5e2ef13d03ab6e32ad848b4f2fd6c36b9a9d4249c",
+      "dataset_converter": "3c6fe5c4ee10d5a5af596f5fb7865f2ad6ba079ef2cfe8058857c1a4a7de465d",
+      "dataset_test": "321205fde3f99334aa13a90a5edc3736ebb01dfc033b1e53a82ee55d32cb87e9",
+      "common_language_trainer": "d73ef274c7e08d47cef789a0629545c81c6e3938a646fe9789553b0a0e0752ad",
+      "common": {
+        "r7/train_context_action.py": "d199ab7777e9a7891a75fd99a4de71694605ec0a023f77e54f859f6fdcea11cf",
+        "r7/test_train_context_action.py": "a8d7da806729b2e7db10db8de89cded7baec687ea4c409878584c611db418409",
+        "r7/sampler_dry.json": "8e8fd9a9219da6edc82ebbccba0b268e35f9263a64889fb79752163083bb1b00",
+        "r2/train_r2.py": "2a7e1f45cf711035858f3b8026f327af6eb5f1279cc57b38d73b70c55c3a92b6",
+        "r1/train.py": "d2253585cac403e7d424be00d81ae1d4f54da46624a17eb94cafae5e7b97c2f3",
+        "r1/r2_records.py": "b91f43f6f3089dad69371f210c1f0b144626f5f74fef4b5f2417ad8cb1e206f8",
+        "r1/prepare_agent.py": "9426eba0372cddef2bcff21cd5887debf662878ddc1fa62a02be78407be844c5",
+        "r2/arch/models.py": "84c2d32e0614b5a3fe64223e8fbe9718d78103d673692d7b8332bc306c494891",
+        "r2/arch/models_r2.py": "1dc2f0cb336f4176c0b245d01c9615c8124776e04a4313d734db3b67d2d5db0d",
+        "r2/arch/upstream/hybrid_attention_benchmark.py": "1806fc6b5e37dfd32d75ccf1a8031aafe68a70d0acc712e485f4496262fdf23c",
+        "r2/arch/upstream/nns.py": "0c6bf41c521c9d5c0bcf284c7f5ac017c2ee50251381e455aa2beec4aafc6567",
+        "r2/arch/upstream/nns_v3.py": "9a5c07f436c6c8675a6c223e76f2aa0bfbf037d4f852c3c437f2609ad4fe6ee1",
+        "r8/train_packed_action.py": "3b6ba4ec708e9608a88ac664257d4fb32c0a37d30a39dedf35086c864985a0b3",
+        "r8/test_train_packed_action.py": "527ca352295230c74aa543371d6c4b79da728dc94b50db717559d772fdc6931d",
+        "r8/pack_visible_context.py": "068b34c882fc185714e6a0e7e7e282a25d01e73e2da68a90e2b5ea81060a7960",
+        "r8/test_pack_visible_context.py": "683eb4ef15caaf13d7d2cc9b82249dce170cdea307eabf5fac88a6e9308b7843",
+        "r8/packing_aggregate.json": "31925cd1b11244649cfd30b16e899a5052c84aa9c7c826058b4382649bd33cd4",
+        "r8/packed_sampler_dry.json": "2ddbf55eea8fa53f8d49b27c35afe0de39c75e263200bd220335c86c84f3f53b",
+        "r7/prior/T256-s701.json": "f56f7eb189863db5e795125ae07e091bdda79245d30bf3c1abde2a48b46391ff",
+        "r7/prior/T512-s701.json": "b3e09f57abd4d0d6a47f44f8963b3b45e869aeb181966ebec51bfdc7c981f21f",
+        "r7/prior/matched_summary.json": "23dfc85cf14bb9c33f469354115491d51ae74e801a6d55704f2c60a7cc90ea72",
+        "r9/screen_architecture.py": "7f90c483e1539d0c5c4c6690dc2d2754884219190071124d68849a50a569ed8b",
+        "r9/test_screen_architecture.py": "bfd662dfa33571e32c3cbd035beaa8e227c530a30e4a151f024f3041bd2c45a7",
+        "r3/workflow_eval.py": "0d20f697d39405b5d013ecb11fafad9bc3e8425d0cd6dfd6222014f2e10bc221",
+        "r3/train_workflow.py": "2f3e7b94ac0a1a2848742eccc5028fb16eb5e743c6650f22253e49a7d9d6c968"
+      },
+      "candidate": {
+        "module_sha256": "a9f04653dca6a7fc2f978b63a2bf1b0dbc3b9f184e72071cf52b5f87c5a8f493",
+        "test_sha256": "578265d6bdace51f1fb4f710b1a24f49875df010fa97ce13525fafd5550a0d59",
+        "dependency_hashes": {
+          "lfm3_mini_spinor_ratios.py": "4e164ccdb0572fbe8bb00fe87bf19e0842d4216adb1704c72f1763461ee9e911",
+          "lfm3_mini.py": "632a461bd461409cb910bc55db9d452dcf6d8f2580b6c4cd99b2f24b81a1aef5",
+          "lfm_h_parallel.py": "dddff48363b1b540edbffb1be90beaf2b74d98ebfeaba7753b3f91bcb1af44b4",
+          "lfm3_reference.py": "b7a088897865325575c1d5f4077620cd7dec9d3b00add7736a504cf34ec5f23c",
+          "lfm_spinor.py": "40093a79a9592a97051b2b664ba64b756ba1f4c926b4bd210cf6070389e41d5b",
+          "delta_spinor.py": "b902f1f108b1a837984299778b48672cecd03ac374333f0316ced5c438c4707b"
+        }
+      }
+    },
+    "data_hashes": {
+      "stats.json": "ab1cc1c7f64dc032a5c4703693fed4f83e8aef0ce0442a9b6ba278048e9a3da4",
+      "train.npy": "0176b0a3985e7c6e6d123c7a9a51ad5e075d7881501efc374decd5b381407787",
+      "train_offsets.npy": "970c2967815fa5e701f142d40d676dea0fde55462d3bcefe6910e677d98672a4",
+      "dev.npy": "c380fa5466b3e8d5291d4a05c7126484b2f7ba25922be0763114ca0b0ec30098",
+      "dev_offsets.npy": "7a267769cae493044f93e77f1a57a58a5280482cf16a8e37b010a7092985848d",
+      "dev_windows.npy": "1b942afe524e4bd2b36f45150f93aaf0e8adf6df57c3ab6beb22edbc8503ade1"
+    },
+    "train_stories": 2211,
+    "dev_stories": 240,
+    "train_ascii_bytes": 1991367,
+    "dev_ascii_bytes": 216152,
+    "validation_digest": "ec5442bf8fc3f2115a67ac30863d220a4e6aee6aa87f572d00ff4cb2b8997b3d",
+    "validation_windows": 240,
+    "validation_policy": "fixed one window per heldout author-disjoint document chunk seed925401",
+    "word_tasks": 128,
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "numpy": "2.3.5",
+    "seed": 915,
+    "steps": 1200,
+    "batch": 8,
+    "context": 64,
+    "params": 250096,
+    "initialization_digest": "f0a3bbd8e3d863ea1173e8e723341fb520860010a81508c71d49847dc2a094c8",
+    "model_config": {
+      "variant": "hexode_local_global_overwrite",
+      "upstream_pin": "4380e39a1a0fb084e73ba3581a5e90a83f515098",
+      "lfm3_official_revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+      "vocab_size": 260,
+      "target_params": 250000,
+      "parameters": 250096,
+      "param_delta_pct": 0.038399999999993994,
+      "d_model": 64,
+      "hidden_dim": 198,
+      "baseline_hidden_dim": 231,
+      "max_seq_len": 64,
+      "tied_embeddings": true,
+      "layer_types": [
+        "conv",
+        "sliding_attention",
+        "conv",
+        "full_attention"
+      ],
+      "layer_parameter_counts": [
+        55104,
+        48800,
+        55104,
+        48800
+      ],
+      "conv_kernel": 7,
+      "sliding_window": 16,
+      "num_attention_heads": 4,
+      "num_key_value_heads": 1,
+      "inserted_after_layer": null,
+      "n_spinors": 13,
+      "unique_spinor_transforms": 3,
+      "spinor_parameters": 25584,
+      "executed_spinor_stages_per_sample": 3,
+      "spinor_cycles_per_branch": 1,
+      "branches": 1,
+      "branch_fusion": null,
+      "branch_frames_deg": null,
+      "agreement_temperature": null,
+      "count_definition": "three representation stages once, eight LFM layer invocations per full forward",
+      "note": "Inspired by source ExactXAXB vs RuleB state routing, not a reproduction; bounded RMS state does not imply contractivity. Two shared depth passes, no game/geometry/quantization/solver. Both variants equal exact parameter initialization and executed layer shapes; no claim equal clock.",
+      "hexode_commit": "e62e94ab0b183ff630d902e62c436748659ec076",
+      "hexode_monograph_blob": "fc389007c66df17434bdcd56ecdacaa832551848",
+      "state_routing": "overwrite",
+      "depth_passes": 2,
+      "damping": 0.5,
+      "executed_lfm_layers_per_sample": 8,
+      "spinor_placement": "representation seed before both local/global stages",
+      "local_stage": [
+        "conv",
+        "sliding_attention"
+      ],
+      "global_stage": [
+        "conv",
+        "full_attention"
+      ],
+      "state_reset": "A=B=u for each full causal sequence; no cross-sequence warm state",
+      "recurrence": "u=RMSbounded(Spinor3(embedding)); q=A or B; A_next=(q+RMSbounded(local((q+u)/2)))/2; B_next=(B+RMSbounded(global((B+A_next)/2)))/2"
+    },
+    "objective": "all raw ASCII next-byte CE, full V260 denominator, no EOS/PAD/BOS labels",
+    "sampler": {
+      "100": {
+        "digest": "5750dcb3c44a50e16eed5be09b64fcd0cc4d2940d67acb934e1a70b38bbbb59d",
+        "updates": 100,
+        "ascii_labels": 51200,
+        "unique_windows": 800
+      },
+      "200": {
+        "digest": "0aab1b67b22902c136a90c4d4515a315e16e9fb78360b6e4e1578a4fe251bf6d",
+        "updates": 200,
+        "ascii_labels": 102400,
+        "unique_windows": 1600
+      },
+      "300": {
+        "digest": "9558a0bca3556512b1ea1795e88d8f815e76a149403b05ca12cf921d86c7a33b",
+        "updates": 300,
+        "ascii_labels": 153600,
+        "unique_windows": 2399
+      },
+      "600": {
+        "digest": "68c9b60afdb5c6204d47f20f54004094dc33c6aa72bb2647ffa37bce05f95c87",
+        "updates": 600,
+        "ascii_labels": 307200,
+        "unique_windows": 4795
+      },
+      "900": {
+        "digest": "c8d5692d8a2ceac98415cfb106b3c32e45538475b12997639280fdc01b13b37a",
+        "updates": 900,
+        "ascii_labels": 460800,
+        "unique_windows": 7185
+      },
+      "1200": {
+        "digest": "0ae5e22c9c988b4971749c39641cc51c649d92dfe8598d6e3ba3cbe49c9796ee",
+        "updates": 1200,
+        "ascii_labels": 614400,
+        "unique_windows": 9575
+      }
+    },
+    "lr": 0.003,
+    "torch": "2.16.0+cpu",
+    "review_sha256": "cf9534efdecc5ea6161f1a17cd4d13f01b191c5ea4a9ba48b5c750d1a0ea384a"
+  },
+  "trace": [
+    {
+      "step": 0,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 34,
+        "next_byte_accuracy": 0.0022135416666666666,
+        "majority_byte_accuracy": 0.17688802083333333,
+        "nll_nats": 5.583339595794678,
+        "bpc": 8.055056346451972,
+        "word_n": 128,
+        "word_exact": 0,
+        "word_first_byte_correct": 0,
+        "word_terminated": 32,
+        "word_majority_exact": 4,
+        "word_exact_accuracy": 0.0,
+        "word_majority_accuracy": 0.03125,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from heldout author-disjoint chunks, not IID; exact lexical continuation may have multiple valid alternatives"
+      }
+    },
+    {
+      "step": 100,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 5559,
+        "next_byte_accuracy": 0.3619140625,
+        "majority_byte_accuracy": 0.17688802083333333,
+        "nll_nats": 2.3635300397872925,
+        "bpc": 3.4098530673932212,
+        "word_n": 128,
+        "word_exact": 4,
+        "word_first_byte_correct": 24,
+        "word_terminated": 128,
+        "word_majority_exact": 4,
+        "word_exact_accuracy": 0.03125,
+        "word_majority_accuracy": 0.03125,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from heldout author-disjoint chunks, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "5750dcb3c44a50e16eed5be09b64fcd0cc4d2940d67acb934e1a70b38bbbb59d",
+        "updates": 100,
+        "ascii_labels": 51200,
+        "unique_windows": 800
+      }
+    },
+    {
+      "step": 200,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 6236,
+        "next_byte_accuracy": 0.40598958333333335,
+        "majority_byte_accuracy": 0.17688802083333333,
+        "nll_nats": 2.150323490301768,
+        "bpc": 3.1022610357654075,
+        "word_n": 128,
+        "word_exact": 3,
+        "word_first_byte_correct": 25,
+        "word_terminated": 128,
+        "word_majority_exact": 4,
+        "word_exact_accuracy": 0.0234375,
+        "word_majority_accuracy": 0.03125,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from heldout author-disjoint chunks, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "0aab1b67b22902c136a90c4d4515a315e16e9fb78360b6e4e1578a4fe251bf6d",
+        "updates": 200,
+        "ascii_labels": 102400,
+        "unique_windows": 1600
+      }
+    },
+    {
+      "step": 300,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 6594,
+        "next_byte_accuracy": 0.429296875,
+        "majority_byte_accuracy": 0.17688802083333333,
+        "nll_nats": 2.0388212045033773,
+        "bpc": 2.941397240996286,
+        "word_n": 128,
+        "word_exact": 7,
+        "word_first_byte_correct": 31,
+        "word_terminated": 128,
+        "word_majority_exact": 4,
+        "word_exact_accuracy": 0.0546875,
+        "word_majority_accuracy": 0.03125,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from heldout author-disjoint chunks, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "9558a0bca3556512b1ea1795e88d8f815e76a149403b05ca12cf921d86c7a33b",
+        "updates": 300,
+        "ascii_labels": 153600,
+        "unique_windows": 2399
+      }
+    },
+    {
+      "step": 600,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 7141,
+        "next_byte_accuracy": 0.46490885416666666,
+        "majority_byte_accuracy": 0.17688802083333333,
+        "nll_nats": 1.8982774535814921,
+        "bpc": 2.738635468513348,
+        "word_n": 128,
+        "word_exact": 6,
+        "word_first_byte_correct": 27,
+        "word_terminated": 128,
+        "word_majority_exact": 4,
+        "word_exact_accuracy": 0.046875,
+        "word_majority_accuracy": 0.03125,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from heldout author-disjoint chunks, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "68c9b60afdb5c6204d47f20f54004094dc33c6aa72bb2647ffa37bce05f95c87",
+        "updates": 600,
+        "ascii_labels": 307200,
+        "unique_windows": 4795
+      }
+    },
+    {
+      "step": 900,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 7475,
+        "next_byte_accuracy": 0.4866536458333333,
+        "majority_byte_accuracy": 0.17688802083333333,
+        "nll_nats": 1.8013010938962302,
+        "bpc": 2.5987281553119566,
+        "word_n": 128,
+        "word_exact": 8,
+        "word_first_byte_correct": 27,
+        "word_terminated": 128,
+        "word_majority_exact": 4,
+        "word_exact_accuracy": 0.0625,
+        "word_majority_accuracy": 0.03125,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from heldout author-disjoint chunks, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "c8d5692d8a2ceac98415cfb106b3c32e45538475b12997639280fdc01b13b37a",
+        "updates": 900,
+        "ascii_labels": 460800,
+        "unique_windows": 7185
+      }
+    },
+    {
+      "step": 1200,
+      "dev": {
+        "ascii_labels": 15360,
+        "next_byte_correct": 7642,
+        "next_byte_accuracy": 0.49752604166666664,
+        "majority_byte_accuracy": 0.17688802083333333,
+        "nll_nats": 1.7485361615816752,
+        "bpc": 2.5226044491289064,
+        "word_n": 128,
+        "word_exact": 7,
+        "word_first_byte_correct": 23,
+        "word_terminated": 128,
+        "word_majority_exact": 4,
+        "word_exact_accuracy": 0.0546875,
+        "word_majority_accuracy": 0.03125,
+        "word_sample_policy": "128 fixed seeded word boundary tasks from heldout author-disjoint chunks, not IID; exact lexical continuation may have multiple valid alternatives"
+      },
+      "actual_budget": {
+        "digest": "0ae5e22c9c988b4971749c39641cc51c649d92dfe8598d6e3ba3cbe49c9796ee",
+        "updates": 1200,
+        "ascii_labels": 614400,
+        "unique_windows": 9575
+      }
+    }
+  ],
+  "actual_train_budget": {
+    "digest": "0ae5e22c9c988b4971749c39641cc51c649d92dfe8598d6e3ba3cbe49c9796ee",
+    "updates": 1200,
+    "ascii_labels": 614400,
+    "unique_windows": 9575
+  },
+  "source_data_rechecked": true,
+  "train_seconds": 89.54664948499999,
+  "peak_process_rss_mib": 399.546875,
+  "analytic_fp32_bytes": {
+    "parameters": 1000384,
+    "gradients": 1000384,
+    "adam_m_v": 2000768,
+    "subtotal": 4001536
+  },
+  "gpu_vram_measured": false,
+  "note": "ASCII-normalized public-domain English prose, author-disjoint heldout, no pretraining. New corpus; no R16 cross comparison. BPC raw byte CE with full V260 denominator, no PAD/EOS/BOS. Word exact fixed heldout continuations, not reasoning or general writing. No raw outputs or final. Shared CPU time descriptive."
+}
