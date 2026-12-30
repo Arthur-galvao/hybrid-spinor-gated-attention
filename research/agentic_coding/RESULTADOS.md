@@ -410,3 +410,19 @@ Oito treinos novos C/D, 4 seeds pareadas 913–916; B esfera fixa R3+MP2S é con
 | D R2–4 + âncora MP |3.193811|.032493|3.307304|133.33|376.94|
 
 C−B e D−B reduzem deriva R6 nas quatro seeds, medianas pareadas −1.303807/−1.304871 BPC, penalidades medianas R3 +.028444/+.011329; ambos passam guardas pré-registradas. C−B isola benefício material da profundidade variável. D−C tem mediana pareada de deriva −.001480, 3/4 favoráveis, abaixo da redução mínima .01; não demonstra benefício incremental material de estabilidade da âncora, embora R3 melhore 4/4 (mediana −.016819) e R12 médio seja menor. D é escolha prática entre esses braços esféricos, não superioridade geral; A residual+MP histórico ainda R3 médio 3.121004. B MP apresentou deterioração tardia R6 ≥1 BPC em 4/4, mas o critério original R4 ≥1 ou não finito ocorreu em 0/4; não é cura do colapso original. CPU/RSS descritivos ligeiramente maiores, nenhuma economia medida de VRAM, equivalência 4B, raciocínio, generalização ou novidade universal. Nenhum treino adicional além deste pré-registro.
+
+
+#### R21 — replicação em 997.568 parâmetros, profundidade variável e MP2S
+
+[Protocolo](r21/mp2s/PROTOCOL.md) · [relatório consolidado, seis gráficos e auditoria](r21/mp2s/results/summary/README.md) · [parecer cego](r21/mp2s/results/summary/BLIND_VERDICT.md).
+
+16 treinos novos A/B/C/D ×4 seeds 913–916, 997.568 parâmetros exatos cada (D120/H6/E76, FF312/272), mesmo corpus Gutenberg congelado e DEV de 15.360 alvos. A residual Transformer R3, B esfera R3, C esfera com 400 passos de cada R2/R3/R4, D C+âncora diferenciável pós-prelude λ=.1. Todos MP2S reduzido original sem relaxar guardas, 1.200 updates, 614.400 bytes-alvo e 3.600 ciclos por fit. 192/192 avaliações terminais independentes reexecutadas exatamente e finitas, todos checkpoints/modelo/otimizador auditados. Primeira tentativa 913 interrompida por reprovisionamento do ambiente após último passo observado300; nenhuma falha numérica, sem checkpoint sobrevivente; repetição integral idêntica explicitamente autorizada, só os 16 relatórios terminais entram no agregado. Checkpoints privados nos marcos posteriores, não publicados no Git.
+
+| Braço | BPC R3 médio | BPC R6 médio | ΔR6−R3 médio | BPC R12 médio | CPU s | RSS MiB |
+|---|---:|---:|---:|---:|---:|---:|
+| A residual R3 |3.019295|3.062907|.043612|3.193058|437.70|394.73|
+| B esfera R3 |3.083682|3.935919|.852237|4.886598|448.34|412.19|
+| C esfera R2–4 |3.113782|3.156646|.042864|3.330023|450.58|425.75|
+| D C + âncora |3.100779|3.140881|.040102|3.263285|449.48|425.83|
+
+C−B e D−B reduzem deriva R6 nas quatro seeds, medianas pareadas −.805795/−.806789 BPC, penalidades medianas R3 +.030877/+.021029; ambos passam guardas de estabilidade relativas. C−B isola efeito material da profundidade variável, replicado em 4× parâmetros. D−C mediana de deriva −.002565, 3/4 favoráveis, não passa limiar mínimo .01; R3 melhora 4/4 (mediana −.012801), D é escolha esférica prática mas âncora não demonstra benefício incremental material de estabilidade. B mostrou deterioração progressiva, porém critérios R4≥1 ou não finito e R6≥1 ou não finito ocorreram ambos 0/4, não se demonstra cura do colapso. **A residual permanece melhor qualidade absoluta R3/R6 nas quatro seeds**; medianas ΔR6 B/C/D−A +.862319/+.094709/+.077241 (0/4 favoráveis). Nenhum braço demonstrou benefício interno de loops extras: S positivo em todas as seeds. CPU/RSS descritivos, sem VRAM/GPU, coding, teste final independente, significância estatística, equivalência 4B ou novidade universal. Resultado de escala não é lei de escala; sem treinos fora do pré-registro.
