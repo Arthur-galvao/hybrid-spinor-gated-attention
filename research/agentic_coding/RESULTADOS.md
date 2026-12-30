@@ -363,3 +363,19 @@ Oito treinos novos, 4 seeds pareadas, 250.096 parâmetros, mesmo corpus NLTK R17
 | NLL mistura |2.565281|2.595764|2.602575|2.590825|2.588611|
 
 Diferença pareada mistura−CE +.066805 BPC (SD .012727; pior em 4/4 seeds), byte 49,9072%/48,1462%, lexical 8,5/8 de128. CPU concorrente descritivo 181,62/180,49s e RSS 496,75/497,98 MiB, sem ganho causal de velocidade ou comparação iso-custo R17. Diagnósticos no último minibatch de treino: gap Jensen .04033/.72398 nat, entropia de responsabilidades normalizada .96806/.68708, K efetivo 2.903/2.220, JSD .04503/.35106 nat. NLL mistura acentuou dispersão e concentração de responsabilidades mas piorou qualidade heldout. **Não promover objetivo mistura**; resultado empírico delimitado, não evidência de raciocínio, inovação ou VRAM/GPU. Todos oito relatórios tecnicamente verificados, veredito cego independente. Sem treino R19 nesta etapa.
+
+
+#### R19 — adaptação E2-lite de componentes do Spinor Loop Transformer
+
+[Protocolo](r19/paper/PROTOCOL.md) · [relatório consolidado, curvas de profundidade e diagnósticos](r19/paper/results/summary/README.md) · [veredito cego](r19/paper/results/summary/BLIND_VERDICT.md). Paper pin [PDF](https://github.com/evaccorp/spinor_loop_transformer/blob/0430bbc2ae9c56a2e8de5e0813cb010916cd4782/spinor_loop_transformer.pdf). Adaptação de componentes, não reprodução integral: omitidos precessão giroscópica, Loxo/POVM, preloops destacados de Huginn e MP2S nesta fase.
+
+16 treinos novos em quatro seeds pareadas, 251.008 parâmetros exatos cada; A residual fixo R3, B esfera/Möbius fixo R3, C mesma esfera com R2/R3/R4 balanceado, D + âncora pós-prelude .1. 1.200 updates, 614.400 bytes por fit e 3.600 ciclos core exatos, C/D 400 passos de cada profundidade. Corpus NLTK congelado, V256 e patch causal de 4 bytes, não comparar BPC absoluto com R17/R18. Avaliação terminal R1–R12 em mesmas 240 janelas, todos os 192 pontos finitos e tecnicamente verificados.
+
+| Braço | BPC R3 média | SD | ΔR6−R3 média | CPU s | RSS MiB |
+|---|---:|---:|---:|---:|---:|
+| A residual |3.245533|.008864|+.029439|34.49|348.88|
+| B esfera fixa |3.761396|.009191|+.003836|64.95|362.73|
+| C esfera random |3.651965|.112790|+.011728|65.28|367.91|
+| D esfera + âncora |3.716398|.007724|+.000810|64.79|367.04|
+
+A vence BPC R3 em 4/4 seeds e tem menor CPU medido; C melhora B em 3/4, D em 4/4, mas nenhum supera A. Critério de reprodução de colapso em B (ΔR4≥1 ou não-finito) não ocorreu, 0/4. C/D passam baixo drift e penalidade R3, mas **não demonstram cura do colapso não reproduzido**. Diagnósticos de concentração/rank relativo e passos angulares quase nulos em B de algumas seeds não provam computação profunda útil; D concentra média 93,8% na primeira direção (rank 1,139), sem variância absoluta. Parecer cego: A ponto prático, nenhum ganho qualidade–estabilidade robusto dos esféricos. CPU descritivo, não iso-FLOP/VRAM. Etapa de arquitetura/depth concluída; eventual MP2S A/B será contraste separado condicional, não testado aqui.
