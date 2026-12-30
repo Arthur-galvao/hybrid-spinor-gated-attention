@@ -379,3 +379,19 @@ Diferença pareada mistura−CE +.066805 BPC (SD .012727; pior em 4/4 seeds), by
 | D esfera + âncora |3.716398|.007724|+.000810|64.79|367.04|
 
 A vence BPC R3 em 4/4 seeds e tem menor CPU medido; C melhora B em 3/4, D em 4/4, mas nenhum supera A. Critério de reprodução de colapso em B (ΔR4≥1 ou não-finito) não ocorreu, 0/4. C/D passam baixo drift e penalidade R3, mas **não demonstram cura do colapso não reproduzido**. Diagnósticos de concentração/rank relativo e passos angulares quase nulos em B de algumas seeds não provam computação profunda útil; D concentra média 93,8% na primeira direção (rank 1,139), sem variância absoluta. Parecer cego: A ponto prático, nenhum ganho qualidade–estabilidade robusto dos esféricos. CPU descritivo, não iso-FLOP/VRAM. Etapa de arquitetura/depth concluída; eventual MP2S A/B será contraste separado condicional, não testado aqui.
+
+
+#### R19 — contraste condicional do otimizador MP2S reduzido (A/B)
+
+[Protocolo](r19/mp2s/PROTOCOL.md) · [custo sintético prévio](r19/mp2s/DRY_TIMING.md) · [relatório consolidado, gráficos, agregação](r19/mp2s/results/summary/README.md) · [parecer cego](r19/mp2s/results/summary/BLIND_VERDICT.md).
+
+Oito treinos novos MP2S, A/B ×4 seeds, 251.008 parâmetros, configuração, inicialização, dados, draw/depth e DEV inicial exatamente verificados contra controles AdamW R19 já treinados. Mesmo 1.200 updates, 614.400 labels, 3.600 ciclos; 37/42 matrizes no MP2S, 20 tensores excluídos em AdamW original, covariâncias e contagens de hooks auditadas. §8.1/8.2 reduzida, root Newton–Schulz12/refresh4, Muon5, sem §8.3 Stiefel/W2/bridge ou GPU. Controles históricos não foram treinados de novo; checkpoints dos oito MP finitos. 192 métricas de profundidade das dezesseis execuções A/B 2×2, 96 nos treinos MP novos.
+
+| Braço | AdamW R3 BPC | MP2S R3 BPC | δ MP−AdamW | SD pareado |
+|---|---:|---:|---:|---:|
+| A residual |3.245533|3.121004|−.124529|.010081|
+| B esférico |3.761396|3.181227|−.580169|.008387|
+
+Cada arquitetura melhora BPC R3 em 4/4 seeds, mediana δA−.125016 e δB−.580385, superando limiar prático pré-registrado. Interação pareada δB−δA média −.455640 (SD .010272, mediana−.457138; negativa nas quatro seeds): benefício do otimizador maior para B neste teste. Byte R3 A38,431→40,618%, B29,007→39,478%. A-MP ainda melhor BPC absoluto em 4/4. CPU AdamW→MP A34,49→96,04s, B64,95→125,11s; RSS A348,875→358,405/B362,734→369,158MiB. Não ganho de velocidade ou VRAM.
+
+**Trade-off de profundidade:** MP A ΔR4/R6/R12 médios +.011094/+.059970/+.240930; MP B +.528119/+1.336020/+3.110143 (R12 médio6.291370, seed913=11.130989), perdas altas mas finitas, sem estados ou métricas não-finitos. Não é cura de colapso. Evidência consistente de interação otimizador–arquitetura nesta adaptação reduzida, não superioridade universal da geometria, reprodução integral do paper ou inovação original. Todos 8 relatórios MP técnicos aprovados; veredito cego e dados/limitações no relatório. Não promote B por R3 isolado; nenhum novo treino além do pré-registro.
