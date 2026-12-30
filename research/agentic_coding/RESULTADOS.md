@@ -349,3 +349,17 @@ Oito treinos novos, 4 seeds pareadas 913–916, 250.096 parâmetros e mesma inic
 | Aditiva |2.503858|2.539463|2.521869|2.545357|2.527637|.018731|
 
 Diferença aditiva−nativa +.002518 BPC (SD .017389; 2/4 vitórias para cada); byte 49,8730% / 49,8145%, palavras 9/128 em média nos dois. Tempo CPU concorrente descritivo 90,64/87,23s e RSS 399,35/398,74 MiB. **Nenhuma superioridade robusta demonstrada.** Revisor identity-blind preserva nativa como backbone conservador para próximo contraste de objetivo, pela margem BPC/estabilidade observada; não é superioridade estatística. Sem VRAM, ganho de escala, raciocínio ou inovação comprovada. Todos oito relatórios terminais tecnicamente auditados; nenhuma reutilização de fit R16. R18 ainda não treinada nesta etapa.
+
+
+#### R18 — objetivo CE médio versus NLL da mistura de três trajetórias
+
+[Protocolo](r18/mixture/PROTOCOL.md) · [relatório consolidado, gráficos e agregação](r18/mixture/results/summary/README.md) · [veredito cego](r18/mixture/results/summary/BLIND_VERDICT.md).
+
+Oito treinos novos, 4 seeds pareadas, 250.096 parâmetros, mesmo corpus NLTK R17, 1.200 updates/614.400 alvos e 1.843.200 alvos por trajetórias em cada fit. Backbone conservador HexODE nativo overwrite, três fases fixas (0,±120°), pesos compartilhados e coda tied. Um bloco de representação com três transformações, oito chamadas de recorrência em batch B×K (24 execuções de lane por amostra) e uma cabeça batched (três avaliações por lane). Ambos braços avaliam exatamente a média aritmética das probabilidades, não média dos logits. Só objetivo ativo muda.
+
+| Objetivo | BPC913 | BPC914 | BPC915 | BPC916 | média |
+|---|---:|---:|---:|---:|---:|---:|
+| CE médio |2.516405|2.527349|2.523817|2.519652|2.521806|
+| NLL mistura |2.565281|2.595764|2.602575|2.590825|2.588611|
+
+Diferença pareada mistura−CE +.066805 BPC (SD .012727; pior em 4/4 seeds), byte 49,9072%/48,1462%, lexical 8,5/8 de128. CPU concorrente descritivo 181,62/180,49s e RSS 496,75/497,98 MiB, sem ganho causal de velocidade ou comparação iso-custo R17. Diagnósticos no último minibatch de treino: gap Jensen .04033/.72398 nat, entropia de responsabilidades normalizada .96806/.68708, K efetivo 2.903/2.220, JSD .04503/.35106 nat. NLL mistura acentuou dispersão e concentração de responsabilidades mas piorou qualidade heldout. **Não promover objetivo mistura**; resultado empírico delimitado, não evidência de raciocínio, inovação ou VRAM/GPU. Todos oito relatórios tecnicamente verificados, veredito cego independente. Sem treino R19 nesta etapa.
