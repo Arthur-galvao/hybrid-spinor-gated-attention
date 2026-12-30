@@ -335,3 +335,17 @@ Quatro candidatos/controle ~250k, seed912 descoberta usada para seleção, não 
 Os três candidatos vencem Transformer em BPC nas 4 novas seeds. Sobrescrita vs separado: diferenças pareadas +.022380, −.008102, −.005762, −.016194; média−.001919 ± SD.016805. Não há base sólida para superioridade entre rotas. Acertos por byte médios T/mini/sep/overwrite 9098,25/9276,5/9312,5/9332,5 de15360; palavra 17,5/16,75/14,5/17,25 de128. Não replicou ganho lexical consistente. Mediana tempo CPU ref. 122,77/68,64/177,14/175,08s; RSS 348,17/341,05/371,30/371,51MiB. Pesos+grads+Adam FP32 analítico 3.994.896/3.997.696/4.001.536/4.001.536B (exclui ativações/runtime e temporários; não pico). Sem VRAM/GPU ou iso-FLOP, não equivale a denso4B.
 
 Revisor cego novo seleciona mini tri-híbrido como ponto prático e HexODE overwrite como opção orientada a qualidade, Transformer controle; não prioriza separado dado empate de BPC e acerto lexical menor. Interpretação: evidência direcional consistente nas quatro novas seeds e mesma validação, não significância generalizável ou ganho causal isolado de Spinor. Mini sem Spinor é referência eficiente indispensável. Próxima escala depende de Arthur; não iniciada. Literatura sugerida pelo Arthur: [Tensor Programs](https://arxiv.org/html/2612.43392v1) caracteriza variabilidade/correlação em loops na inicialização; [Polyphase](https://arxiv.org/abs/2612.39608) explora estados paralelos com média de distribuições; [Wait-CS](https://arxiv.org/abs/2612.15632) investiga estados de espera; são referências e hipóteses futuras, não testes deste projeto. Não reabrir NNT/JEPA.
+
+
+#### R17 — controle aditivo normalizado, replicação pareada em corpus novo
+
+[Protocolo congelado](r17/fresh/PROTOCOL.md) · [relatório consolidado, dados e gráficos](r17/fresh/results/summary/README.md) · [agregado reproduzível](r17/fresh/results/summary/aggregate.json).
+
+Oito treinos novos, 4 seeds pareadas 913–916, 250.096 parâmetros e mesma inicialização por seed; 1.200 updates B8×T64 (614.400 rótulos ASCII por braço). Corpus NLTK Gutenberg independente, domínio público, 1.991.367 bytes treino / 216.152 DEV, autores disjuntos, 240 janelas fixas (15.360 alvos) e 128 tarefas lexicais. Sem comparação absoluta com TinyStories/R16. O controle aditivo retém normalização S² e campo/EMA, substitui o pacote de precessão, não elimina toda geometria.
+
+| Variante | BPC913 | BPC914 | BPC915 | BPC916 | média | SD amostral |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Nativa |2.523749|2.529823|2.522604|2.524299|2.525119|.003214|
+| Aditiva |2.503858|2.539463|2.521869|2.545357|2.527637|.018731|
+
+Diferença aditiva−nativa +.002518 BPC (SD .017389; 2/4 vitórias para cada); byte 49,8730% / 49,8145%, palavras 9/128 em média nos dois. Tempo CPU concorrente descritivo 90,64/87,23s e RSS 399,35/398,74 MiB. **Nenhuma superioridade robusta demonstrada.** Revisor identity-blind preserva nativa como backbone conservador para próximo contraste de objetivo, pela margem BPC/estabilidade observada; não é superioridade estatística. Sem VRAM, ganho de escala, raciocínio ou inovação comprovada. Todos oito relatórios terminais tecnicamente auditados; nenhuma reutilização de fit R16. R18 ainda não treinada nesta etapa.
