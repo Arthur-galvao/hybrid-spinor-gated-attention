@@ -1,0 +1,2 @@
+1250c323e0fd02955bfd826dae171fd34ee9556f338db8e5e78bcdf7845fddca  paper_residual_fixed3.json
+ee2164598e86eb358f1cea8dea943a87169b5a15e0cdfc4673d7989a75860a73  paper_sphere_fixed3.json
