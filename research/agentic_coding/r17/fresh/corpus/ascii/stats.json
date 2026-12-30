@@ -1,0 +1,149 @@
+{
+  "dataset": "nltk/gutenberg-selections",
+  "revision": "sha256:2d3c3ab548c653944310f37f536443ec85d0a0ad855fcae217a0c9efdce2d611",
+  "license": "public domain",
+  "public_nongated": true,
+  "ascii_only": true,
+  "byte_vocab": 260,
+  "final_generated_or_read": false,
+  "source_url": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/gutenberg.zip",
+  "download_bytes": 4251829,
+  "source_metadata_url": "https://github.com/nltk/nltk_data/blob/gh-pages/index.xml",
+  "source_documentation": "https://www.nltk.org/book/ch02",
+  "upstream_license": "https://www.gutenberg.org/policy/license.html",
+  "normalization": "ASCII identity; CRLF/CR to LF; remove first bracketed editorial-title line and strip whole-source outer whitespace. Contiguous prefix per document; no semantic labels, no specials. Chunk boundaries artificial, not stories.",
+  "sampling": "Train proportional source-length allocation to fixed 1991367 chars and 2211 nearly equal chunks by largest remainder. Dev 108076 chars per source,120 chunks per source; fixed one T64 window per chunk using random.Random925401. No sampling by model performance.",
+  "excluded": "All non-allowlisted files, incl Bryant/Burgess author death dates insufficient for conservative life+70, Chesterton-ball footer, religious/poetry/play works, README. All selected authors died before 1940; works published pre-1928. Original NLTK package declares public domain; trademark not asserted.",
+  "splits": {
+    "train": {
+      "retained_stories": 2211,
+      "stored_raw_tokens": 1991367,
+      "ascii_characters": 1991367,
+      "eligible_context64_stories": 2211,
+      "eligible_context64_window_starts": 1849863,
+      "data_sha256": "0176b0a3985e7c6e6d123c7a9a51ad5e075d7881501efc374decd5b381407787",
+      "offsets_sha256": "970c2967815fa5e701f142d40d676dea0fde55462d3bcefe6910e677d98672a4",
+      "ordered_raw_story_digest": "5ace86837af9a2ebebdb60d92654eacb7c130f321d2ed522ad64a3cc811c52cd",
+      "ordered_normalized_story_digest": "9dbcfc28f79cd112fa06a21c96e0dceda9b81aeda6d1f965588609baf34d4807",
+      "min_chars": 899,
+      "max_chars": 903
+    },
+    "dev": {
+      "retained_stories": 240,
+      "stored_raw_tokens": 216152,
+      "ascii_characters": 216152,
+      "eligible_context64_stories": 240,
+      "eligible_context64_window_starts": 200792,
+      "data_sha256": "c380fa5466b3e8d5291d4a05c7126484b2f7ba25922be0763114ca0b0ec30098",
+      "offsets_sha256": "7a267769cae493044f93e77f1a57a58a5280482cf16a8e37b010a7092985848d",
+      "ordered_raw_story_digest": "4e2f01d727b32952f78f8ae035562d1db3389b114dd76b4168fb0867205b09e4",
+      "ordered_normalized_story_digest": "c2c6d51e302eb25cd0ed8fde68638b78bb815211b32c437fc239c88375c80de7",
+      "min_chars": 900,
+      "max_chars": 901
+    }
+  },
+  "documents": {
+    "train": [
+      {
+        "name": "austen-emma",
+        "author_death": 1817,
+        "source_sha256": "71b0923d75fcf2f1faa897b22da8de8e2476d7478a2b22388eb58a3420e00215",
+        "clean_source_sha256": "a6d5e532734e2f18c205de598ad9414840c890a19e239ca36f6f7ceffc59cf49",
+        "clean_size": 887042,
+        "kept_prefix": 444570,
+        "first_chunk": 0,
+        "n_chunks": 494,
+        "kept_sha256": "4eab79d36bed01675399e5ed55c9a90c71fe38dfa4105db0ea328309a967badd"
+      },
+      {
+        "name": "austen-persuasion",
+        "author_death": 1817,
+        "source_sha256": "cec097657cbfeb62aafe178973f514fa07ab66a5e28ea025ebd5d51ca870e40f",
+        "clean_source_sha256": "e645d31c7a51443fe660c62774c5378c7c27b724251d27ae64fd5187794f2b7b",
+        "clean_size": 466253,
+        "kept_prefix": 233678,
+        "first_chunk": 494,
+        "n_chunks": 259,
+        "kept_sha256": "5a77ae54fd66c4f0b0fb8cce0bddebf74f29d9345ea928a14830c1044ea79c9e"
+      },
+      {
+        "name": "austen-sense",
+        "author_death": 1817,
+        "source_sha256": "57b169c7cfa502896dee25bd66616f61cc1d21084caf31f015176ee46fda9718",
+        "clean_source_sha256": "ebfe098f08514124dbaa69e3149ba69222b413e459d5475c05205eff7bd7e82a",
+        "clean_size": 672974,
+        "kept_prefix": 337283,
+        "first_chunk": 753,
+        "n_chunks": 375,
+        "kept_sha256": "a66cd051912eebbca81231ccefd5e2213e22a77423b2753554ffebd8b3fff8dd"
+      },
+      {
+        "name": "chesterton-brown",
+        "author_death": 1936,
+        "source_sha256": "67027976205b4b30e367c704807f56c8ffac3e8ea6037d993e57ab1fe28447ec",
+        "clean_source_sha256": "d9778e6a0bdfbd705bf814806c865b0ee9bc376ee29df0b4e2ae4c8befe60ff5",
+        "clean_size": 406571,
+        "kept_prefix": 203766,
+        "first_chunk": 1128,
+        "n_chunks": 226,
+        "kept_sha256": "282a55c9085085313b6e044308698d7365badb16bdce16c584a4beb0ac68580d"
+      },
+      {
+        "name": "chesterton-thursday",
+        "author_death": 1936,
+        "source_sha256": "8b431a2a8db84089cd6f83fa66610c3b12c04114609df6e90137c0c58f2c5493",
+        "clean_source_sha256": "e53b966089c3b2f4d176ef563c7e12dfb488c5c6e6bc7b20446af05da912c5b7",
+        "clean_size": 320470,
+        "kept_prefix": 160614,
+        "first_chunk": 1354,
+        "n_chunks": 178,
+        "kept_sha256": "7ed02283f86c1f8418a25528a8b1e9ae3575a29e93feca87cb7cb5637f92d5cf"
+      },
+      {
+        "name": "melville-moby_dick",
+        "author_death": 1891,
+        "source_sha256": "dc2466ee3c2e6e2ea1f86233d142e4b5578fdc1d6f0ca657bee7572202a980c7",
+        "clean_source_sha256": "0b147cd1f48b5a477e48bf571d2fb2f5eaafc22c6e125e8de724dd7d8d682176",
+        "clean_size": 1220026,
+        "kept_prefix": 611456,
+        "first_chunk": 1532,
+        "n_chunks": 679,
+        "kept_sha256": "a8016dc65e1f29af801b32d8f96738a2ce5c411ac587a37cedc6ac9f2f4b7e64"
+      }
+    ],
+    "dev": [
+      {
+        "name": "carroll-alice",
+        "author_death": 1898,
+        "source_sha256": "5ce9042c0d8536b072b61d4c7c4e6d70c72d9dbb5f3d816261326d9280749266",
+        "clean_source_sha256": "b3f0dd20ce6bdda46913382c300388b45cb4f7b7ac39b153ea3b47e68f0eac0e",
+        "clean_size": 144336,
+        "kept_prefix": 108076,
+        "first_chunk": 0,
+        "n_chunks": 120,
+        "kept_sha256": "b658c224d62fd855994e762a38df5374c8b08ec399dcbc5ea9658955dbc3ae72"
+      },
+      {
+        "name": "edgeworth-parents",
+        "author_death": 1849,
+        "source_sha256": "543b2162782f839b9917b88956acbd7507df37c543286c16c228b36dda0cf950",
+        "clean_source_sha256": "4c4217ad3da853ee9b766d4e4ff5da06c1becba7aad658f1f52bb6121a2008ce",
+        "clean_size": 916812,
+        "kept_prefix": 108076,
+        "first_chunk": 120,
+        "n_chunks": 120,
+        "kept_sha256": "518f46ed48cf7c4225191ab41c83f63a25054acd42766314c7e991e44dc9cdfd"
+      }
+    ]
+  },
+  "sample_cross_split_exact_overlap": 0,
+  "sample_cross_split_normalized_overlap": 0,
+  "fixed_dev_windows": {
+    "seed": 925401,
+    "context": 64,
+    "n": 240,
+    "target_characters": 15360,
+    "sha256": "1b942afe524e4bd2b36f45150f93aaf0e8adf6df57c3ab6beb22edbc8503ade1"
+  },
+  "dev_fixed_65byte_exact_occurrences_train": 0
+}
