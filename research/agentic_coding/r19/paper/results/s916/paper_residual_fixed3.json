@@ -1,0 +1,688 @@
+{
+  "config": {
+    "name": "paper_residual_fixed3",
+    "scope": "R19 E2-lite sphere/depth/anchor component adaptation",
+    "paper_commit": "0430bbc2ae9c56a2e8de5e0813cb010916cd4782",
+    "paper_sha256": "6905849ac57ccbb7e8247cc299cf2cb765a3478cbd11c86762940ae3fe4ff951",
+    "source_pins": {
+      "trainer": "0fd5249dc787e02422a81e06d4202f231ee1cb955d2de665a9cca05be591df7e",
+      "trainer_test": "539d6dadc368bad4c066753c97e68adc8921447c68b968dc098463dbe05edb48",
+      "data_core": "82d19bb7acaa26d5a24c01278566c6ccdc1d4690bf9bc48badb4cefeda62e1ed",
+      "data_core_test": "dab5113ab675e4915558e35faeea42b664af93906adb4314f5d3315d38fbe144",
+      "architecture": "151e077e77cd150383aefe8da31fa56b4955a45799bc3456a3a4a8dd31f0d4e1",
+      "architecture_test": "fafbda7b377a0bdde2db08f69950aef03be66d55e1bc433a714bd70ef81ed5e8",
+      "launcher": "ebf496edee9e9779e70c0958e777cbf56aa0902a25d49086dcf07031f9ce338d",
+      "protocol": "7baee0d874e98f3a5926329dc5995fac21aa9bf12c7457bf86f0275016f3088a",
+      "dataset_source": "6f656ec45f66498814e3fbc5e2ef13d03ab6e32ad848b4f2fd6c36b9a9d4249c",
+      "dataset_converter": "3c6fe5c4ee10d5a5af596f5fb7865f2ad6ba079ef2cfe8058857c1a4a7de465d",
+      "dataset_test": "321205fde3f99334aa13a90a5edc3736ebb01dfc033b1e53a82ee55d32cb87e9",
+      "common_language_trainer": "d73ef274c7e08d47cef789a0629545c81c6e3938a646fe9789553b0a0e0752ad",
+      "common": {
+        "r7/train_context_action.py": "d199ab7777e9a7891a75fd99a4de71694605ec0a023f77e54f859f6fdcea11cf",
+        "r7/test_train_context_action.py": "a8d7da806729b2e7db10db8de89cded7baec687ea4c409878584c611db418409",
+        "r7/sampler_dry.json": "8e8fd9a9219da6edc82ebbccba0b268e35f9263a64889fb79752163083bb1b00",
+        "r2/train_r2.py": "2a7e1f45cf711035858f3b8026f327af6eb5f1279cc57b38d73b70c55c3a92b6",
+        "r1/train.py": "d2253585cac403e7d424be00d81ae1d4f54da46624a17eb94cafae5e7b97c2f3",
+        "r1/r2_records.py": "b91f43f6f3089dad69371f210c1f0b144626f5f74fef4b5f2417ad8cb1e206f8",
+        "r1/prepare_agent.py": "9426eba0372cddef2bcff21cd5887debf662878ddc1fa62a02be78407be844c5",
+        "r2/arch/models.py": "84c2d32e0614b5a3fe64223e8fbe9718d78103d673692d7b8332bc306c494891",
+        "r2/arch/models_r2.py": "1dc2f0cb336f4176c0b245d01c9615c8124776e04a4313d734db3b67d2d5db0d",
+        "r2/arch/upstream/hybrid_attention_benchmark.py": "1806fc6b5e37dfd32d75ccf1a8031aafe68a70d0acc712e485f4496262fdf23c",
+        "r2/arch/upstream/nns.py": "0c6bf41c521c9d5c0bcf284c7f5ac017c2ee50251381e455aa2beec4aafc6567",
+        "r2/arch/upstream/nns_v3.py": "9a5c07f436c6c8675a6c223e76f2aa0bfbf037d4f852c3c437f2609ad4fe6ee1",
+        "r8/train_packed_action.py": "3b6ba4ec708e9608a88ac664257d4fb32c0a37d30a39dedf35086c864985a0b3",
+        "r8/test_train_packed_action.py": "527ca352295230c74aa543371d6c4b79da728dc94b50db717559d772fdc6931d",
+        "r8/pack_visible_context.py": "068b34c882fc185714e6a0e7e7e282a25d01e73e2da68a90e2b5ea81060a7960",
+        "r8/test_pack_visible_context.py": "683eb4ef15caaf13d7d2cc9b82249dce170cdea307eabf5fac88a6e9308b7843",
+        "r8/packing_aggregate.json": "31925cd1b11244649cfd30b16e899a5052c84aa9c7c826058b4382649bd33cd4",
+        "r8/packed_sampler_dry.json": "2ddbf55eea8fa53f8d49b27c35afe0de39c75e263200bd220335c86c84f3f53b",
+        "r7/prior/T256-s701.json": "f56f7eb189863db5e795125ae07e091bdda79245d30bf3c1abde2a48b46391ff",
+        "r7/prior/T512-s701.json": "b3e09f57abd4d0d6a47f44f8963b3b45e869aeb181966ebec51bfdc7c981f21f",
+        "r7/prior/matched_summary.json": "23dfc85cf14bb9c33f469354115491d51ae74e801a6d55704f2c60a7cc90ea72",
+        "r9/screen_architecture.py": "7f90c483e1539d0c5c4c6690dc2d2754884219190071124d68849a50a569ed8b",
+        "r9/test_screen_architecture.py": "bfd662dfa33571e32c3cbd035beaa8e227c530a30e4a151f024f3041bd2c45a7",
+        "r3/workflow_eval.py": "0d20f697d39405b5d013ecb11fafad9bc3e8425d0cd6dfd6222014f2e10bc221",
+        "r3/train_workflow.py": "2f3e7b94ac0a1a2848742eccc5028fb16eb5e743c6650f22253e49a7d9d6c968"
+      }
+    },
+    "data_hashes": {
+      "stats.json": "ab1cc1c7f64dc032a5c4703693fed4f83e8aef0ce0442a9b6ba278048e9a3da4",
+      "train.npy": "0176b0a3985e7c6e6d123c7a9a51ad5e075d7881501efc374decd5b381407787",
+      "train_offsets.npy": "970c2967815fa5e701f142d40d676dea0fde55462d3bcefe6910e677d98672a4",
+      "dev.npy": "c380fa5466b3e8d5291d4a05c7126484b2f7ba25922be0763114ca0b0ec30098",
+      "dev_offsets.npy": "7a267769cae493044f93e77f1a57a58a5280482cf16a8e37b010a7092985848d",
+      "dev_windows.npy": "1b942afe524e4bd2b36f45150f93aaf0e8adf6df57c3ab6beb22edbc8503ade1"
+    },
+    "train_chunks": 2211,
+    "dev_chunks": 240,
+    "train_ascii_bytes": 1991367,
+    "dev_ascii_bytes": 216152,
+    "validation_digest": "992602b4d6adf78719069202e56959f84571e83df1885051e9547c4a65798e38",
+    "validation_windows": 240,
+    "seed": 916,
+    "steps": 1200,
+    "batch": 8,
+    "context": 64,
+    "params": 251008,
+    "initialization_digest": "a1de3ac5ff4eb3a88bc93dbebcbb081597d7c15e369157d4dae6d3158257b55b",
+    "shared_initialization_digest": "c9c2d4af5e5dce898e1cf06b4ad49d30061f737294afd9e4b7379744affca938",
+    "rng_digest": "27650cf6c26c12334f88afc784cd3e23f0b57aa3f95a8e986ea65669e31ffeb8",
+    "model_config": {
+      "variant": "paper_residual_fixed3",
+      "dim": 60,
+      "heads": 6,
+      "head_dim": 10,
+      "byte_dim": 32,
+      "vocab": 256,
+      "patch": 4,
+      "unique_blocks": 5,
+      "core_blocks_per_cycle": 3,
+      "ff_width": 156,
+      "anchor": 0.0,
+      "sphere": false,
+      "parameter_count": 251008,
+      "train_depth": "R3",
+      "attention": "causal RoPE QKVO, shared positions across loops",
+      "phase": "E2-lite component adaptation, not exact paper",
+      "causal_patch": "target-aligned: x[:,1:] known target prefix plus dummy; preceding patch shifted, strict within-patch scribe, x0 unused uniformly; 64 targets scored"
+    },
+    "objective": "full V256 raw ASCII next-byte CE; target-aligned patch, x0 unused, no PAD/EOS labels",
+    "sampler": {
+      "100": {
+        "digest": "00ed8529a1cc4f82a80b91dda93af8bfc70dd1a279791292fe866310fe75f773",
+        "updates": 100,
+        "ascii_labels": 51200,
+        "unique_windows": 800
+      },
+      "200": {
+        "digest": "94f1ffb03120eee98b74a9c01001c1894b28a8695dedbf8ce6b7a1fab82c3c76",
+        "updates": 200,
+        "ascii_labels": 102400,
+        "unique_windows": 1600
+      },
+      "300": {
+        "digest": "5cc3b883c31f5934dc9b989d1b984a9d0920869b93ef2a8100831dc3e8b52368",
+        "updates": 300,
+        "ascii_labels": 153600,
+        "unique_windows": 2399
+      },
+      "600": {
+        "digest": "74dcddd18bb510a1a58f6cc2b42bbc3eabd27656a8a064d66262b406c0873dd7",
+        "updates": 600,
+        "ascii_labels": 307200,
+        "unique_windows": 4795
+      },
+      "900": {
+        "digest": "cc588b0403cc3924c0c1dd2ac57a9d95f62dea91d88edc71a6f268fc98cdbf2c",
+        "updates": 900,
+        "ascii_labels": 460800,
+        "unique_windows": 7182
+      },
+      "1200": {
+        "digest": "df035a244f3906e1be8252a0b5c41096c1b236578ac163a68c225d5d7a335afe",
+        "updates": 1200,
+        "ascii_labels": 614400,
+        "unique_windows": 9570
+      }
+    },
+    "depth_schedule": {
+      "100": {
+        "digest": "b676b43c096b335bc7f704410bc0aa8412cfbad920efee67e863e79ffec370c3",
+        "updates": 100,
+        "cycles": 300,
+        "histogram": {
+          "2": 0,
+          "3": 100,
+          "4": 0
+        }
+      },
+      "200": {
+        "digest": "d98bd0083a32a9ece2f3355cbefa7ba2e69ce7a9ab6aa59d29011616c5668546",
+        "updates": 200,
+        "cycles": 600,
+        "histogram": {
+          "2": 0,
+          "3": 200,
+          "4": 0
+        }
+      },
+      "300": {
+        "digest": "6ad92721879ed77cab4781934a8d02a4083d50b29f4f50d12b66459273ca995f",
+        "updates": 300,
+        "cycles": 900,
+        "histogram": {
+          "2": 0,
+          "3": 300,
+          "4": 0
+        }
+      },
+      "600": {
+        "digest": "584dd3fd19788e5974dd4a766ce26ab7007b2da604937ee7cd3ae9fd16db0408",
+        "updates": 600,
+        "cycles": 1800,
+        "histogram": {
+          "2": 0,
+          "3": 600,
+          "4": 0
+        }
+      },
+      "900": {
+        "digest": "a417b9d26de4e4a12d1425a2ed70a06d14131f1efc48a73ea83edc4218d5abee",
+        "updates": 900,
+        "cycles": 2700,
+        "histogram": {
+          "2": 0,
+          "3": 900,
+          "4": 0
+        }
+      },
+      "1200": {
+        "digest": "16b4f6a43a2a28ea3a4b93b2ef03c7e98a027612932bafddf8dea977f86d5c2e",
+        "updates": 1200,
+        "cycles": 3600,
+        "histogram": {
+          "2": 0,
+          "3": 1200,
+          "4": 0
+        }
+      }
+    },
+    "depth_array_sha256": "190ac7219cdf23a8229b48f7765add782b33c74afba9f8c337d8c2dbbbf39711",
+    "primary": "terminal BPC R6 minus R3; collapse R4 minus R3; R1..12 all heldout",
+    "lr": 0.003,
+    "torch": "2.16.0+cpu",
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "numpy": "2.3.5",
+    "review_sha256": "306003eaad2f968061193733535d59527b12572a00751b4beff7f61085ca1421"
+  },
+  "trace": [
+    {
+      "step": 0,
+      "dev": {
+        "3": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 8.191281877994712,
+          "nll_nats": 5.677763938903809,
+          "next_byte_correct": 81,
+          "next_byte_accuracy": 0.0052734375,
+          "diagnostics": {
+            "participation_rank": 12.186870760521888,
+            "top_eigen_fraction": 0.21458877742190596,
+            "mean_angular_step_rad": 0.3179229726394018,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        }
+      }
+    },
+    {
+      "step": 100,
+      "dev": {
+        "3": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.875163296709346,
+          "nll_nats": 2.686058513323466,
+          "next_byte_correct": 4442,
+          "next_byte_accuracy": 0.2891927083333333,
+          "diagnostics": {
+            "participation_rank": 2.8455746614560016,
+            "top_eigen_fraction": 0.4841800437417206,
+            "mean_angular_step_rad": 0.12821969737609226,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        }
+      },
+      "actual_budget": {
+        "digest": "00ed8529a1cc4f82a80b91dda93af8bfc70dd1a279791292fe866310fe75f773",
+        "updates": 100,
+        "ascii_labels": 51200,
+        "unique_windows": 800
+      },
+      "actual_depth": {
+        "digest": "b676b43c096b335bc7f704410bc0aa8412cfbad920efee67e863e79ffec370c3",
+        "updates": 100,
+        "cycles": 300,
+        "histogram": {
+          "2": 0,
+          "3": 100,
+          "4": 0
+        }
+      },
+      "train_last_loss": 2.804011344909668
+    },
+    {
+      "step": 200,
+      "dev": {
+        "3": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.635828341495242,
+          "nll_nats": 2.520164163907369,
+          "next_byte_correct": 4881,
+          "next_byte_accuracy": 0.3177734375,
+          "diagnostics": {
+            "participation_rank": 4.701557574880528,
+            "top_eigen_fraction": 0.3390998050328873,
+            "mean_angular_step_rad": 0.16604469617207845,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        }
+      },
+      "actual_budget": {
+        "digest": "94f1ffb03120eee98b74a9c01001c1894b28a8695dedbf8ce6b7a1fab82c3c76",
+        "updates": 200,
+        "ascii_labels": 102400,
+        "unique_windows": 1600
+      },
+      "actual_depth": {
+        "digest": "d98bd0083a32a9ece2f3355cbefa7ba2e69ce7a9ab6aa59d29011616c5668546",
+        "updates": 200,
+        "cycles": 600,
+        "histogram": {
+          "2": 0,
+          "3": 200,
+          "4": 0
+        }
+      },
+      "train_last_loss": 2.547640800476074
+    },
+    {
+      "step": 300,
+      "dev": {
+        "3": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.540163886262589,
+          "nll_nats": 2.4538546164830524,
+          "next_byte_correct": 5105,
+          "next_byte_accuracy": 0.3323567708333333,
+          "diagnostics": {
+            "participation_rank": 5.608911486310214,
+            "top_eigen_fraction": 0.31563390869406194,
+            "mean_angular_step_rad": 0.15907606482505798,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        }
+      },
+      "actual_budget": {
+        "digest": "5cc3b883c31f5934dc9b989d1b984a9d0920869b93ef2a8100831dc3e8b52368",
+        "updates": 300,
+        "ascii_labels": 153600,
+        "unique_windows": 2399
+      },
+      "actual_depth": {
+        "digest": "6ad92721879ed77cab4781934a8d02a4083d50b29f4f50d12b66459273ca995f",
+        "updates": 300,
+        "cycles": 900,
+        "histogram": {
+          "2": 0,
+          "3": 300,
+          "4": 0
+        }
+      },
+      "train_last_loss": 2.4168269634246826
+    },
+    {
+      "step": 600,
+      "dev": {
+        "3": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.3687864996757173,
+          "nll_nats": 2.3350648641586305,
+          "next_byte_correct": 5610,
+          "next_byte_accuracy": 0.365234375,
+          "diagnostics": {
+            "participation_rank": 5.494408142251724,
+            "top_eigen_fraction": 0.38086599174526176,
+            "mean_angular_step_rad": 0.15270053694645563,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        }
+      },
+      "actual_budget": {
+        "digest": "74dcddd18bb510a1a58f6cc2b42bbc3eabd27656a8a064d66262b406c0873dd7",
+        "updates": 600,
+        "ascii_labels": 307200,
+        "unique_windows": 4795
+      },
+      "actual_depth": {
+        "digest": "584dd3fd19788e5974dd4a766ce26ab7007b2da604937ee7cd3ae9fd16db0408",
+        "updates": 600,
+        "cycles": 1800,
+        "histogram": {
+          "2": 0,
+          "3": 600,
+          "4": 0
+        }
+      },
+      "train_last_loss": 2.3858120441436768
+    },
+    {
+      "step": 900,
+      "dev": {
+        "3": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.292970109291494,
+          "nll_nats": 2.282512946923574,
+          "next_byte_correct": 5768,
+          "next_byte_accuracy": 0.37552083333333336,
+          "diagnostics": {
+            "participation_rank": 5.451146820991321,
+            "top_eigen_fraction": 0.3913939332376099,
+            "mean_angular_step_rad": 0.15131087601184845,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        }
+      },
+      "actual_budget": {
+        "digest": "cc588b0403cc3924c0c1dd2ac57a9d95f62dea91d88edc71a6f268fc98cdbf2c",
+        "updates": 900,
+        "ascii_labels": 460800,
+        "unique_windows": 7182
+      },
+      "actual_depth": {
+        "digest": "a417b9d26de4e4a12d1425a2ed70a06d14131f1efc48a73ea83edc4218d5abee",
+        "updates": 900,
+        "cycles": 2700,
+        "histogram": {
+          "2": 0,
+          "3": 900,
+          "4": 0
+        }
+      },
+      "train_last_loss": 2.165774345397949
+    },
+    {
+      "step": 1200,
+      "dev": {
+        "1": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.324843590915593,
+          "nll_nats": 2.3046059608459473,
+          "next_byte_correct": 5786,
+          "next_byte_accuracy": 0.37669270833333335,
+          "diagnostics": {
+            "participation_rank": 6.15993700631326,
+            "top_eigen_fraction": 0.3529316011270913,
+            "mean_angular_step_rad": 0.4926330159107844,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "2": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.2730388908313723,
+          "nll_nats": 2.268697679042816,
+          "next_byte_correct": 5854,
+          "next_byte_accuracy": 0.38111979166666665,
+          "diagnostics": {
+            "participation_rank": 5.831584999504704,
+            "top_eigen_fraction": 0.37246277827935187,
+            "mean_angular_step_rad": 0.23612638463576635,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "3": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.258750039051472,
+          "nll_nats": 2.2587934017181395,
+          "next_byte_correct": 5863,
+          "next_byte_accuracy": 0.3817057291666667,
+          "diagnostics": {
+            "participation_rank": 5.652615231407753,
+            "top_eigen_fraction": 0.3826885146480735,
+            "mean_angular_step_rad": 0.15336269189914067,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "4": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.260544706677001,
+          "nll_nats": 2.260037370522817,
+          "next_byte_correct": 5850,
+          "next_byte_accuracy": 0.380859375,
+          "diagnostics": {
+            "participation_rank": 5.544117665444739,
+            "top_eigen_fraction": 0.3886507987822323,
+            "mean_angular_step_rad": 0.11072894309957822,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "5": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.271409469869548,
+          "nll_nats": 2.2675682504971824,
+          "next_byte_correct": 5830,
+          "next_byte_accuracy": 0.3795572916666667,
+          "diagnostics": {
+            "participation_rank": 5.4736960348115336,
+            "top_eigen_fraction": 0.3922030328058998,
+            "mean_angular_step_rad": 0.08534873550136884,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "6": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.28804597082505,
+          "nll_nats": 2.2790997942288715,
+          "next_byte_correct": 5800,
+          "next_byte_accuracy": 0.3776041666666667,
+          "diagnostics": {
+            "participation_rank": 5.425742048583164,
+            "top_eigen_fraction": 0.39426617195948205,
+            "mean_angular_step_rad": 0.06902832388877869,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "7": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.308563013788806,
+          "nll_nats": 2.293321124712626,
+          "next_byte_correct": 5756,
+          "next_byte_accuracy": 0.37473958333333335,
+          "diagnostics": {
+            "participation_rank": 5.3919513299290065,
+            "top_eigen_fraction": 0.39537180028760677,
+            "mean_angular_step_rad": 0.057950533305605255,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "8": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.3317498523642506,
+          "nll_nats": 2.3093930164972942,
+          "next_byte_correct": 5722,
+          "next_byte_accuracy": 0.37252604166666664,
+          "diagnostics": {
+            "participation_rank": 5.367510378506099,
+            "top_eigen_fraction": 0.3958499194862801,
+            "mean_angular_step_rad": 0.050090277567505836,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "9": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.3567929799490277,
+          "nll_nats": 2.3267515897750854,
+          "next_byte_correct": 5688,
+          "next_byte_accuracy": 0.3703125,
+          "diagnostics": {
+            "participation_rank": 5.349437695446293,
+            "top_eigen_fraction": 0.3959138732565164,
+            "mean_angular_step_rad": 0.044294265036781626,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "10": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.383130620946849,
+          "nll_nats": 2.3450074513753254,
+          "next_byte_correct": 5652,
+          "next_byte_accuracy": 0.36796875,
+          "diagnostics": {
+            "participation_rank": 5.335792551988127,
+            "top_eigen_fraction": 0.395705282139511,
+            "mean_angular_step_rad": 0.039871861164768534,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "11": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.4103638329352637,
+          "nll_nats": 2.3638840754826864,
+          "next_byte_correct": 5590,
+          "next_byte_accuracy": 0.3639322916666667,
+          "diagnostics": {
+            "participation_rank": 5.325262275386523,
+            "top_eigen_fraction": 0.39531999895837977,
+            "mean_angular_step_rad": 0.03639400191605091,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        },
+        "12": {
+          "ascii_labels": 15360,
+          "finite": true,
+          "nonfinite_batches": 0,
+          "bpc": 3.43819530377297,
+          "nll_nats": 2.3831753810246785,
+          "next_byte_correct": 5530,
+          "next_byte_accuracy": 0.3600260416666667,
+          "diagnostics": {
+            "participation_rank": 5.316930531247929,
+            "top_eigen_fraction": 0.3948239144499154,
+            "mean_angular_step_rad": 0.03358481079339981,
+            "unit_norm_max_error": null
+          },
+          "finite_state_batches": 30,
+          "diagnostic_batches": 30,
+          "diagnostic_scope": "unweighted per-batch centered covariance participation rank, top eigen fraction, mean angular core-cycle step; unit error max over batches; None on undefined/nonfinite"
+        }
+      },
+      "actual_budget": {
+        "digest": "df035a244f3906e1be8252a0b5c41096c1b236578ac163a68c225d5d7a335afe",
+        "updates": 1200,
+        "ascii_labels": 614400,
+        "unique_windows": 9570
+      },
+      "actual_depth": {
+        "digest": "16b4f6a43a2a28ea3a4b93b2ef03c7e98a027612932bafddf8dea977f86d5c2e",
+        "updates": 1200,
+        "cycles": 3600,
+        "histogram": {
+          "2": 0,
+          "3": 1200,
+          "4": 0
+        }
+      },
+      "train_last_loss": 2.124542236328125
+    }
+  ],
+  "actual_train_budget": {
+    "digest": "df035a244f3906e1be8252a0b5c41096c1b236578ac163a68c225d5d7a335afe",
+    "updates": 1200,
+    "ascii_labels": 614400,
+    "unique_windows": 9570
+  },
+  "actual_depth_budget": {
+    "digest": "16b4f6a43a2a28ea3a4b93b2ef03c7e98a027612932bafddf8dea977f86d5c2e",
+    "updates": 1200,
+    "cycles": 3600,
+    "histogram": {
+      "2": 0,
+      "3": 1200,
+      "4": 0
+    }
+  },
+  "source_data_rechecked": true,
+  "train_seconds": 35.08295734500007,
+  "peak_process_rss_mib": 347.9140625,
+  "analytic_fp32_bytes": {
+    "parameters": 1004032,
+    "gradients": 1004032,
+    "adam_m_v": 2008064,
+    "subtotal": 4016128
+  },
+  "gpu_vram_measured": false,
+  "note": "E2-lite component adaptation, not exact paper. Final depth sweep shares incremental core states but coda evaluation does not feed back. Different Patches/V256 vs R17/R18, no cross-round comparison. No lexical task or final. CPU times descriptive."
+}
