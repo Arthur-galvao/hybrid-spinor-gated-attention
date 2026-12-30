@@ -395,3 +395,18 @@ Oito treinos novos MP2S, A/B ×4 seeds, 251.008 parâmetros, configuração, ini
 Cada arquitetura melhora BPC R3 em 4/4 seeds, mediana δA−.125016 e δB−.580385, superando limiar prático pré-registrado. Interação pareada δB−δA média −.455640 (SD .010272, mediana−.457138; negativa nas quatro seeds): benefício do otimizador maior para B neste teste. Byte R3 A38,431→40,618%, B29,007→39,478%. A-MP ainda melhor BPC absoluto em 4/4. CPU AdamW→MP A34,49→96,04s, B64,95→125,11s; RSS A348,875→358,405/B362,734→369,158MiB. Não ganho de velocidade ou VRAM.
 
 **Trade-off de profundidade:** MP A ΔR4/R6/R12 médios +.011094/+.059970/+.240930; MP B +.528119/+1.336020/+3.110143 (R12 médio6.291370, seed913=11.130989), perdas altas mas finitas, sem estados ou métricas não-finitos. Não é cura de colapso. Evidência consistente de interação otimizador–arquitetura nesta adaptação reduzida, não superioridade universal da geometria, reprodução integral do paper ou inovação original. Todos 8 relatórios MP técnicos aprovados; veredito cego e dados/limitações no relatório. Não promote B por R3 isolado; nenhum novo treino além do pré-registro.
+
+
+#### R20 — profundidade variável e âncora com MP2S reduzido
+
+[Protocolo](r19/mp2s_cd/PROTOCOL.md) · [relatório consolidado, gráficos e auditoria](r19/mp2s_cd/results/summary/README.md) · [parecer cego](r19/mp2s_cd/results/summary/BLIND_VERDICT.md).
+
+Oito treinos novos C/D, 4 seeds pareadas 913–916; B esfera fixa R3+MP2S é controle histórico com fontes, inicialização, RNG, dados, sorteios, orçamento e DEV inicial comparáveis verificados. 251.008 parâmetros, 1.200 atualizações, 614.400 alvos, 3.600 ciclos; C/D exatamente 400 passos R2/R3/R4, D acrescenta apenas âncora diferenciável pós-prelude λ=.1. MP2S reduzido §8.1/8.2, normalização de Gram por visitas/sites reais a cada passo, gradiente compartilhado sem nova divisão pela profundidade; no total 108.000 visitas e 13.824.000 sites em cada direção por fit. Oito checkpoints finitos e 96/96 avaliações terminais novas independentemente reexecutadas com igualdade exata. Dados Gutenberg e DEV reutilizado, nenhum teste final/coding ou GPU.
+
+| Braço | BPC R3 médio | ΔR6−R3 médio | BPC R12 médio | CPU s | RSS MiB |
+|---|---:|---:|---:|---:|---:|
+| B R3 fixo MP |3.181227|1.336020|6.291370|125.11|369.16|
+| C R2–4 MP |3.210128|.034711|3.414740|133.52|376.68|
+| D R2–4 + âncora MP |3.193811|.032493|3.307304|133.33|376.94|
+
+C−B e D−B reduzem deriva R6 nas quatro seeds, medianas pareadas −1.303807/−1.304871 BPC, penalidades medianas R3 +.028444/+.011329; ambos passam guardas pré-registradas. C−B isola benefício material da profundidade variável. D−C tem mediana pareada de deriva −.001480, 3/4 favoráveis, abaixo da redução mínima .01; não demonstra benefício incremental material de estabilidade da âncora, embora R3 melhore 4/4 (mediana −.016819) e R12 médio seja menor. D é escolha prática entre esses braços esféricos, não superioridade geral; A residual+MP histórico ainda R3 médio 3.121004. B MP apresentou deterioração tardia R6 ≥1 BPC em 4/4, mas o critério original R4 ≥1 ou não finito ocorreu em 0/4; não é cura do colapso original. CPU/RSS descritivos ligeiramente maiores, nenhuma economia medida de VRAM, equivalência 4B, raciocínio, generalização ou novidade universal. Nenhum treino adicional além deste pré-registro.
